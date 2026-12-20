@@ -37,7 +37,11 @@ The [verification workflow](https://github.com/AlexAli29/gospec/actions/workflow
 
 ## Additional release checks
 
-Before running the release suite again, verify the saved evidence with `(cd reports && sha256sum --check --quiet evidence.sha256)`. This checks the recorded data files and individual logs. For the locally built binaries, use `(cd dist && sha256sum --check ../reports/SHA256SUMS)`. Binary checksums are specific to the verified toolchain and inputs.
+Before running the release suite again, verify the saved v0.1.0 evidence with `(cd reports && sha256sum --check --quiet evidence.sha256)`. For the v0.2.0 binaries built with Go 1.27.5, run `(cd dist && sha256sum --check ../reports/v0.2.0/SHA256SUMS)`. The publishing job compares the build with the manifest for the requested tag under `reports/<tag>/SHA256SUMS`.
+
+### Embedded Swagger UI
+
+Run `go test ./swaggerui ./examples/swaggerui ./cmd/gospec` to check registration, content types, validation, caching, exact regeneration and the CLI. Run `ALL_BROWSERS=1 node integration/sdk/swaggerui.mjs` after bootstrap and browser installation. It checks the bundled distribution against the npm lockfile installation, builds the example and runs it from an isolated directory without Go on PATH. Each browser executes a real request through Swagger UI and checks the live response on the same port at desktop and mobile widths. The existing local reader and the read-only Swagger UI are covered by `ALL_BROWSERS=1 node integration/sdk/documentation.mjs`. Both tests run under `make test-extra`.
 
 The [HTTP report](../reports/wire.json) includes six additional requests per server. They exercise Unicode names, encoded query values, a zero-like query string and the difference between missing and empty PATCH values. To replay all thirteen requests per server after bootstrap, run the following from the repository root. It verifies the original harness and supplies the extra cases in memory.
 
@@ -180,7 +184,7 @@ Run this additional regression from the repository root on Linux after bootstrap
 set -eu
 repo=$PWD
 work=$(mktemp -d "$repo/.work/order-XXXXXX")
-tar --exclude=node_modules --exclude='run-*' -cf - *.go go.mod go.sum cmd internal observe integration/gin integration/sdk | tar -C "$work" -xf -
+tar --exclude=node_modules --exclude='run-*' -cf - *.go go.mod go.sum cmd internal observe swaggerui integration/gin integration/sdk | tar -C "$work" -xf -
 for folder in integration/sdk integration/sdk/extended; do
   ln -s "$repo/$folder/node_modules" "$work/$folder/node_modules"
 done

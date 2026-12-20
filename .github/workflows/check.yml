@@ -136,7 +136,7 @@ jobs:
         run: |
           set -euo pipefail
           [[ "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
-          cmp reports/SHA256SUMS dist/SHA256SUMS
+          cmp "reports/$GITHUB_REF_NAME/SHA256SUMS" dist/SHA256SUMS
           cd dist
           sha256sum -c SHA256SUMS
           test "$(wc -l < SHA256SUMS)" -eq 5
@@ -145,7 +145,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cat > "$RUNNER_TEMP/notes.md" <<EOF
-          Generate OpenAPI from existing Go handlers and DTOs. Use the CLI in a checkout or configure the Go library in a separate tool.
+          Serve the official Swagger UI at /docs/ and your OpenAPI document at /openapi.json on the same port as the API. The optional swaggerui package embeds all UI assets in the application binary.
 
           \`\`\`sh
           go install github.com/AlexAli29/gospec/cmd/gospec@$GITHUB_REF_NAME
@@ -155,7 +155,7 @@ jobs:
 
           Go 1.26 or newer is required for source analysis. Select a binary for your OS and CPU, verify it against SHA256SUMS, and make it executable on Linux or macOS.
 
-          [Guide](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/README.md) · [Release notes](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/docs/RELEASE_NOTES.md) · [Test results](https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)
+          [Embed Swagger UI](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/docs/swaggerui.md) · [Guide](https://alexali29.github.io/gospec/docs/) · [Release notes](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/docs/RELEASE_NOTES.md) · [Test results](https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)
           EOF
           gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \
             --title "GoSpec $GITHUB_REF_NAME" --notes-file "$RUNNER_TEMP/notes.md" \

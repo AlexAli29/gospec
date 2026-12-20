@@ -1,5 +1,17 @@
 # GoSpec handoff
 
+## v0.2.0 · Embedded Swagger UI
+
+The [one-process example](examples/swaggerui/) and [integration guide](docs/swaggerui.md) cover the new `swaggerui.Mount`, `swaggerui.Wrap` and `swaggerui.ReadOnly` APIs. The application owns the server. The CLI exposes read-only Swagger UI at `/docs/` and retains the reader and raw specification.
+
+- Source fingerprint `0c278d6c414d173400b2ecba0bd08b5c4bbada5868c0f50a3348ed3c91864661`. The five [versioned checksums](reports/v0.2.0/SHA256SUMS) reproduced from a clean copy with Go 1.27.5. The tag job compares the same manifest with the output of full acceptance.
+- Local Go 1.26.12 tests and Go 1.27.5 race tests, vet, Staticcheck, CLI lifecycle, dialect checks and the Gin client passed. Core coverage reached 91.8% and the new package reached 94.1%. A separate Gin module served the same API and contract through the wrapper. Regeneration preserved the JSON exactly.
+- Chromium, Firefox and WebKit used the embedded distribution on desktop and mobile. Each executed `GET /hello/Ada` from Swagger UI against the example binary running without Go on PATH. The read-only CLI passed separately. The regression suite checks the embedded assets against the pinned npm distribution.
+
+Track the [release workflow](https://github.com/AlexAli29/gospec/actions/workflows/check.yml) and the [published release](https://github.com/AlexAli29/gospec/releases/tag/v0.2.0) separately. The detailed historical reports below belong to the previous release.
+
+## v0.1.0 · Archived verification
+
 **[GoSpec v0.1.0](https://github.com/AlexAli29/gospec/releases/tag/v0.1.0) was published on 2026-12-20 at 13:47 UTC.** The [guide and video](https://alexali29.github.io/gospec/) are live on GitHub Pages. The checked-in manifest describes the pre-publication run on [a2ceeab](https://github.com/AlexAli29/gospec/commit/a2ceeabe02aac01a14308e61e7f7e64e8d03aedf).
 
 [Verification report](reports/verification.md) · [Release manifest](reports/release.json) · [Acceptance plan](PLAN.md) · [Reproduction guide](docs/testing.md)

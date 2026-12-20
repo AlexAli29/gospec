@@ -14,7 +14,11 @@ func TestLocalDocumentation(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	for path, kind := range map[string]string{"/": "text/html", "/view.css": "text/css", "/view.js": "text/javascript", "/contract.json": "application/json", "/spec": "application/yaml"} {
+	for path, kind := range map[string]string{
+		"/": "text/html", "/view.css": "text/css", "/view.js": "text/javascript",
+		"/contract.json": "application/json", "/spec": "application/yaml",
+		"/docs/": "text/html", "/openapi.json": "application/json",
+	} {
 		w := httptest.NewRecorder()
 		handler.ServeHTTP(w, httptest.NewRequest(http.MethodGet, path, nil))
 		if w.Code != 200 || !strings.HasPrefix(w.Header().Get("Content-Type"), kind) || w.Header().Get("X-Content-Type-Options") != "nosniff" || !strings.Contains(w.Header().Get("Content-Security-Policy"), "script-src 'self'") {
@@ -26,7 +30,10 @@ func TestLocalDocumentation(t *testing.T) {
 		if path == "/spec" && w.Body.String() != string(raw) {
 			t.Fatal("raw specification changed")
 		}
-		if path == "/contract.json" && !json.Valid(w.Body.Bytes()) {
+		if path == "/docs/" && !strings.Contains(w.Body.String(), "data-read-only") {
+			t.Fatal("CLI enabled interactive requests without an API backend")
+		}
+		if (path == "/contract.json" || path == "/openapi.json") && !json.Valid(w.Body.Bytes()) {
 			t.Fatal(w.Body.String())
 		}
 	}

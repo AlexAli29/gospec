@@ -72,6 +72,14 @@ try {
           assert.deepEqual(issues, [])
           console.log('PASS local documentation', engine.name(), width)
         }
+        await page.getByRole('link', { name: 'Swagger UI' }).click()
+        await page.locator('.swagger-ui .opblock').first().waitFor()
+        assert.equal(await page.locator('.opblock').count(), 5)
+        await page.locator('.opblock-post .opblock-summary-control').click()
+        await page.locator('.opblock-post .responses-table').waitFor()
+        assert.equal(await page.locator('.try-out__btn').count(), 0)
+        assert.deepEqual(issues, [])
+        console.log('PASS read-only CLI Swagger UI', engine.name())
       } finally {
         await browser.close()
       }

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Swagger UI</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./swagger-ui.css">
+    <style>
+      body { margin: 0 }
+      @media (max-width: 480px) {
+        .swagger-ui .wrapper { padding: 0 10px }
+        .swagger-ui .opblock .responses-inner { padding: 10px; overflow-x: auto }
+        .swagger-ui .opblock .opblock-summary { flex-wrap: wrap }
+        .swagger-ui .opblock .opblock-summary-path { overflow-wrap: anywhere }
+      }
+    </style>
+    <script defer src="./swagger-ui-bundle.js"></script>
+    <script defer src="./init.js"></script>
+  </head>
+  <body>
+    <div id="swagger-ui"></div>
+    <noscript>Enable JavaScript for Swagger UI or <a href="../openapi.json">open the OpenAPI document</a>.</noscript>
+  </body>
+</html>

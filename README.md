@@ -9,7 +9,7 @@ GoSpec reads Go packages and generates an OpenAPI document without starting the 
 Use Go 1.26 or newer. From a trusted Go module with its dependencies available, run
 
 ```sh
-go install github.com/AlexAli29/gospec/cmd/gospec@v0.1.0
+go install github.com/AlexAli29/gospec/cmd/gospec@v0.2.0
 gospec generate -strict -o openapi.json
 gospec validate openapi.json
 ```
@@ -33,10 +33,27 @@ For installation on PATH, run `go install ./cmd/gospec` in this repository. In t
 |explain FILTER|Prints matching route, request, response and field decisions as JSON.|
 |diff OLD NEW|Reports structural changes by area. Exit 3 indicates changes requiring review.|
 |watch|Polls Go files under the target directory. Keeps the last output on failure.|
-|serve|Builds once and serves local documentation at `http://127.0.0.1:8080/` with the document at `/spec`. Stop with Ctrl+C.|
+|serve|Builds once and serves a local reader at `http://127.0.0.1:8080/`, read-only Swagger UI at `/docs/`, JSON at `/openapi.json` and the original document at `/spec`. Stop with Ctrl+C.|
 |init|Creates `cmd/openapi/main.go` using exclusive create. Add the library to the tools module before compiling it.|
 
 Use `-tags archive`, `-tests`, `-timeout 1m`, `-source-bytes 134217728`, `-spec 3.1`, `-format yaml` and `-report diagnostics.json` as needed. The CLI uses exit 0 on success, 1 on analysis, validation or I/O failure and 2 for usage errors. Use `-strict` to reject detected gaps and empty output. Review the coverage boundaries below even when strict generation succeeds.
+
+## Swagger UI in your application
+
+Use **one binary and one HTTP listener** for the API, Swagger UI and the contract. Generate `openapi.json` before building your service. Add `go get github.com/AlexAli29/gospec/swaggerui@v0.2.0` and import `_ "embed"` and `"github.com/AlexAli29/gospec/swaggerui"`.
+
+```go
+//go:embed openapi.json
+var spec []byte
+
+func mountDocs(mux *http.ServeMux) error {
+    return swaggerui.Mount(mux, spec)
+}
+```
+
+Call `mountDocs(mux)` during startup and handle the error. Open `/docs/` to send requests directly to your API. Download the contract at `/openapi.json`. For Gin or another `http.Handler`, use `handler, err := swaggerui.Wrap(router, spec)` and serve the returned handler. Apply shared authentication outside it.
+
+Try the [runnable example](examples/swaggerui/) with `go run ./examples/swaggerui` and visit [Swagger UI](http://127.0.0.1:8080/docs/). See the [embedding guide](docs/swaggerui.md) for the full setup, read-only mode and regeneration.
 
 ## Library
 

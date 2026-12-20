@@ -56,6 +56,7 @@ test-extra:
 	node integration/sdk/extended/transfers.mjs
 	node integration/sdk/boundaries.mjs
 	node integration/sdk/documentation.mjs
+	node integration/sdk/swaggerui.mjs
 
 regenerate-check:
 	bash scripts/regenerate-servers.sh

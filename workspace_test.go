@@ -3,11 +3,55 @@ package gospec
 import (
 	"bytes"
 	"context"
+	"fmt"
 	"os"
 	"path/filepath"
 	"runtime"
 	"testing"
 )
+
+func TestSwaggerUIWorkspace(t *testing.T) {
+	repo, err := os.Getwd()
+	if err != nil {
+		t.Fatal(err)
+	}
+	root := t.TempDir()
+	dir := filepath.Join(root, "service")
+	if err := os.Mkdir(dir, 0755); err != nil {
+		t.Fatal(err)
+	}
+	t.Setenv("GOWORK", filepath.Join(root, "go.work"))
+	for path, data := range map[string]string{
+		"go.work":        fmt.Sprintf("go 1.26.0\nuse (\n ./service\n %q\n)\n", filepath.ToSlash(repo)),
+		"service/go.mod": "module example.org/service\n\ngo 1.26.0\n",
+		"service/main.go": `package main
+import (
+    "net/http"
+    "github.com/AlexAli29/gospec/swaggerui"
+)
+func main() {
+    mux := http.NewServeMux()
+    mux.HandleFunc("GET /ready",func(w http.ResponseWriter,r *http.Request){ w.WriteHeader(204) })
+    if err := swaggerui.Mount(mux,nil); err != nil { panic(err) }
+}`,
+	} {
+		if err := os.WriteFile(filepath.Join(root, path), []byte(data), 0600); err != nil {
+			t.Fatal(err)
+		}
+	}
+	raw, _, err := New().Dir(dir).Strict(true).Build(t.Context())
+	if err != nil {
+		t.Fatal(err)
+	}
+	doc, err := Decode(raw)
+	if err != nil {
+		t.Fatal(err)
+	}
+	paths := object(doc["paths"])
+	if len(paths) != 1 || paths["/ready"] == nil {
+		t.Fatalf("unexpected application paths %v", paths)
+	}
+}
 
 func TestWorkspaceAndCache(t *testing.T) {
 	root := t.TempDir()

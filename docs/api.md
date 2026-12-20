@@ -24,6 +24,10 @@ Indexes start at zero after the receiver, including for method expressions. A me
 
 Rules run from broad to specific within package, type, operation and field scopes. Registration order breaks ties. A callback can inspect the field, keep its existing decision, replace properties, or return an error. The same context must be passed through nested callbacks to trigger the recursion guard. Plugins edit a normalized document in registration order after dialect conversion and before validation. Use them for operation IDs, tags, parameters and reviewed security requirements. See the [compiling example](../examples/tool/main.go).
 
+## In-process Swagger UI
+
+The optional [swaggerui package](swaggerui.md) embeds Swagger UI 5.36.0 for applications that want to serve their own contract. Pass a generated document to `swaggerui.Mount(mux, data)` during startup or wrap a router with `swaggerui.Wrap(router, data)`. Both accept an optional `swaggerui.ReadOnly()`. The application owns the listener and its lifecycle.
+
 ## Runtime evidence
 
 Wrap a handler in `observe.Inventory.Handler` in a trusted test. Pass the registered template. Do not pass raw URLs or identifying values. `Events` returns only method, supplied template and status. `Compare` accepts registered and statically found method-template strings. One observed response cannot establish the complete response set.

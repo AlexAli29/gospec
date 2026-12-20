@@ -6,6 +6,7 @@ import (
 	"net/http"
 
 	"github.com/AlexAli29/gospec"
+	"github.com/AlexAli29/gospec/swaggerui"
 )
 
 //go:embed web/*
@@ -24,6 +25,11 @@ func documentation(data []byte, format string) (http.Handler, error) {
 		format = "yaml"
 	}
 	mux := http.NewServeMux()
+	// The CLI has no application backend. Only the in-process integration
+	// enables Swagger UI's request controls by default.
+	if err := swaggerui.Mount(mux, data, swaggerui.ReadOnly()); err != nil {
+		return nil, err
+	}
 	serveBytes := func(route, kind string, raw []byte) {
 		mux.HandleFunc("GET "+route, func(w http.ResponseWriter, _ *http.Request) {
 			w.Header().Set("Content-Security-Policy", "default-src 'none'; connect-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; frame-ancestors 'none'; form-action 'none'")

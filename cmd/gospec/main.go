@@ -27,7 +27,7 @@ const usage = `gospec generate|validate|explain|diff|watch|serve|init [flags] [a
   explain [-dir .] [operation or field substring]
   diff old new
   watch [-dir .] [-o openapi.json]
-  serve [-addr 127.0.0.1:8080]
+  serve [-addr 127.0.0.1:8080]  (Swagger UI at /docs/, original document at /spec)
   init [-o cmd/openapi/main.go]
 Use gospec COMMAND -h to list options`
 const example = `package main

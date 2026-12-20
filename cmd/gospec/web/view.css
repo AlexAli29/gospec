@@ -106,6 +106,17 @@ header {
 .item:hover {
   background: var(--soft);
 }
+.download + .download {
+  margin-left: 0;
+}
+.download {
+  white-space: nowrap;
+}
+@media (max-width: 34rem) {
+  .download span {
+    display: none;
+  }
+}
 .download svg,
 .search svg {
   width: 1.125rem;

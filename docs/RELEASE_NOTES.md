@@ -1,4 +1,15 @@
-# GoSpec v0.1.0
+# GoSpec v0.2.0
+
+Serve the official Swagger UI and your API in a single process. The optional [swaggerui package](swaggerui.md) embeds the pinned Swagger UI 5.36.0 distribution. Use `Mount` with a Go ServeMux or `Wrap` with Gin and other HTTP handlers. See the [one-port example](../examples/swaggerui/).
+
+- Visit `/docs/` for Swagger UI and `/openapi.json` for the contract. The application can enable `ReadOnly()` to hide request controls. Protect the documentation and specification with your own access policy.
+- Generate the contract at build time and embed it with `go:embed`. The server needs no source checkout, Go installation, Node.js, CDN or background GoSpec service.
+- `gospec serve` exposes a read-only Swagger UI alongside the existing local reader and raw `/spec` endpoint.
+- Local Go module replacements keep the documentation package out of application route discovery.
+
+Use the [v0.2.0 checksum list](../reports/v0.2.0/SHA256SUMS) for release binaries. Existing CLI and builder integrations require no changes.
+
+## GoSpec v0.1.0
 
 **Release checks passed for the registered HTTP profile.** The clean Linux release run on 2026-12-20 passed 968 of 968 SDK combinations. All eight [GitHub Actions jobs for a2ceeab](https://github.com/AlexAli29/gospec/actions/runs/50619677618) triggered by the push passed. See the [verification report](../reports/verification.md) and [production boundaries](../STATUS.md#regression-and-production-boundaries).
 

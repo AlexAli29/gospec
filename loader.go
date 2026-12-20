@@ -118,6 +118,11 @@ func (b *Builder) load(cfg *packages.Config) ([]*packages.Package, error) {
 			return nil, err
 		}
 		packages.Visit(pkgs, func(p *packages.Package) bool {
+			// Keep the documentation handler in export-data mode even with
+			// a local replace. Its routes and validator are not application code.
+			if p.PkgPath == "github.com/AlexAli29/gospec/swaggerui" {
+				return false
+			}
 			for _, root := range roots {
 				if p.PkgPath == root || strings.HasPrefix(p.PkgPath, root+"/") {
 					if !slices.Contains(patterns, p.PkgPath) {

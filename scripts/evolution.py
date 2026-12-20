@@ -34,7 +34,7 @@ with TemporaryDirectory(dir=root/".work") as folder:
     work=Path(folder)
     for src in list(root.glob("*.go"))+[root/"go.mod",root/"go.sum"]:
         shutil.copy2(src,work/src.name)
-    for part in ["cmd","internal","observe","integration/gin","integration/sdk"]:
+    for part in ["cmd","internal","observe","swaggerui","integration/gin","integration/sdk"]:
         shutil.copytree(part,work/part,ignore=shutil.ignore_patterns("node_modules","run-*"))
     digest=hashlib.sha256()
     for file in sorted(work.rglob("*")):

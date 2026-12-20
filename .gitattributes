@@ -1,0 +1,6 @@
+# Preserve the exact distribution bytes across platforms and keep minified
+# assets out of language statistics and textual diffs.
+swaggerui/assets/* -text linguist-vendored
+swaggerui/assets/swagger-ui-bundle.js -diff
+swaggerui/assets/swagger-ui.css -diff
+examples/swaggerui/openapi.json text eol=lf
