@@ -5,6 +5,7 @@ import (
 	"context"
 	"os"
 	"path/filepath"
+	"runtime"
 	"testing"
 )
 
@@ -50,6 +51,26 @@ func TestWorkspaceAndCache(t *testing.T) {
 	if !bytes.Equal(one, build(New().Dir(root))) || !bytes.Equal(one, build(b)) || cache.Hits() != 1 {
 		t.Fatal("workspace and member analysis differ", cache.Hits())
 	}
+	t.Run("symlink", func(t *testing.T) {
+		alias := filepath.Join(t.TempDir(), "workspace")
+		if err := os.Symlink(root, alias); err != nil {
+			if runtime.GOOS == "windows" {
+				t.Skipf("cannot create directory symlink: %v", err)
+			}
+			t.Fatal(err)
+		}
+		t.Setenv("GOWORK", filepath.Join(alias, "go.work"))
+		cache := new(Cache)
+		member := New().Dir(filepath.Join(alias, "app")).Strict(true).Cache(cache)
+		for range 2 {
+			if got := mustBuild(t, member); object(got["paths"])["/info"] == nil {
+				t.Fatal("missing workspace route")
+			}
+		}
+		if cache.Hits() != 1 {
+			t.Fatalf("expected a cache hit through a symlink, got %d", cache.Hits())
+		}
+	})
 	cache.data[0] = '?'
 	if !bytes.Equal(one, build(b)) || cache.Hits() != 1 {
 		t.Fatal("cache accepted corruption")

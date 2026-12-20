@@ -1,8 +1,14 @@
 # GoSpec handoff
 
-**Linux release-check PASS. Release BLOCKED.** Local baseline verified on 2026-12-20. The [GitHub Actions workflow](https://github.com/AlexAli29/gospec/actions/workflows/check.yml) records native results for each commit. Examples use ProductGroup, Product, Store, PriceChange, CatalogItem and InvoiceSummary.
+**Linux baseline release-check PASS. Release BLOCKED.** Local baseline verified on 2026-12-20. The [GitHub Actions workflow](https://github.com/AlexAli29/gospec/actions/workflows/check.yml) records native results for each commit. Examples use ProductGroup, Product, Store, PriceChange, CatalogItem and InvoiceSummary.
 
-The local matrix input digest is `b486fe88c979fce62e6c7971fb79c3ddd874099ab57e69df5c0cd65ddfd90acc`. Check it with `go run ./cmd/matrix -fingerprint`. The [acceptance plan](PLAN.md), [release manifest](reports/release.json), [verification summary](reports/verification.md) and [test guide](docs/testing.md) index the work.
+The [baseline](https://github.com/AlexAli29/gospec/commit/ac7d62b375b59477b4794ed49df4aa57302174e0) matrix input digest is `b486fe88c979fce62e6c7971fb79c3ddd874099ab57e69df5c0cd65ddfd90acc`. The [acceptance plan](PLAN.md), [release manifest](reports/release.json), [verification summary](reports/verification.md) and [test guide](docs/testing.md) index the work.
+
+## Native CI follow-up
+
+The [first run](https://github.com/AlexAli29/gospec/actions/runs/50613355817) passed both Go versions on Linux and Windows and both Node jobs. Both macOS jobs failed during Go tests. A symlinked temporary directory reproduced a workspace cache miss locally. The cache now preserves the logical working directory when invoking `go list`. The regression test and shuffled suite passed locally on Go 1.26.12 and 1.27.5 with a symlinked temporary directory. Check the [latest branch run](https://github.com/AlexAli29/gospec/actions/workflows/check.yml?query=branch%3Acodex%2Fgospec) for the native retest.
+
+The cache change affects the source fingerprint. Run `go run ./cmd/matrix -fingerprint` to identify the current tree and start a fresh release check before publishing.
 
 ## Completed locally
 
@@ -10,7 +16,7 @@ The local matrix input digest is `b486fe88c979fce62e6c7971fb79c3ddd874099ab57e69
 - R02–03 — Typed workspace loading, bounded evaluation, native and generated dispatch, middleware, observation and transport checks passed. Five custom router fixtures passed four modes. The external corpus has 15 matching sampled operations and two unsupported applications.
 - R04–05 — Schema resolution, wire overrides, serialization, callbacks, identity, four dialect samples and the lifecycle of all seven commands passed. The local viewer passed twelve width/browser cases. Swagger UI, Redoc and Scalar rendered the spec independently.
 - R06 — 44 independent contracts, 308 live checks and two generated Go consumers passed. Generated server sources, Wire and sqlc passed regeneration with pinned tools and protoc 36.1.
-- R07 — 968/968 common cells on the current digest with 968 logs and JUnit cases. 880 use 3.1.2 and 88 use 3.0.4. All 22 advanced clients passed. All 66 evolution logs were verified, including 22 breaking controls. The corrected legacy consumer passed both delayed error orders. The codec suite covered 275 pairs in 1,470 checks on Linux.
+- R07 — 968/968 common cells on the baseline digest with 968 logs and JUnit cases. 880 use 3.1.2 and 88 use 3.0.4. All 22 advanced clients passed. All 66 evolution logs were verified, including 22 breaking controls. The corrected legacy consumer passed both delayed error orders. The codec suite covered 275 pairs in 1,470 checks on Linux.
 - R08 — The two initial fuzz regressions have minimized seeds. Ten campaigns of at least 600 seconds each passed with 13,184,605 executions during release-check. A separate pass completed 14,586,930. All 55 modules passed vet, race, Staticcheck and govulncheck. The historical chi 5.4.0 dependency is flagged outside detected call paths. Core coverage 3,142/3,421 statements, four critical groups 96.55–99.13%. Go 1.26.12 and 1.27.5 passed shuffled Linux tests.
 - R09 — Five CLI builds and SHA-256 checks passed. Quick start and separate library tool ran in a fresh directory. The Linux executable generated identical bytes. Five benchmark samples passed the budgets. For 10,000 operations median times were 861 ms cold, 68 ms warm and 830 ms after a DTO edit.
 

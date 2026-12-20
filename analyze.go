@@ -125,7 +125,7 @@ func analyze(ctx context.Context, b *Builder) (*program, error) {
 		}
 	}
 	p := &program{files: token.NewFileSet(), funcs: map[*types.Func]function{}, docs: map[token.Pos]string{}}
-	cfg := &packages.Config{Dir: b.dir, Mode: packages.LoadSyntax, Context: ctx, Fset: p.files, BuildFlags: b.flags(), Tests: b.tests, Env: environment()}
+	cfg := &packages.Config{Dir: b.dir, Mode: packages.LoadSyntax, Context: ctx, Fset: p.files, BuildFlags: b.flags(), Tests: b.tests, Env: environment(os.Environ())}
 	if b.tests {
 		cfg.Mode |= packages.NeedForTest
 	}

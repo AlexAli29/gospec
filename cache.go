@@ -7,7 +7,6 @@ import (
 	"encoding/json"
 	"fmt"
 	"io"
-	"os"
 	"os/exec"
 	"runtime"
 	"slices"
@@ -59,7 +58,8 @@ func (b *Builder) identity(ctx context.Context) ([32]byte, bool) {
 	args = append(args, patterns...)
 	cmd := exec.CommandContext(ctx, "go", args...)
 	cmd.Dir = b.dir
-	cmd.Env = environment()
+	// Preserve the workspace's logical path in PWD, as go/packages does.
+	cmd.Env = environment(cmd.Environ())
 	raw, err := cmd.Output()
 	if err != nil {
 		return zero, false
@@ -95,6 +95,6 @@ func (b *Builder) identity(ctx context.Context) ([32]byte, bool) {
 	}
 	return [32]byte(h.Sum(nil)), len(rows) > 0
 }
-func environment() []string {
-	return append(os.Environ(), "GOPACKAGESDRIVER=off", "GOTOOLCHAIN=local", "GOFLAGS=")
+func environment(base []string) []string {
+	return append(base, "GOPACKAGESDRIVER=off", "GOTOOLCHAIN=local", "GOFLAGS=")
 }
