@@ -9,7 +9,7 @@ go install github.com/AlexAli29/gospec/cmd/gospec@v0.1.0
 gospec help
 ```
 
-If your shell cannot find the command, see [Installation](/gospec/docs/install/). Prefer a walkthrough first? [Watch the 95-second overview](/gospec/watch/).
+For a [prebuilt executable](/gospec/docs/install/#download-binaries) or help setting PATH, see [Installation](/gospec/docs/install/). Prefer a walkthrough first? [Watch the 95-second overview](/gospec/watch/).
 
 ## Generate a contract
 
@@ -78,17 +78,17 @@ go version -m "$bin/gospec"
 
 ## Download binaries
 
-Open the [release assets](https://github.com/AlexAli29/gospec/releases) and select the executable for the machine that runs the analyzer. The verified binaries and checksum list appear together after the release workflow succeeds. The server you are analyzing may have a different deployment target.
+Choose a [v0.1.0 release binary](https://github.com/AlexAli29/gospec/releases/tag/v0.1.0) for the machine that runs the analyzer. The server you are analyzing may have a different deployment target.
 
-|Platform|Architecture|Asset name|
+|Platform|Architecture|Download|
 |---|---|---|
-|Linux|x86-64|`gospec-linux-amd64`|
-|Linux|ARM64|`gospec-linux-arm64`|
-|macOS|Apple silicon|`gospec-darwin-arm64`|
-|macOS|Intel|`gospec-darwin-amd64`|
-|Windows|x86-64|`gospec-windows-amd64.exe`|
+|Linux|x86-64|[gospec-linux-amd64](https://github.com/AlexAli29/gospec/releases/download/v0.1.0/gospec-linux-amd64)|
+|Linux|ARM64|[gospec-linux-arm64](https://github.com/AlexAli29/gospec/releases/download/v0.1.0/gospec-linux-arm64)|
+|macOS|Apple silicon|[gospec-darwin-arm64](https://github.com/AlexAli29/gospec/releases/download/v0.1.0/gospec-darwin-arm64)|
+|macOS|Intel|[gospec-darwin-amd64](https://github.com/AlexAli29/gospec/releases/download/v0.1.0/gospec-darwin-amd64)|
+|Windows|x86-64|[gospec-windows-amd64.exe](https://github.com/AlexAli29/gospec/releases/download/v0.1.0/gospec-windows-amd64.exe)|
 
-Download `SHA256SUMS` from the same release. Check the matching line before running your file. For example, on Linux amd64, in the download directory, run
+Download [SHA256SUMS](https://github.com/AlexAli29/gospec/releases/download/v0.1.0/SHA256SUMS) from the same release. Check the matching line before running your file. For example, on Linux amd64, in the download directory, run
 
 ```sh
 grep '  gospec-linux-amd64$' SHA256SUMS | sha256sum -c -
@@ -1431,7 +1431,7 @@ integration/sdk/node_modules/.bin/playwright install --with-deps chromium firefo
 ALL_BROWSERS=1 make release-check
 ```
 
-The [tag workflow](https://github.com/AlexAli29/gospec/actions/runs/50626359896) records the publication run. Keep the earlier evidence with its original commit and tool versions. Use `go run ./cmd/matrix -fingerprint` to compare the analysis inputs.
+All ten jobs in the [v0.1.0 tag workflow](https://github.com/AlexAli29/gospec/actions/runs/50626359896) passed. The release job checked the five binary hashes against the [reviewed checksum list](https://github.com/AlexAli29/gospec/blob/v0.1.0/reports/SHA256SUMS) before publication. Keep the earlier evidence with its original commit and tool versions. Use `go run ./cmd/matrix -fingerprint` to compare the analysis inputs.
 
 ## Set a deployment boundary
 
