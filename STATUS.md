@@ -4,6 +4,13 @@
 
 [Verification report](reports/verification.md) · [Release manifest](reports/release.json) · [Acceptance plan](PLAN.md) · [Reproduction guide](docs/testing.md)
 
+## Publication
+
+- [Tag v0.1.0](https://github.com/AlexAli29/gospec/tree/v0.1.0) points to 435b087 with the same source fingerprint. The public Go installation by version, strict generation and local validation passed. [Tag workflow](https://github.com/AlexAli29/gospec/actions/runs/50626359896) runs the full acceptance suite after the eight platform jobs and checks five binaries against the reviewed checksum list before publishing. Check the release assets separately from the source tag.
+- [GitHub Pages](https://alexali29.github.io/gospec/) deployed from [gh-pages](https://github.com/AlexAli29/gospec/tree/gh-pages) in [run 50630107184](https://github.com/AlexAli29/gospec/actions/runs/50630107184). All 66 public files matched fabb30b over HTTPS. The guide has 27 chapters, a searchable compatibility table, a read-only Swagger UI and a [95-second video](https://alexali29.github.io/gospec/watch/) with English and Russian captions. See [site maintenance](https://github.com/AlexAli29/gospec/blob/gh-pages/_source/README.md) for the independent static build.
+- Public checks passed on Chromium, Firefox and WebKit at 320, 390, 768, 1024 and 1440 pixels. They covered navigation, nine code examples, search, contract comparison, matrix filters, all five Swagger operations, captions and seeking. Verified the separate Go tool, a live standard library handler and the guide's Orval client against Gin. The unchanged consumer reported TS2339 after the field rename.
+- A separate [branch run](https://github.com/AlexAli29/gospec/actions/runs/50626360010) hit HTTP 429 during the Node 24 dependency download. The same job passed on the tag. The branch bootstrap now backs off for 60 and 120 seconds on rate limits. Eight regression cases cover retry timing, final exit status and permanent failures.
+
 ## Verified inputs
 
 - Source fingerprint `9f086ca95cd26ff43dc996ab74b258e995dcd3be7630bd5a7929bdb1d672d753`. Use `go run ./cmd/matrix -fingerprint` to compare a checkout.
