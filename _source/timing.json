@@ -1,0 +1,106 @@
+[
+  {
+    "start": 0,
+    "seconds": 7.0,
+    "voice": 6.144,
+    "title": "The rename",
+    "en": "A teammate renames one JSON field. The Go service still builds. Your client still reads the old name.",
+    "ru": "Коллега переименовал одно поле JSON. Go-сервис собирается, а клиент всё ещё читает старое имя."
+  },
+  {
+    "start": 7.0,
+    "seconds": 5.5,
+    "voice": 4.544,
+    "title": "The cost",
+    "en": "You could find out in production. Or you could see the exact change in the pull request.",
+    "ru": "Можно узнать об этом в проде. А можно увидеть точное изменение ещё в пул-реквесте."
+  },
+  {
+    "start": 12.5,
+    "seconds": 6.5,
+    "voice": 5.610666666666667,
+    "title": "GoSpec",
+    "en": "Meet GoSpec. It turns the handlers and types you already have into an OpenAPI document.",
+    "ru": "Знакомьтесь, GoSpec. Он создаёт документ OpenAPI по существующим обработчикам и типам Go."
+  },
+  {
+    "start": 19.0,
+    "seconds": 7.0,
+    "voice": 5.994666666666666,
+    "title": "Go source",
+    "en": "Here’s a real Gin route. It takes an item ID, then returns an item, or a not-found response.",
+    "ru": "Вот реальный маршрут Gin. Он принимает идентификатор, а в ответ отдаёт товар или ошибку 404."
+  },
+  {
+    "start": 26.0,
+    "seconds": 7.5,
+    "voice": 6.442666666666667,
+    "title": "Generate",
+    "en": "Run GoSpec generate in the module. No extra annotations. The application never needs to start.",
+    "ru": "Запустите gospec generate в модуле. Не нужны дополнительные аннотации и запуск приложения."
+  },
+  {
+    "start": 33.5,
+    "seconds": 8.0,
+    "voice": 7.168,
+    "title": "OpenAPI",
+    "en": "The path, its parameter, and both responses are now in the spec. Open it in Swagger UI to explore the contract.",
+    "ru": "В спецификации уже есть путь, параметр и оба ответа. Откройте контракт в Swagger UI."
+  },
+  {
+    "start": 41.5,
+    "seconds": 8.0,
+    "voice": 6.784,
+    "title": "Evidence",
+    "en": "Wonder why a field is required? Use explain. Here, the decision comes from a binding tag on the create request.",
+    "ru": "Почему поле обязательно? Команда explain покажет причину. Здесь это тег binding во входных данных."
+  },
+  {
+    "start": 49.5,
+    "seconds": 7.5,
+    "voice": 6.357333333333333,
+    "title": "Review the change",
+    "en": "Now, back to that rename. Generate again and run diff. It points straight to the response field that disappeared.",
+    "ru": "Вернёмся к переименованию. Сгенерируйте документ ещё раз и запустите diff. Он покажет исчезнувшее поле ответа."
+  },
+  {
+    "start": 57.0,
+    "seconds": 6.5,
+    "voice": 5.269333333333333,
+    "title": "CI",
+    "en": "The command exits with code three. That gives your build a place to pause for a contract review.",
+    "ru": "Команда завершится с кодом 3. На этом шаге сборку можно приостановить для проверки контракта."
+  },
+  {
+    "start": 63.5,
+    "seconds": 7.0,
+    "voice": 5.8453333333333335,
+    "title": "TypeScript",
+    "en": "Generate a TypeScript client with Orval. The compiler flags the old property before the next release.",
+    "ru": "Сгенерируйте TypeScript-клиент через Orval. Компилятор укажет на старое свойство до релиза."
+  },
+  {
+    "start": 70.5,
+    "seconds": 7.5,
+    "voice": 6.741333333333333,
+    "title": "Live HTTP",
+    "en": "Keep the original wire name. Rebuild, and call the running service. The typed client reads item forty-two again.",
+    "ru": "Верните исходное имя в JSON. После пересборки типизированный клиент снова получает товар 42 от работающего сервиса."
+  },
+  {
+    "start": 78.0,
+    "seconds": 9.0,
+    "voice": 8.042666666666667,
+    "title": "Verified",
+    "en": "We tested forty-four server configurations with twenty-two client profiles. Every combination made real HTTP calls.",
+    "ru": "Мы проверили 44 конфигурации серверов с 22 клиентскими профилями. За каждой комбинацией стоят реальные HTTP-запросы."
+  },
+  {
+    "start": 87.0,
+    "seconds": 8.0,
+    "voice": 5.44,
+    "title": "Start here",
+    "en": "Try one route from your own service. Generate the spec, review the result, and share it with your team.",
+    "ru": "Попробуйте один маршрут своего сервиса. Создайте спецификацию, проверьте результат и поделитесь им с командой."
+  }
+]

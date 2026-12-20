@@ -1,0 +1,99 @@
+WEBVTT
+
+00:00:00.180 --> 00:00:04.193
+A teammate renames one JSON field.
+The Go service still builds.
+
+00:00:04.193 --> 00:00:06.614
+Your client still reads the old name.
+
+00:00:07.180 --> 00:00:08.993
+You could find out in production.
+
+00:00:08.993 --> 00:00:12.014
+Or you could see the exact
+change in the pull request.
+
+00:00:12.680 --> 00:00:15.664
+Meet GoSpec. It turns
+the handlers and types
+
+00:00:15.664 --> 00:00:18.581
+you already have into
+an OpenAPI document.
+
+00:00:19.180 --> 00:00:22.254
+Here’s a real Gin route.
+It takes an item ID,
+
+00:00:22.254 --> 00:00:25.465
+then returns an item,
+or a not-found response.
+
+00:00:26.180 --> 00:00:30.191
+Run GoSpec generate in the module.
+No extra annotations.
+
+00:00:30.191 --> 00:00:32.913
+The application never needs to start.
+
+00:00:33.680 --> 00:00:37.980
+The path, its parameter, and both
+responses are now in the spec.
+
+00:00:37.980 --> 00:00:41.138
+Open it in Swagger UI to
+explore the contract.
+
+00:00:41.680 --> 00:00:44.866
+Wonder why a field is required?
+Use explain. Here,
+
+00:00:44.866 --> 00:00:48.754
+the decision comes from a binding
+tag on the create request.
+
+00:00:49.680 --> 00:00:52.857
+Now, back to that rename.
+Generate again and run diff.
+
+00:00:52.857 --> 00:00:56.327
+It points straight to the
+response field that disappeared.
+
+00:00:57.180 --> 00:00:59.149
+The command exits with code three.
+
+00:00:59.149 --> 00:01:02.739
+That gives your build a place
+to pause for a contract review.
+
+00:01:03.680 --> 00:01:06.110
+Generate a TypeScript client with Orval.
+
+00:01:06.110 --> 00:01:09.815
+The compiler flags the old
+property before the next release.
+
+00:01:10.680 --> 00:01:14.886
+Keep the original wire name. Rebuild,
+and call the running service.
+
+00:01:14.886 --> 00:01:17.711
+The typed client reads
+item forty-two again.
+
+00:01:18.180 --> 00:01:23.614
+We tested forty-four server configurations
+with twenty-two client profiles.
+
+00:01:23.614 --> 00:01:26.513
+Every combination made real HTTP calls.
+
+00:01:27.180 --> 00:01:30.240
+Try one route from your own
+service. Generate the spec,
+
+00:01:30.240 --> 00:01:32.910
+review the result,
+and share it with your team.

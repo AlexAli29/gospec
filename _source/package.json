@@ -1,0 +1,13 @@
+{
+  "name": "gospec-pages",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node main.mjs",
+    "check": "python3 check.py"
+  },
+  "devDependencies": {
+    "marked": "18.4.2",
+    "shiki": "4.6.1"
+  }
+}

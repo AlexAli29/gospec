@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /gospec/
+Sitemap: https://alexali29.github.io/gospec/sitemap.xml

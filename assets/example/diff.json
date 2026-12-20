@@ -1,0 +1,1 @@
+[{"Kind":"response","Path":"Item","Detail":"$.id no longer required (breaking), $.id removed (review SDK and wire compatibility), $.identifier now required (compatible)"}]
