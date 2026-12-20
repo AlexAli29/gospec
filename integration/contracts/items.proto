@@ -1,0 +1,18 @@
+syntax = "proto3";
+package items;
+option go_package = "example.org/gateway/api";
+import "google/protobuf/empty.proto";
+service Inventory {
+  rpc ListItems(Search) returns (Page);
+  rpc CreateItem(Create) returns (Item);
+  rpc ReadItem(Path) returns (Item);
+  rpc ChangeItem(Change) returns (Item);
+  rpc RemoveItem(Path) returns (google.protobuf.Empty);
+}
+message Search { string page = 1; }
+message Path { string id = 1; }
+message Item { string id = 1; string name = 2; }
+message Page { string page = 1; repeated Item items = 2; }
+message Create { string name = 1; }
+message Patch { optional string name = 1; }
+message Change { string id = 1; Patch body = 2; }

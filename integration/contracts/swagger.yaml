@@ -1,0 +1,120 @@
+swagger: '2.0'
+info:
+  title: Items
+  version: 1.0.0
+consumes:
+- application/json
+produces:
+- application/json
+paths:
+  /api/v1/items:
+    get:
+      operationId: ListItems
+      parameters:
+      - in: query
+        name: page
+        type: string
+      responses:
+        '200':
+          description: Result page
+          schema:
+            $ref: '#/definitions/Page'
+    post:
+      operationId: CreateItem
+      responses:
+        '201':
+          description: Item created
+          schema:
+            $ref: '#/definitions/Item'
+        '400':
+          description: Failure
+          schema: &id001
+            $ref: '#/definitions/Problem'
+      parameters:
+      - in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/Create'
+  /api/v1/items/{id}:
+    parameters:
+    - in: path
+      name: id
+      required: true
+      type: string
+    get:
+      operationId: ReadItem
+      responses:
+        '200':
+          description: Item found
+          schema:
+            $ref: '#/definitions/Item'
+        '404':
+          description: Failure
+          schema: *id001
+    patch:
+      operationId: ChangeItem
+      responses:
+        '200':
+          description: Item changed
+          schema:
+            $ref: '#/definitions/Item'
+        '400':
+          description: Failure
+          schema: *id001
+      parameters:
+      - in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/Patch'
+    delete:
+      operationId: RemoveItem
+      responses:
+        '204':
+          description: Removed
+definitions:
+  Item:
+    type: object
+    required:
+    - id
+    - name
+    properties:
+      id:
+        type: string
+      name:
+        type: string
+  Create:
+    type: object
+    required:
+    - name
+    properties:
+      name:
+        type: string
+        minLength: 1
+  Patch:
+    type: object
+    properties:
+      name:
+        type: string
+        x-nullable: true
+  Page:
+    type: object
+    required:
+    - items
+    - page
+    properties:
+      page:
+        type: string
+      items:
+        type: array
+        x-nullable: true
+        items:
+          $ref: '#/definitions/Item'
+  Problem:
+    type: object
+    required:
+    - message
+    properties:
+      message:
+        type: string

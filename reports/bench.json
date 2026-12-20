@@ -1,0 +1,107 @@
+{
+  "arch": "amd64",
+  "cpus": 12,
+  "go": "go1.27.4-X:nodwarf5",
+  "os": "linux",
+  "results": [
+    {
+      "Size": 100,
+      "Run": "cold",
+      "ElapsedMS": 257,
+      "PeakRSSKiB": 15684,
+      "AllocBytes": 10147840,
+      "Mallocs": 87602,
+      "OutputBytes": 41445,
+      "Hits": 0,
+      "Nodes": 1913
+    },
+    {
+      "Size": 100,
+      "Run": "warm",
+      "ElapsedMS": 88,
+      "PeakRSSKiB": 15272,
+      "AllocBytes": 490088,
+      "Mallocs": 4954,
+      "OutputBytes": 41445,
+      "Hits": 1,
+      "Nodes": 0
+    },
+    {
+      "Size": 100,
+      "Run": "edit",
+      "ElapsedMS": 285,
+      "PeakRSSKiB": 16040,
+      "AllocBytes": 9520288,
+      "Mallocs": 86769,
+      "OutputBytes": 41446,
+      "Hits": 0,
+      "Nodes": 1913
+    },
+    {
+      "Size": 1000,
+      "Run": "cold",
+      "ElapsedMS": 331,
+      "PeakRSSKiB": 25072,
+      "AllocBytes": 31438256,
+      "Mallocs": 291112,
+      "OutputBytes": 399645,
+      "Hits": 0,
+      "Nodes": 19013
+    },
+    {
+      "Size": 1000,
+      "Run": "warm",
+      "ElapsedMS": 75,
+      "PeakRSSKiB": 24772,
+      "AllocBytes": 843264,
+      "Mallocs": 4965,
+      "OutputBytes": 399645,
+      "Hits": 1,
+      "Nodes": 0
+    },
+    {
+      "Size": 1000,
+      "Run": "edit",
+      "ElapsedMS": 319,
+      "PeakRSSKiB": 28240,
+      "AllocBytes": 30525376,
+      "Mallocs": 291026,
+      "OutputBytes": 399646,
+      "Hits": 0,
+      "Nodes": 19013
+    },
+    {
+      "Size": 10000,
+      "Run": "cold",
+      "ElapsedMS": 859,
+      "PeakRSSKiB": 112524,
+      "AllocBytes": 249922240,
+      "Mallocs": 2335032,
+      "OutputBytes": 3999645,
+      "Hits": 0,
+      "Nodes": 190013
+    },
+    {
+      "Size": 10000,
+      "Run": "warm",
+      "ElapsedMS": 83,
+      "PeakRSSKiB": 112524,
+      "AllocBytes": 4432560,
+      "Mallocs": 4934,
+      "OutputBytes": 3999645,
+      "Hits": 1,
+      "Nodes": 0
+    },
+    {
+      "Size": 10000,
+      "Run": "edit",
+      "ElapsedMS": 865,
+      "PeakRSSKiB": 113136,
+      "AllocBytes": 249901576,
+      "Mallocs": 2334966,
+      "OutputBytes": 3999646,
+      "Hits": 0,
+      "Nodes": 190013
+    }
+  ]
+}

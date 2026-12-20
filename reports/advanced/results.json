@@ -1,0 +1,166 @@
+{
+  "tree": "b486fe88c979fce62e6c7971fb79c3ddd874099ab57e69df5c0cd65ddfd90acc",
+  "os": "linux/x64",
+  "node": "v26.15.1",
+  "go": "go version go1.27.4-X:nodwarf5 linux/amd64",
+  "documents": {
+    "3.1.2": "a53ea0c47da639b5b57756ea243e8655f3ae093c3d8954e581eb155273ef6cca",
+    "3.0.4": "cfe32d295aca8efe3b50e54dff4e06580df0ca91d3a3a6b3f064436377c30898"
+  },
+  "profiles": {
+    "F01-fetch": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 5.744,
+      "log": "F01-fetch.log",
+      "command": "node integration/sdk/advanced-run.mjs F01-fetch"
+    },
+    "F01-tags": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 4.111,
+      "log": "F01-tags.log",
+      "command": "node integration/sdk/advanced-run.mjs F01-tags"
+    },
+    "F02-axios": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 4.251,
+      "log": "F02-axios.log",
+      "command": "node integration/sdk/advanced-run.mjs F02-axios"
+    },
+    "F02-react-query": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 5.391,
+      "log": "F02-react-query.log",
+      "command": "node integration/sdk/advanced-run.mjs F02-react-query"
+    },
+    "F03-vue-query": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 7.864,
+      "log": "F03-vue-query.log",
+      "command": "node integration/sdk/advanced-run.mjs F03-vue-query"
+    },
+    "F03-zod": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 6.605,
+      "log": "F03-zod.log",
+      "command": "node integration/sdk/advanced-run.mjs F03-zod"
+    },
+    "F04-openapi-fetch": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 5.862,
+      "log": "F04-openapi-fetch.log",
+      "command": "node integration/sdk/advanced-run.mjs F04-openapi-fetch"
+    },
+    "F05-sdk": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 5.032,
+      "log": "F05-sdk.log",
+      "command": "node integration/sdk/advanced-run.mjs F05-sdk"
+    },
+    "F05-tanstack": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 5.188,
+      "log": "F05-tanstack.log",
+      "command": "node integration/sdk/advanced-run.mjs F05-tanstack"
+    },
+    "F05-zod": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 10.154,
+      "log": "F05-zod.log",
+      "command": "node integration/sdk/advanced-run.mjs F05-zod"
+    },
+    "F06-client": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 7.021,
+      "log": "F06-client.log",
+      "command": "node integration/sdk/advanced-run.mjs F06-client"
+    },
+    "F06-react-query": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 5.902,
+      "log": "F06-react-query.log",
+      "command": "node integration/sdk/advanced-run.mjs F06-react-query"
+    },
+    "F06-zod": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 6.943,
+      "log": "F06-zod.log",
+      "command": "node integration/sdk/advanced-run.mjs F06-zod"
+    },
+    "F07-fetch": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 5.88,
+      "log": "F07-fetch.log",
+      "command": "node integration/sdk/advanced-run.mjs F07-fetch"
+    },
+    "F08-axios": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 5.712,
+      "log": "F08-axios.log",
+      "command": "node integration/sdk/advanced-run.mjs F08-axios"
+    },
+    "F09-angular": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 14.227,
+      "log": "F09-angular.log",
+      "command": "node integration/sdk/advanced-run.mjs F09-angular"
+    },
+    "F10-rtk": {
+      "status": "PASS",
+      "dialect": "3.0.4",
+      "seconds": 5.655,
+      "log": "F10-rtk.log",
+      "command": "node integration/sdk/advanced-run.mjs F10-rtk"
+    },
+    "F11-fetch": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 5.899,
+      "log": "F11-fetch.log",
+      "command": "node integration/sdk/advanced-run.mjs F11-fetch"
+    },
+    "F11-axios": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 5.606,
+      "log": "F11-axios.log",
+      "command": "node integration/sdk/advanced-run.mjs F11-axios"
+    },
+    "F11-modular-fetch": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 5.316,
+      "log": "F11-modular-fetch.log",
+      "command": "node integration/sdk/advanced-run.mjs F11-modular-fetch"
+    },
+    "F11-modular-axios": {
+      "status": "PASS",
+      "dialect": "3.1.2",
+      "seconds": 5.861,
+      "log": "F11-modular-axios.log",
+      "command": "node integration/sdk/advanced-run.mjs F11-modular-axios"
+    },
+    "F12-fetch": {
+      "status": "PASS",
+      "dialect": "3.0.4",
+      "seconds": 4.766,
+      "log": "F12-fetch.log",
+      "command": "node integration/sdk/advanced-run.mjs F12-fetch"
+    }
+  }
+}

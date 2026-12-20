@@ -1,0 +1,64 @@
+# GoSpec
+
+GoSpec reads Go packages and generates an OpenAPI document without starting the application. The [local Linux release check](reports/verification.md) passed. Check [GitHub Actions](https://github.com/AlexAli29/gospec/actions/workflows/check.yml) for native Linux, macOS and Windows results. Review the compatibility limits below before release. See [the test plan](PLAN.md), [live progress](STATUS.md) and [the client matrix](reports/matrix.md).
+
+## Quick start
+
+Use Go 1.26 or newer. Install from this checkout, then point the binary at a Go module with dependencies already available.
+
+```sh
+go build -o .work/gospec ./cmd/gospec
+go -C integration/gin mod download
+.work/gospec generate -dir integration/gin -o .work/items.json -strict
+.work/gospec validate .work/items.json
+.work/gospec explain -dir integration/gin 'POST /api/v1/items'
+```
+
+For installation on PATH, run `go install ./cmd/gospec` in this repository. In the target project run `gospec generate`. The default destination is `openapi.json` relative to the current directory. Use `-o -` for stdout. Source comments and ordinary JSON and validation tags supply descriptions and constraints.
+
+|Command|Behavior|
+|---|---|
+|generate|Accepts package patterns after flags, or use `-packages ./api/...,./models/...`.|
+|validate FILE|Checks JSON or YAML structure, path parameters, statuses, references and uniqueness locally. Add the external validators for release checks.|
+|explain FILTER|Prints matching route, request, response and field decisions as JSON.|
+|diff OLD NEW|Reports structural changes by area. Exit 3 indicates changes requiring review.|
+|watch|Polls Go files under the target directory. Keeps the last output on failure.|
+|serve|Builds once and serves local documentation at `http://127.0.0.1:8080/` with the document at `/spec`. Stop with Ctrl+C.|
+|init|Creates `cmd/openapi/main.go` using exclusive create. Add the library to the tools module before compiling it.|
+
+Use `-tags archive`, `-tests`, `-timeout 1m`, `-source-bytes 134217728`, `-spec 3.1`, `-format yaml` and `-report diagnostics.json` as needed. The CLI uses exit 0 on success, 1 on analysis, validation or I/O failure and 2 for usage errors. Use `-strict` to reject detected gaps and empty output. Review the coverage boundaries below even when strict generation succeeds.
+
+## Library
+
+```go
+spec := gospec.New().
+    Title("Inventory").Version("1.0.0").
+    Requests(gospec.RequiredByDefault(false), gospec.NullablePointers(true)).
+    Responses(gospec.RequiredByDefault(true), gospec.RespectOmitEmpty(true),
+        gospec.NullablePointers(true), gospec.NullableSlices(false), gospec.NullableMaps(false)).
+    ValidationTags("binding", "validate").
+    Output("docs/openapi.json")
+err := spec.Generate(ctx)
+```
+
+Import `github.com/AlexAli29/gospec`. [The separate tool](examples/tool/main.go) uses a local module replacement and never adds GoSpec to the Gin module. Run `go -C examples/tool run .` from this checkout. See [API and extensions](docs/api.md) and [verification](docs/testing.md).
+
+## Moving from Swaggo
+
+1. Keep the current Swagger document and annotations for comparison. Identify build tags and entry packages used to register the deployed handlers.
+2. Generate to a new path with `gospec generate -strict -o candidate.json`. Check registered methods, auth, binding, response statuses and actual bytes against the candidate. Use `explain` to locate the source. GoSpec does not interpret Swaggo directives.
+3. Express missing application-specific semantics in an explicitly invoked Go tool. Review the generated SDK and compile the existing consumers. Treat the built-in diff as a change inventory.
+4. Retire annotations only after the application-specific contract and compatibility checks pass.
+
+## Boundaries
+
+The analyzer follows typed syntax in the selected packages. Calls across unselected packages, reflection, conditional registrations, interface dispatch, middleware, non-JSON codecs and custom marshalers can be missed or misclassified. A strict success does not prove completeness. Authorization must be reviewed independently. Never expose an API based solely on inferred security. The CLI runs the Go build tools for package metadata and compiled exports. It does not run application entry points, tests, code generators or discovered configuration. Use a sandbox without credentials for untrusted code, especially for CGO. The default loader uses readonly module mode or a detected vendor tree. Set `GOPROXY=off` for offline operation with a populated module cache.
+
+|Dialect|Current scope|
+|---|---|
+|3.1.2|Primary JSON Schema output, explicit null branches and directional components.|
+|3.2.1|Common operation subset. No 3.2-specific streaming guarantees.|
+|3.0.4|Simple nullable types, bounds and base64. Unsupported null unions return errors.|
+|Swagger 2.0|Basic bodies, parameters and responses. Mixed media by status and nullable unions are rejected.|
+
+Unsupported feature detection is incomplete. Schema keywords injected by plugins need a separate dialect-aware review. The common matrix covers 44 HTTP stacks and 22 client variants. See [the results and outstanding scope](reports/verification.md) before relying on any particular deployment profile.

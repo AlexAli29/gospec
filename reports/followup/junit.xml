@@ -1,0 +1,2862 @@
+<testsuite tests="968" failures="0" skipped="946">
+  <testcase name="mux-classic/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-classic/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="mux-modern/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handler/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlerfunc/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="servehttp/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="nested/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bare/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="chi-old/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gorilla/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprouter/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="httprate/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="handlers/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fast-router/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ozzo/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goji/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gin-old/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo4/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="echo5/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber2/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fiber3/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="beego/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="iris/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="buffalo/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="fasthttp/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="restful/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="zero/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kratos/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="kit/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-gin/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="huma-chi/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="goa/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-chi/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="oapi-gin/F01-fetch" time="16.305858707"></testcase>
+  <testcase name="oapi-gin/F01-tags" time="19.625864598"></testcase>
+  <testcase name="oapi-gin/F02-axios" time="16.38406017"></testcase>
+  <testcase name="oapi-gin/F02-react-query" time="19.766522174"></testcase>
+  <testcase name="oapi-gin/F03-vue-query" time="22.635351142"></testcase>
+  <testcase name="oapi-gin/F03-zod" time="20.420098682"></testcase>
+  <testcase name="oapi-gin/F04-openapi-fetch" time="16.565257564"></testcase>
+  <testcase name="oapi-gin/F05-sdk" time="13.671742001"></testcase>
+  <testcase name="oapi-gin/F05-tanstack" time="15.236799151"></testcase>
+  <testcase name="oapi-gin/F05-zod" time="17.560925215"></testcase>
+  <testcase name="oapi-gin/F06-client" time="15.753898447"></testcase>
+  <testcase name="oapi-gin/F06-react-query" time="21.112986899"></testcase>
+  <testcase name="oapi-gin/F06-zod" time="19.647081664"></testcase>
+  <testcase name="oapi-gin/F07-fetch" time="18.102609098"></testcase>
+  <testcase name="oapi-gin/F08-axios" time="15.939246147"></testcase>
+  <testcase name="oapi-gin/F09-angular" time="37.749541812"></testcase>
+  <testcase name="oapi-gin/F10-rtk" time="18.3374875"></testcase>
+  <testcase name="oapi-gin/F11-fetch" time="14.52957018"></testcase>
+  <testcase name="oapi-gin/F11-axios" time="18.719425733"></testcase>
+  <testcase name="oapi-gin/F11-modular-fetch" time="14.234352733"></testcase>
+  <testcase name="oapi-gin/F11-modular-axios" time="18.508802718"></testcase>
+  <testcase name="oapi-gin/F12-fetch" time="16.569572419"></testcase>
+  <testcase name="ogen/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="ogen/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="swagger/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="gateway/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-http/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="custom-fast/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="registry/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="dual/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="external/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F01-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F01-tags" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F02-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F02-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F03-vue-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F03-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F04-openapi-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F05-sdk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F05-tanstack" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F05-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F06-client" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F06-react-query" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F06-zod" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F07-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F08-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F09-angular" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F10-rtk" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F11-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F11-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F11-modular-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F11-modular-axios" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+  <testcase name="bunrouter/F12-fetch" time="0">
+    <skipped>NOT_RUN</skipped>
+  </testcase>
+</testsuite>

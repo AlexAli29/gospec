@@ -1,0 +1,16 @@
+go version go1.26.12 linux/amd64
+ok  	github.com/AlexAli29/gospec	39.870s
+ok  	github.com/AlexAli29/gospec/cmd/check	0.001s
+ok  	github.com/AlexAli29/gospec/cmd/gospec	0.278s
+ok  	github.com/AlexAli29/gospec/cmd/matrix	0.002s
+?   	github.com/AlexAli29/gospec/cmd/scale	[no test files]
+ok  	github.com/AlexAli29/gospec/internal/registry	0.002s
+ok  	github.com/AlexAli29/gospec/observe	0.002s
+go version go1.27.5 linux/amd64
+ok  	github.com/AlexAli29/gospec	24.956s
+ok  	github.com/AlexAli29/gospec/cmd/check	0.001s
+ok  	github.com/AlexAli29/gospec/cmd/gospec	0.208s
+ok  	github.com/AlexAli29/gospec/cmd/matrix	0.002s
+?   	github.com/AlexAli29/gospec/cmd/scale	[no test files]
+ok  	github.com/AlexAli29/gospec/internal/registry	0.003s
+ok  	github.com/AlexAli29/gospec/observe	0.002s

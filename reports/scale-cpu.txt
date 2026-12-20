@@ -1,0 +1,23 @@
+File: bench.test
+Build ID: 01b9335d8b518a00a23132bd8879b38f18bcd06e
+Type: cpu
+Time: 2026-12-20 04:46:33 EST
+Duration: 1.75s, Total samples = 1000ms (57.24%)
+Showing nodes accounting for 430ms, 43.00% of 1000ms total
+Showing top 15 nodes out of 270
+      flat  flat%   sum%        cum   cum%
+      60ms  6.00%  6.00%      120ms 12.00%  runtime.scanObjectsSmall
+      50ms  5.00% 11.00%      200ms 20.00%  github.com/AlexAli29/gospec.(*frame).eval
+      40ms  4.00% 15.00%       50ms  5.00%  internal/runtime/maps.(*Iter).Next
+      30ms  3.00% 18.00%       30ms  3.00%  crypto/internal/fips140/sha256.blockAVX2
+      30ms  3.00% 21.00%       30ms  3.00%  encoding/json/internal/jsonwire.ConsumeSimpleString
+      30ms  3.00% 24.00%       70ms  7.00%  runtime.mallocgcSmallScanNoHeader
+      30ms  3.00% 27.00%       30ms  3.00%  runtime.memmove
+      20ms  2.00% 29.00%      140ms 14.00%  github.com/AlexAli29/gospec.(*frame).httpCall
+      20ms  2.00% 31.00%       20ms  2.00%  internal/runtime/maps.(*Iter).Init
+      20ms  2.00% 33.00%       20ms  2.00%  internal/runtime/maps.(*Map).getWithoutKeySmallFastStr
+      20ms  2.00% 35.00%       20ms  2.00%  internal/runtime/maps.ctrlGroup.matchH2 (inline)
+      20ms  2.00% 37.00%       20ms  2.00%  internal/runtime/maps.memHashAES
+      20ms  2.00% 39.00%       20ms  2.00%  runtime.(*mspan).init
+      20ms  2.00% 41.00%       20ms  2.00%  runtime.(*mspan).moveInlineMarks
+      20ms  2.00% 43.00%       20ms  2.00%  runtime.memclrNoHeapPointers

@@ -1,0 +1,7 @@
+/.work/
+/dist/
+node_modules/
+integration/sdk/run-*/
+*.test
+*.prof
+integration/sdk/*/run-*/

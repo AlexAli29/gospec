@@ -1,0 +1,8814 @@
+{
+ "go": {
+  "github.com/BurntSushi/toml@v1.2.1": {
+   "notices": {
+    "COPYING": [
+     "MIT",
+     "d21cb1c60785d6d3a84a7059323ccafc45c645b1bbda281c76a62d66ad2d7dc3"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/BurntSushi/toml@v1.6.0": {
+   "notices": {
+    "COPYING": [
+     "MIT",
+     "d21cb1c60785d6d3a84a7059323ccafc45c645b1bbda281c76a62d66ad2d7dc3"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/CloudyKit/fastprinter@v0.0.0-20251202014920-1725d2651bd4": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "b6da0afb379932657f6065dbf38169c7b62b76f046480d1d68292a66d20d3d66"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/CloudyKit/jet/v6@v6.3.3": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/Joker/jade@v1.1.3": {
+   "notices": {
+    "LICENSE.md": [
+     "BSD-3-Clause",
+     "119c8eaebb0e0ea931e6ebec91ca47e0f140f9b7e132e5a9fc26f5146a864c2b"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/Shopify/goreferrer@v0.0.0-20250617153402-88c1d9a79b05": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "50f1455a8c576e9d1c1cc2cc987fe4a22ca35a6b7f2ba3a40e7edc874d31c252"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/andybalholm/brotli@v1.3.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/apapsch/go-jsonmerge/v2@v2.0.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "80c0c1f258e2364312f46c5f6dc1a6ced27593f889d2146369e0b1ae033ecff6"
+    ]
+   },
+   "uses": [
+    "integration/oapi-chi",
+    "integration/oapi-gin"
+   ]
+  },
+  "github.com/aymerick/douceur@v0.2.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a91ec19456c4efb3d9fc22dc9c1ec60ec3701a9e8f4be511ebcf908c04288ffb"
+    ]
+   },
+   "uses": [
+    "integration/buffalo",
+    "integration/iris"
+   ]
+  },
+  "github.com/beego/beego/v2@v2.3.10": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "8e1e4acfb1b3a6ca9d83a93c4a9edcc74629476e75ccd4abb44c0facfb424573"
+    ]
+   },
+   "uses": [
+    "integration/beego"
+   ]
+  },
+  "github.com/beorn7/perks@v1.0.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "0db7c9ebb3717e526f34f87dd1ee8bc77d36846e29cb0cec9246f7138fbe962b"
+    ]
+   },
+   "uses": [
+    "integration/beego"
+   ]
+  },
+  "github.com/bytedance/gopkg@v0.1.3": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+   },
+   "uses": [
+    "testdata/codecs"
+   ]
+  },
+  "github.com/bytedance/sonic/loader@v0.5.3": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+   },
+   "uses": [
+    "testdata/codecs"
+   ]
+  },
+  "github.com/bytedance/sonic@v1.16.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+   },
+   "uses": [
+    "testdata/codecs"
+   ]
+  },
+  "github.com/cespare/xxhash/v2@v2.3.0": {
+   "notices": {
+    "LICENSE.txt": [
+     "MIT",
+     "f566a9f97bacdaf00d9f21dd991e81dc11201c4e016c86b470799429a1c9a79c"
+    ]
+   },
+   "uses": [
+    "integration/beego",
+    "integration/ogen",
+    "integration/zero"
+   ]
+  },
+  "github.com/cloudwego/base64x@v0.1.6": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "LICENSE-APACHE": [
+     "Apache-2.0",
+     "69849221bfb90053de2134ef5e6d540287b4b98062326492f1f96f5da685524b"
+    ]
+   },
+   "uses": [
+    "testdata/codecs"
+   ]
+  },
+  "github.com/danielgtaylor/huma/v2@v2.41.0": {
+   "notices": {
+    "LICENSE.md": [
+     "MIT",
+     "8581fc55ebc53d30053517be42affdd6a9cb829188d054d0846b85201e21583d"
+    ]
+   },
+   "uses": [
+    "integration/huma-chi",
+    "integration/huma-gin"
+   ]
+  },
+  "github.com/dlclark/regexp2/v2@v2.13.3": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "9be5d04bb4d706914d5bf943710da4afeb42048f7c529902fb57c82762a991a9"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "github.com/docker/go-units@v0.5.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "ba3065d2f4b11bb42a0f7b708b021d1c28fa45d097b3eab3e7db9ab4745040d1"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/emicklei/go-restful/v3@v3.14.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "bf4c2b4f64abc0b760f62c766f0dd5e735a8f1335d5cf2f83db5db65e01399ab"
+    ]
+   },
+   "uses": [
+    "integration/restful"
+   ]
+  },
+  "github.com/fasthttp/router@v1.5.4": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "6597aa1ce5b43f836d4557c9e134f7619cbd83889a0eccda3e2d77571c8cb219"
+    ]
+   },
+   "uses": [
+    "integration/custom-fast",
+    "integration/fast-router"
+   ]
+  },
+  "github.com/fatih/color@v1.13.0": {
+   "notices": {
+    "LICENSE.md": [
+     "MIT",
+     "de95ed802d2f90e3c72cb3c9a927cca5f2aec234a3ef1250232db0f8178b2d93"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/fatih/color@v1.19.0": {
+   "notices": {
+    "LICENSE.md": [
+     "MIT",
+     "de95ed802d2f90e3c72cb3c9a927cca5f2aec234a3ef1250232db0f8178b2d93"
+    ]
+   },
+   "uses": [
+    "integration/ogen",
+    "integration/zero"
+   ]
+  },
+  "github.com/fatih/structs@v1.1.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "8f09e42906e1a3c7bd39629a17225b3b62f25783444d8d75ad5d6657916915df"
+    ]
+   },
+   "uses": [
+    "integration/buffalo",
+    "integration/iris"
+   ]
+  },
+  "github.com/felixge/httpsnoop@v1.0.1": {
+   "notices": {
+    "LICENSE.txt": [
+     "MIT",
+     "8108e14b5cb2b6bcd51583d3849ef0c2b5c4de61758256c20308bc70d1775dbb"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/felixge/httpsnoop@v1.0.3": {
+   "notices": {
+    "LICENSE.txt": [
+     "MIT",
+     "8108e14b5cb2b6bcd51583d3849ef0c2b5c4de61758256c20308bc70d1775dbb"
+    ]
+   },
+   "uses": [
+    "integration/handlers"
+   ]
+  },
+  "github.com/felixge/httpsnoop@v1.1.0": {
+   "notices": {
+    "LICENSE.txt": [
+     "MIT",
+     "8108e14b5cb2b6bcd51583d3849ef0c2b5c4de61758256c20308bc70d1775dbb"
+    ]
+   },
+   "uses": [
+    "."
+   ]
+  },
+  "github.com/flosch/pongo2/v4@v4.0.2": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a2f7125b57367cc989d799010f65d329a1c49572174fc3996716db6d0cabb4bd"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/fsnotify/fsnotify@v1.6.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "2dfbe6d2b5eb18b55148f3805d88648a09e0d17e38428123259afb08c8996e37"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gabriel-vasile/mimetype@v1.4.12": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "b5a867655833aca9e27c97e28e43dcfc62be0ba0e84f24157afedf8fdaaa2fc1"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "github.com/gabriel-vasile/mimetype@v1.4.16": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "b5a867655833aca9e27c97e28e43dcfc62be0ba0e84f24157afedf8fdaaa2fc1"
+    ]
+   },
+   "uses": [
+    "integration/huma-gin",
+    "testdata/validation"
+   ]
+  },
+  "github.com/gabriel-vasile/mimetype@v1.4.8": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "b5a867655833aca9e27c97e28e43dcfc62be0ba0e84f24157afedf8fdaaa2fc1"
+    ]
+   },
+   "uses": [
+    "integration/gin-old"
+   ]
+  },
+  "github.com/gin-contrib/sse@v1.1.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "03458b6d5828e1be1127ca2adf122572eb574fc47b56190c3b38203b8b2a98d0"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/gin-old",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "github.com/gin-contrib/sse@v1.2.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "03458b6d5828e1be1127ca2adf122572eb574fc47b56190c3b38203b8b2a98d0"
+    ]
+   },
+   "uses": [
+    "integration/huma-gin"
+   ]
+  },
+  "github.com/gin-gonic/gin@v1.11.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "03458b6d5828e1be1127ca2adf122572eb574fc47b56190c3b38203b8b2a98d0"
+    ]
+   },
+   "uses": [
+    "integration/gin-old"
+   ]
+  },
+  "github.com/gin-gonic/gin@v1.12.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "03458b6d5828e1be1127ca2adf122572eb574fc47b56190c3b38203b8b2a98d0"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/huma-gin",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "github.com/go-chi/chi/v5@v5.4.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a2d51b7515acfaff2f7a88688650f2fc4fd99561383e72bba2305e3db59a1647"
+    ]
+   },
+   "uses": [
+    "integration/chi-old"
+   ]
+  },
+  "github.com/go-chi/chi/v5@v5.5.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a2d51b7515acfaff2f7a88688650f2fc4fd99561383e72bba2305e3db59a1647"
+    ]
+   },
+   "uses": [
+    "integration/chi",
+    "integration/dual",
+    "integration/goa",
+    "integration/httprate",
+    "integration/huma-chi",
+    "integration/oapi-chi"
+   ]
+  },
+  "github.com/go-chi/httprate@v0.16.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "60637da22f572edd4c63ea114040e91cd7a5f8ec78b8a7e5c3ff6d3c5643d548"
+    ]
+   },
+   "uses": [
+    "integration/httprate"
+   ]
+  },
+  "github.com/go-faster/errors@v0.8.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "github.com/go-faster/jx@v1.2.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "3247931083f058b00760a3c32a9ca0962c05e4d562ad2ffcc1753451fa8d4486"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "github.com/go-faster/yaml@v0.4.6": {
+   "notices": {
+    "LICENSE-APACHE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "LICENSE-MIT": [
+     "MIT",
+     "c68096e19e91a47dacc81ff5fb1c64732b3cec55fdf70865da69f9b01cf1945c"
+    ],
+    "NOTICE": [
+     "Apache-2.0",
+     "d18f6323b71b0b768bb5e9616e36da390fbd39369a81807cca352de4e4e6aa0b"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "github.com/go-kit/kit@v0.13.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a74c808deaf82d4e03c8d5e8c7c82dafef74b05187f6f797cfb83afecf553837"
+    ]
+   },
+   "uses": [
+    "integration/kit"
+   ]
+  },
+  "github.com/go-kit/log@v0.2.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "1ea87f17c186a528a91ff8d81073d9ee434f40a3ad8067d83158f5c5188c0be2"
+    ]
+   },
+   "uses": [
+    "integration/kit"
+   ]
+  },
+  "github.com/go-kratos/kratos/v3@v3.0.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "3b44929bdd575a570c42165d4fd4eac57a5055745d2ecf3f121aa6a084cf9230"
+    ]
+   },
+   "uses": [
+    "integration/kratos"
+   ]
+  },
+  "github.com/go-logfmt/logfmt@v0.5.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "1b582013d963b973548e8a51b99fc2e8e1937855698c6a7b460886ac2e90017e"
+    ]
+   },
+   "uses": [
+    "integration/kit"
+   ]
+  },
+  "github.com/go-logr/logr@v1.4.4": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "github.com/go-logr/stdr@v1.2.2": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "github.com/go-openapi/analysis@v1.0.4": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/core/json@v0.0.5": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/errors@v0.22.9": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/go-yaml@v0.0.6": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "NOTICE": [
+     "Apache-2.0",
+     "34923c3764e2d74679d509be84defa7e3b1d63f550cca27260d9ab009dd1b77a"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/jsonpointer@v1.0.4": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "NOTICE": [
+     "Apache-2.0",
+     "05b8a1ce6ce54812980d27a99019687af7e40d6ad2e1ea70c1d537d682a90188"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/jsonreference@v1.0.4": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ],
+    "NOTICE": [
+     "Apache-2.0",
+     "9d5bd59fec685963e813e1f055ea35f27beff3a371199883cb0f71be3ee21f6a"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/loads@v0.26.1": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/runtime/server-middleware@v0.34.1": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/runtime@v0.34.1": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ],
+    "NOTICE": [
+     "Apache-2.0",
+     "718322e018bd31b7b96b1780292bd88869c4afe58d4d19417c8a934dc0511b8f"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/spec@v1.0.4": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ],
+    "license.go": [
+     "REVIEW",
+     "779a85656a126e20f906833841187ebbe3511dc8ed71ddf9f37a49fbd6bb25da"
+    ],
+    "license_test.go": [
+     "REVIEW",
+     "04e4a15b49467a7cec012d18ed3edd968451491cdc2e2cadae38d0847da93fa7"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/strfmt@v0.28.1": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/swag/cmdutils@v0.31.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/swag/conv@v0.31.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/swag/fileutils@v0.30.1": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/swag/jsonutils@v0.31.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/swag/loading@v0.30.1": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/swag/mangling@v0.30.1": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/swag/netutils@v0.31.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/swag/pools@v0.31.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/swag/stringutils@v0.30.1": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/swag/typeutils@v0.31.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/swag/yamlutils@v0.30.1": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-openapi/validate@v1.0.6": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/go-ozzo/ozzo-routing/v2@v2.6.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "caa932df46551b53643952fe03b351d55db97be73b5393b986dcf6b05d3c416a"
+    ]
+   },
+   "uses": [
+    "integration/ozzo"
+   ]
+  },
+  "github.com/go-ozzo/ozzo-validation/v4@v4.7.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "caa932df46551b53643952fe03b351d55db97be73b5393b986dcf6b05d3c416a"
+    ]
+   },
+   "uses": [
+    "testdata/validation"
+   ]
+  },
+  "github.com/go-playground/form/v4@v4.3.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a55d0c6e1a35ee6cf13afb4bbc3c8801cc570d7ac8edcd5e4503892f1c7ff4f7"
+    ]
+   },
+   "uses": [
+    "integration/kratos"
+   ]
+  },
+  "github.com/go-playground/form/v4@v4.5.2": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a55d0c6e1a35ee6cf13afb4bbc3c8801cc570d7ac8edcd5e4503892f1c7ff4f7"
+    ]
+   },
+   "uses": [
+    "testdata/validation"
+   ]
+  },
+  "github.com/go-playground/locales@v0.14.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a1a5ca382f9e8c646fa05240a74a6554bbc3084b5675f84c9eaafd3d95686612"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/gin-old",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "github.com/go-playground/locales@v0.14.2": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a1a5ca382f9e8c646fa05240a74a6554bbc3084b5675f84c9eaafd3d95686612"
+    ]
+   },
+   "uses": [
+    "integration/huma-gin",
+    "testdata/validation"
+   ]
+  },
+  "github.com/go-playground/universal-translator@v0.18.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a55d0c6e1a35ee6cf13afb4bbc3c8801cc570d7ac8edcd5e4503892f1c7ff4f7"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/gin-old",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "github.com/go-playground/universal-translator@v0.18.2": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a55d0c6e1a35ee6cf13afb4bbc3c8801cc570d7ac8edcd5e4503892f1c7ff4f7"
+    ]
+   },
+   "uses": [
+    "integration/huma-gin",
+    "testdata/validation"
+   ]
+  },
+  "github.com/go-playground/validator/v10@v10.27.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "9e321f6a1db81616a6c344d3aefddf9834fef23bdd913eae0db283dfa6753dff"
+    ]
+   },
+   "uses": [
+    "integration/gin-old"
+   ]
+  },
+  "github.com/go-playground/validator/v10@v10.30.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "9e321f6a1db81616a6c344d3aefddf9834fef23bdd913eae0db283dfa6753dff"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "github.com/go-playground/validator/v10@v10.30.6": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "9e321f6a1db81616a6c344d3aefddf9834fef23bdd913eae0db283dfa6753dff"
+    ]
+   },
+   "uses": [
+    "integration/huma-gin",
+    "testdata/validation"
+   ]
+  },
+  "github.com/go-viper/mapstructure/v2@v2.5.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "22adc4abdece712a737573672f082fd61ac2b21df878efb87ffcff4354a07f26"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/gobuffalo/buffalo@v1.1.4": {
+   "notices": {
+    "LICENSE.txt": [
+     "MIT",
+     "1299b0bd3492107a8c89944819b8d6c25f9471c54938f655c2822d5b7fdbc77d"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gobuffalo/envy@v1.10.2": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "ef17bc3d5eb7d54cc61a84bd35a217899cafc00117cce802852c53243a3fd415"
+    ],
+    "LICENSE.txt": [
+     "MIT",
+     "5f6c185ba65f93f995164534617da46db9d649459a99ecd3029d44151e004908"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gobuffalo/events@v1.4.3": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "ef17bc3d5eb7d54cc61a84bd35a217899cafc00117cce802852c53243a3fd415"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gobuffalo/flect@v1.0.3": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "ef17bc3d5eb7d54cc61a84bd35a217899cafc00117cce802852c53243a3fd415"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gobuffalo/github_flavored_markdown@v1.1.4": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "2c4f9672fedf96bcac9ae5c1dd6ae5c3981826cc7c8d649f53a9b2c46af81636"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gobuffalo/helpers@v0.6.10": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "ef17bc3d5eb7d54cc61a84bd35a217899cafc00117cce802852c53243a3fd415"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gobuffalo/logger@v1.0.7": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "ef17bc3d5eb7d54cc61a84bd35a217899cafc00117cce802852c53243a3fd415"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gobuffalo/meta@v0.3.3": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "ef17bc3d5eb7d54cc61a84bd35a217899cafc00117cce802852c53243a3fd415"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gobuffalo/plush/v5@v5.0.11": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "59842d9f028cf738e82192c25a7c04463e2e0e4084a3261a6544f11318140326"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gobuffalo/refresh@v1.13.3": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "77ee12e571980d0f97d5518bcec58d3f672154bc0d8ab6c8a44bc03839d3158e"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gobuffalo/tags/v3@v3.1.4": {
+   "notices": {
+    "LICENSE.txt": [
+     "MIT",
+     "3cfad956a0c4f94bc2ce5c8182677831df79699c9b51bad453797480628bed4c"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gobuffalo/validate/v3@v3.3.3": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "798e99f229541d6ceb275af7780f305ba34660478767c6ce228f2880389e287c"
+    ],
+    "LICENSE.txt": [
+     "MIT",
+     "8f2079c2c071a0ad5675cee945e57bc1e2babac8fde0eb03f71f5351e53fd12c"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/goccy/go-json@v0.12.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a707cd425201945d57500566c47c74dc9fb8cd02ef91b9a761abddeb2401e6a7"
+    ]
+   },
+   "uses": [
+    "testdata/codecs"
+   ]
+  },
+  "github.com/goccy/go-yaml@v1.18.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "43fe703ea9ebe27f0a6e5d2a1f6dd094fbe324251c743498f3ec19986d7349cd"
+    ]
+   },
+   "uses": [
+    "integration/gin-old"
+   ]
+  },
+  "github.com/goccy/go-yaml@v1.19.2": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "43fe703ea9ebe27f0a6e5d2a1f6dd094fbe324251c743498f3ec19986d7349cd"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/huma-gin",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/codecs",
+    "testdata/flow"
+   ]
+  },
+  "github.com/gofiber/fiber/v2@v2.52.16": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "5c0e1bfb8a314043331e093c78154cc7870e276ffb64ac6ace6ee0087162b1e4"
+    ]
+   },
+   "uses": [
+    "integration/fiber2"
+   ]
+  },
+  "github.com/gofiber/fiber/v3@v3.8.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "5c0e1bfb8a314043331e093c78154cc7870e276ffb64ac6ace6ee0087162b1e4"
+    ]
+   },
+   "uses": [
+    "integration/fiber3"
+   ]
+  },
+  "github.com/gofiber/schema@v1.11.2": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "0b77fdea862f869ef4f201ac5649bdbd38ccb055c7f6454dffae9e2adb4941c1"
+    ]
+   },
+   "uses": [
+    "integration/fiber3"
+   ]
+  },
+  "github.com/gofiber/utils/v2@v2.6.6": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "de62450ca3993ef7dd2c8ea9302b93f4198ca059599f486f68053243f1836371"
+    ]
+   },
+   "uses": [
+    "integration/fiber3"
+   ]
+  },
+  "github.com/gofrs/uuid/v5@v5.5.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "92a328e1d5f3269b42e2ce32b4494eafdb3132f204a911c5c95cf3d8465490e4"
+    ]
+   },
+   "uses": [
+    "testdata/storage"
+   ]
+  },
+  "github.com/gofrs/uuid@v4.2.0+incompatible": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "92a328e1d5f3269b42e2ce32b4494eafdb3132f204a911c5c95cf3d8465490e4"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/golang/snappy@v1.0.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/gomarkdown/markdown@v0.0.0-20261109103609-13f93121d67a": {
+   "notices": {
+    "LICENSE.txt": [
+     "BSD-2-Clause",
+     "f7b377536d149ca0818e1c341aeca76d63f55ca749cfd713484a1672f89714f7"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/google/uuid@v1.6.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "0a8d61ed3cbfd5312326e8126c31ce9c627a283adc99131b56896d29ada04b2d"
+    ]
+   },
+   "uses": [
+    "integration/fiber2",
+    "integration/fiber3",
+    "integration/goa",
+    "integration/iris",
+    "integration/kratos",
+    "integration/oapi-chi",
+    "integration/oapi-gin",
+    "integration/ogen",
+    "integration/swagger",
+    "testdata/storage"
+   ]
+  },
+  "github.com/gorilla/css@v1.0.1": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "af11d643d903cb178a641d7512879285287844f7a6c0611e2d0c6b131e50188b"
+    ]
+   },
+   "uses": [
+    "integration/buffalo",
+    "integration/iris"
+   ]
+  },
+  "github.com/gorilla/handlers@v1.5.1": {
+   "notices": {
+    "LICENSE": [
+     "BSD-2-Clause",
+     "5e2c08e9acb54d7953750df7b7501c35e57d3c8b079446a78d99ec6aea84abe6"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gorilla/handlers@v1.5.2": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "0b77fdea862f869ef4f201ac5649bdbd38ccb055c7f6454dffae9e2adb4941c1"
+    ]
+   },
+   "uses": [
+    "integration/handlers"
+   ]
+  },
+  "github.com/gorilla/mux@v1.8.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "af984eea4080365beb209c62c42e3e197dd0d578a3ccd0a1e5dbbb1c23550211"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gorilla/mux@v1.8.1": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "0b77fdea862f869ef4f201ac5649bdbd38ccb055c7f6454dffae9e2adb4941c1"
+    ]
+   },
+   "uses": [
+    "integration/gorilla",
+    "integration/handlers",
+    "integration/kratos"
+   ]
+  },
+  "github.com/gorilla/schema@v1.4.1": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "0b77fdea862f869ef4f201ac5649bdbd38ccb055c7f6454dffae9e2adb4941c1"
+    ]
+   },
+   "uses": [
+    "testdata/validation"
+   ]
+  },
+  "github.com/gorilla/securecookie@v1.1.1": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "e2b2df1c58a081f27c3b9fa9feec759f2bf2ce430ae02a4f274b2d9ac7e87abd"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gorilla/sessions@v1.2.1": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "af984eea4080365beb209c62c42e3e197dd0d578a3ccd0a1e5dbbb1c23550211"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/gorilla/websocket@v1.5.3": {
+   "notices": {
+    "LICENSE": [
+     "BSD-2-Clause",
+     "2be1b548b0387ca8948e1bb9434e709126904d15f622cc2d0d8e7f186e4d122d"
+    ]
+   },
+   "uses": [
+    "integration/goa",
+    "integration/kratos"
+   ]
+  },
+  "github.com/grpc-ecosystem/grpc-gateway/v2@v2.35.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "a15b1d1b168954c92ff7fb1620382418f7c72f4f4d251ee791d1098ad68ab0c4"
+    ]
+   },
+   "uses": [
+    "integration/gateway"
+   ]
+  },
+  "github.com/hashicorp/golang-lru@v1.0.2": {
+   "notices": {
+    "LICENSE": [
+     "MPL-2.0",
+     "6c7088eb877b5d7e6e0e9d27e822ea25fcda2e83f9eba59bb5f1418a656796e0"
+    ]
+   },
+   "uses": [
+    "integration/beego"
+   ]
+  },
+  "github.com/iris-contrib/schema@v0.0.6": {
+   "notices": {
+    "README.md": [
+     "BSD-3-Clause",
+     "0a3a8be9e6efc0baaa103c42d66882e4572cf5d7e45d7ae884c15236eb017d9f"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/jackc/pgpassfile@v1.0.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "adb1663fda031df8f4344aa68f299fd87d80353e31339406742ded21dae65702"
+    ]
+   },
+   "uses": [
+    "testdata/storage"
+   ]
+  },
+  "github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "fc505773403fe869ed64cc2235cdd13988a427bb7e3a7e7004a3f4b27420f8fc"
+    ]
+   },
+   "uses": [
+    "testdata/storage"
+   ]
+  },
+  "github.com/jackc/pgx/v5@v5.13.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "467f95e074fe23079a5623ed652619682692041b8551da27e3c2ddb9659a1507"
+    ]
+   },
+   "uses": [
+    "testdata/storage"
+   ]
+  },
+  "github.com/jessevdk/go-flags@v1.6.1": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "399c48e1c027899b5c7de5e37cbd441081e8332bab41cedbf08d873b3a676819"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/jinzhu/inflection@v1.0.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a2e27d9b06edb292d37f31504b59a9f56f5211db26e21873fa060b1184801129"
+    ]
+   },
+   "uses": [
+    "examples/groups"
+   ]
+  },
+  "github.com/jinzhu/now@v1.1.5": {
+   "notices": {
+    "License": [
+     "MIT",
+     "59f62caa972078dc1664ce928b5e5d51b78633fc43b78894d2dab83bc504edee"
+    ]
+   },
+   "uses": [
+    "examples/groups"
+   ]
+  },
+  "github.com/joho/godotenv@v1.4.0": {
+   "notices": {
+    "LICENCE": [
+     "MIT",
+     "4334bf49b7e1a6736ce1b21814d5cce392000204d059ee6a845eeb966e7a1e31"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/josharian/intern@v1.0.0": {
+   "notices": {
+    "license.md": [
+     "MIT",
+     "ad754e4f7d16f789dd0694828254cb4011928025b0d500339a5c4eded5a0c346"
+    ]
+   },
+   "uses": [
+    "integration/iris",
+    "testdata/codecs"
+   ]
+  },
+  "github.com/json-iterator/go@v1.1.12": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "3247931083f058b00760a3c32a9ca0962c05e4d562ad2ffcc1753451fa8d4486"
+    ]
+   },
+   "uses": [
+    "testdata/codecs"
+   ]
+  },
+  "github.com/julienschmidt/httprouter@v1.3.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "162ce11ad71338d0a0c6ebaf5c48af72c6ae237b468859d3656fe2d9ed3f3a85"
+    ]
+   },
+   "uses": [
+    "integration/httprouter"
+   ]
+  },
+  "github.com/kataras/blocks@v0.0.8": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a9addf727c97e408f4acb0b00e158f4d8fbdb94dd01630f2f6648945e205e61b"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/kataras/golog@v0.1.12": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "c3d8c507f9cd29d7c37515ac1b00518d011d6677a0e320b6b4b84214f32240d7"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/kataras/iris/v12@v12.2.12": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "0d1ac7401d1339c4ff76ffc99b042a80a6a2aeb191458a69235a20226f69ddf2"
+    ],
+    "NOTICE": [
+     "REVIEW",
+     "e23c5473b80160b90d9a7c760417fe8db96324595ce21cc9a8f15c3474c20ca5"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/kataras/pio@v0.0.13": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "95fadf4ce7f42d36ab114cda872308e60120e1067543cded7aed0968c1f2f814"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/kataras/sitemap@v0.0.6": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "2cd59d1ac18d2f07241821422148572f88395a97040c2fded735f9111cd7dafc"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/kataras/tunnel@v0.0.4": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "e8b0c0ec56269085de72b06c8de5b1c26349a17e98dba7be304be01a35e47dfc"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/klauspost/compress@v1.20.4": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "0d9e582ee4bff57bf1189c9e514e6da7ce277f9cd3bc2d488b22fbb39a6d87cf"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/klauspost/compress@v1.20.5": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "0d9e582ee4bff57bf1189c9e514e6da7ce277f9cd3bc2d488b22fbb39a6d87cf"
+    ]
+   },
+   "uses": [
+    "integration/custom-fast",
+    "integration/fast-router",
+    "integration/fasthttp",
+    "integration/fiber2",
+    "integration/fiber3"
+   ]
+  },
+  "github.com/klauspost/cpuid/v2@v2.2.10": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "5d966570d7a442d4e969892860a914e542c97f262c873baee8f0aa48e1f40212"
+    ]
+   },
+   "uses": [
+    "integration/httprate"
+   ]
+  },
+  "github.com/klauspost/cpuid/v2@v2.2.9": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "5d966570d7a442d4e969892860a914e542c97f262c873baee8f0aa48e1f40212"
+    ]
+   },
+   "uses": [
+    "testdata/codecs"
+   ]
+  },
+  "github.com/labstack/echo/v4@v4.16.6": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "90a303827ab52d3c74ea8d7348a73a1db60dbb44bccba6d8b7f5d25219433fd3"
+    ]
+   },
+   "uses": [
+    "integration/echo4"
+   ]
+  },
+  "github.com/labstack/echo/v5@v5.5.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "51c0c8970bd5ae68440750607821d2b10eae53e9adca442384139132d221860a"
+    ]
+   },
+   "uses": [
+    "integration/echo5"
+   ]
+  },
+  "github.com/labstack/gommon@v0.5.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "9d05703aa2718dfafeb7ba6bbac3c3ac87ac4ae29e62a23f3f1870eeba67c7e7"
+    ]
+   },
+   "uses": [
+    "integration/echo4"
+   ]
+  },
+  "github.com/leodido/go-urn@v1.4.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "fe81a9072afbfe0fe32b0bc99a852d697d14fbbca99b0b1878ac8f5dcbdd6ee6"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/gin-old",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "github.com/leodido/go-urn@v1.5.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "fe81a9072afbfe0fe32b0bc99a852d697d14fbbca99b0b1878ac8f5dcbdd6ee6"
+    ]
+   },
+   "uses": [
+    "integration/huma-gin",
+    "testdata/validation"
+   ]
+  },
+  "github.com/mailgun/raymond/v2@v2.0.48": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a91ec19456c4efb3d9fc22dc9c1ec60ec3701a9e8f4be511ebcf908c04288ffb"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/mailru/easyjson@v0.9.2": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "87baa92c3100cf37441761262d622db99492ee386a063460d4676143db49af57"
+    ]
+   },
+   "uses": [
+    "integration/iris",
+    "testdata/codecs"
+   ]
+  },
+  "github.com/mattn/go-colorable@v0.1.13": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "88a2379b3ca34bf5c57127aff9dcb802bbb60ece0805cdbda65b3bd115f971d9"
+    ]
+   },
+   "uses": [
+    "integration/fiber2"
+   ]
+  },
+  "github.com/mattn/go-colorable@v0.1.14": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "88a2379b3ca34bf5c57127aff9dcb802bbb60ece0805cdbda65b3bd115f971d9"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "github.com/mattn/go-colorable@v0.1.15": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "88a2379b3ca34bf5c57127aff9dcb802bbb60ece0805cdbda65b3bd115f971d9"
+    ]
+   },
+   "uses": [
+    "integration/echo4",
+    "integration/zero"
+   ]
+  },
+  "github.com/mattn/go-colorable@v0.1.16": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "88a2379b3ca34bf5c57127aff9dcb802bbb60ece0805cdbda65b3bd115f971d9"
+    ]
+   },
+   "uses": [
+    "integration/fiber3"
+   ]
+  },
+  "github.com/mattn/go-colorable@v0.1.9": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "88a2379b3ca34bf5c57127aff9dcb802bbb60ece0805cdbda65b3bd115f971d9"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/mattn/go-isatty@v0.0.14": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "08eab1118c80885fa1fa6a6dd7303f65a379fcb3733e063d20d1bbc2c76e6fa1"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/mattn/go-isatty@v0.0.20": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "08eab1118c80885fa1fa6a6dd7303f65a379fcb3733e063d20d1bbc2c76e6fa1"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/fiber2",
+    "integration/gin",
+    "integration/gin-old",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "github.com/mattn/go-isatty@v0.0.22": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "08eab1118c80885fa1fa6a6dd7303f65a379fcb3733e063d20d1bbc2c76e6fa1"
+    ]
+   },
+   "uses": [
+    "integration/echo4"
+   ]
+  },
+  "github.com/mattn/go-isatty@v0.0.24": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "08eab1118c80885fa1fa6a6dd7303f65a379fcb3733e063d20d1bbc2c76e6fa1"
+    ]
+   },
+   "uses": [
+    "integration/fiber3",
+    "integration/huma-gin",
+    "integration/ogen",
+    "integration/zero"
+   ]
+  },
+  "github.com/mattn/go-runewidth@v0.0.16": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "88a2379b3ca34bf5c57127aff9dcb802bbb60ece0805cdbda65b3bd115f971d9"
+    ]
+   },
+   "uses": [
+    "integration/fiber2"
+   ]
+  },
+  "github.com/microcosm-cc/bluemonday@v1.0.27": {
+   "notices": {
+    "LICENSE.md": [
+     "BSD-3-Clause",
+     "a8e8489f1168b5f3e0ebb43d7fe1c78a2fd7db9939c1a6cb555940a4b631f8d2"
+    ]
+   },
+   "uses": [
+    "integration/buffalo",
+    "integration/iris"
+   ]
+  },
+  "github.com/mitchellh/go-homedir@v1.1.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "22adc4abdece712a737573672f082fd61ac2b21df878efb87ffcff4354a07f26"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/mitchellh/mapstructure@v1.5.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "22adc4abdece712a737573672f082fd61ac2b21df878efb87ffcff4354a07f26"
+    ]
+   },
+   "uses": [
+    "integration/beego"
+   ]
+  },
+  "github.com/modern-go/concurrent@v0.0.0-20180228061459-e0a39a4cb421": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+   },
+   "uses": [
+    "testdata/codecs"
+   ]
+  },
+  "github.com/modern-go/reflect2@v1.0.2": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+   },
+   "uses": [
+    "testdata/codecs"
+   ]
+  },
+  "github.com/molecule-man/go-brrr@v1.3.2-0.20261101111244-7f3bd1ff320b": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a12fbad03be79cbaf575982d5dfa5ba515d42ffa4c08a42da137fe938e28e851"
+    ]
+   },
+   "uses": [
+    "integration/custom-fast",
+    "integration/fast-router",
+    "integration/fasthttp",
+    "integration/fiber2",
+    "integration/fiber3"
+   ]
+  },
+  "github.com/monoculum/formam@v3.5.5+incompatible": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "aa1376b9bc5dea6f30cdefde40c176a254f247d2814d0a9929395138631b2ae0"
+    ]
+   },
+   "uses": [
+    "integration/beego"
+   ]
+  },
+  "github.com/oapi-codegen/runtime@v1.10.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+   },
+   "uses": [
+    "integration/oapi-chi",
+    "integration/oapi-gin"
+   ]
+  },
+  "github.com/ogen-go/ogen@v1.27.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "github.com/oklog/ulid/v2@v2.1.2": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+   },
+   "uses": [
+    "integration/swagger"
+   ]
+  },
+  "github.com/pelletier/go-toml/v2@v2.2.4": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "26844e4b53c5adec04e557fd7dfef281cc0205a7d355626b1c68b778b99e9e7b"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/gin-old",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "github.com/pelletier/go-toml/v2@v2.4.3": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "26844e4b53c5adec04e557fd7dfef281cc0205a7d355626b1c68b778b99e9e7b"
+    ]
+   },
+   "uses": [
+    "integration/huma-gin",
+    "integration/zero"
+   ]
+  },
+  "github.com/philhofer/fwd@v1.2.1": {
+   "notices": {
+    "LICENSE.md": [
+     "MIT",
+     "430da36bd967b28fc662f05e9245306da10941e93911052114a20ef10e4410f8"
+    ]
+   },
+   "uses": [
+    "integration/fiber3"
+   ]
+  },
+  "github.com/prometheus/client_golang@v1.22.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "NOTICE": [
+     "REVIEW",
+     "8548bfb2bc1913396df38c548a6ec60b8dbcac3b0800485a40569c8bdd184471"
+    ]
+   },
+   "uses": [
+    "integration/beego"
+   ]
+  },
+  "github.com/prometheus/client_model@v0.6.2": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "NOTICE": [
+     "REVIEW",
+     "6c79faa15168885fb88a316ae0df18f486deafddefdc16826cdc56dfbd421e24"
+    ]
+   },
+   "uses": [
+    "integration/beego"
+   ]
+  },
+  "github.com/prometheus/common@v0.63.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "NOTICE": [
+     "REVIEW",
+     "600244c8052c8c1d307043fafacbc83b429c171dd8e08f5a537c0a54014585ee"
+    ]
+   },
+   "uses": [
+    "integration/beego"
+   ]
+  },
+  "github.com/prometheus/procfs@v0.16.1": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "NOTICE": [
+     "REVIEW",
+     "497fcdb9fae55924c12f55f05cbe83a096662e5c591d79b74e4a8f23bab5ffee"
+    ]
+   },
+   "uses": [
+    "integration/beego"
+   ]
+  },
+  "github.com/quic-go/qpack@v0.6.0": {
+   "notices": {
+    "LICENSE.md": [
+     "MIT",
+     "1b6a897efd39b20b3cdce8cd306160d115dbded39d855ceeffe21dc11e4d53df"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/gin-old",
+    "integration/huma-gin",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "github.com/quic-go/quic-go@v0.59.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "77d0b7b53e8abb84cf4dd3f9945a7fdf27044240d2e8023966a721a9a46fe96e"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/gin-old",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "github.com/quic-go/quic-go@v0.65.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "77d0b7b53e8abb84cf4dd3f9945a7fdf27044240d2e8023966a721a9a46fe96e"
+    ]
+   },
+   "uses": [
+    "integration/huma-gin"
+   ]
+  },
+  "github.com/rivo/uniseg@v0.2.0": {
+   "notices": {
+    "LICENSE.txt": [
+     "MIT",
+     "a59885f5f0f3b3c07cf9444db5fe399b6f0791eac82055f7b85cc65500551039"
+    ]
+   },
+   "uses": [
+    "integration/fiber2"
+   ]
+  },
+  "github.com/rogpeppe/go-internal@v1.9.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "4835612df0098ca95f8e7d9e3bffcb02358d435dbb38057c844c99d7f725eb20"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/russross/blackfriday/v2@v2.1.0": {
+   "notices": {
+    "LICENSE.txt": [
+     "BSD-2-Clause",
+     "75e1ca97a84a9da6051dee0114333388216f2c4a5a028296b882ff3d57274735"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/santhosh-tekuri/jsonschema/v6@v6.0.3": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c8858a5a76440bbca484e134cf7df46385d090dd18b2c58e650f939258802e5b"
+    ]
+   },
+   "uses": [
+    "testdata/validators"
+   ]
+  },
+  "github.com/savsgio/gotils@v0.0.0-20240704082632-aef3928b8a38": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "8d2699073cca6bf45f1be818c5b399722034a0e0e9cbb28dbe3ffa2f6c9918ac"
+    ]
+   },
+   "uses": [
+    "integration/custom-fast",
+    "integration/fast-router"
+   ]
+  },
+  "github.com/schollz/closestmatch@v2.1.0+incompatible": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "0c27314bc4294775c1c7768690fa90b1884a3e27b72b92376ee505963f916e8a"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/segmentio/asm@v1.2.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "cca993712df289a5958bdef69031a5dac0f951ac15afeb313f9eeea55ed59443"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "github.com/sergi/go-diff@v1.3.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "27d7f7a027a2ba48083cc7912e5146629de65718ddac8ce006c08eb411508b52"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/shiena/ansicolor@v0.0.0-20230509054315-a9deabde6e02": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "33f4a76e53ebad417d8c473e38bcba3f614c9b488cab7b730a1470bb47a972ab"
+    ]
+   },
+   "uses": [
+    "integration/beego"
+   ]
+  },
+  "github.com/shopspring/decimal@v1.6.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "b92ba0f6ee02f2309628bfdadb123668a17c016e475ba477b857d33470d9d625"
+    ]
+   },
+   "uses": [
+    "integration/ogen",
+    "testdata/storage"
+   ]
+  },
+  "github.com/sirupsen/logrus@v1.10.2": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "51a0c9ec7f8b7634181b8d4c03e5b5d204ac21d6e72f46c313973424664b2e6b"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/sirupsen/logrus@v1.9.3": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "51a0c9ec7f8b7634181b8d4c03e5b5d204ac21d6e72f46c313973424664b2e6b"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/sourcegraph/annotate@v0.0.0-20160123013949-f4cad6c6324d": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "643acd85805c7d21e7ba6648b71013c8a480cd00f9db9d5677dcc10798eb1ae2"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/sourcegraph/syntaxhighlight@v0.0.0-20170531221838-bd320f5d308e": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "643acd85805c7d21e7ba6648b71013c8a480cd00f9db9d5677dcc10798eb1ae2"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/spaolacci/murmur3@v1.1.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "acf8baa6169d044dcde836a61d652452f55be0ec5eb22f2cdf2ff69c8c45fc38"
+    ]
+   },
+   "uses": [
+    "integration/zero"
+   ]
+  },
+  "github.com/spf13/cobra@v1.6.1": {
+   "notices": {
+    "LICENSE.txt": [
+     "Apache-2.0",
+     "5e3400b93bbb099e83e52bab885e7441750673c21f97988ca3f1240639b63283"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/spf13/pflag@v1.0.5": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "b8514c577c1c4b46cee454d5a882b15fa411e72c5bd7f801f241591789fce61a"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "github.com/tdewolff/minify/v2@v2.24.25": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "2af9fd60950a663c718cc1c9f298b4b1ca976ed54a54d1c4ab1f6c0efc4524eb"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/tdewolff/parse/v2@v2.8.20": {
+   "notices": {
+    "LICENSE.md": [
+     "MIT",
+     "0ebcdb0e336d600038ecdb7b8d339d937a66b62cb6d1128896fdc20cfe01c188"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/tinylib/msgp@v1.6.5": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "17df22e31ef6a84f70909eed5185f41443a03dd05b14e8dec319d5c2bd7d7b3b"
+    ]
+   },
+   "uses": [
+    "integration/fiber3"
+   ]
+  },
+  "github.com/titanous/json5@v1.0.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "598015380703f97d5729581fde8f78e4c75af5ab0fd0aa18b6e6b75813302a4f"
+    ]
+   },
+   "uses": [
+    "integration/zero"
+   ]
+  },
+  "github.com/twitchyliquid64/golang-asm@v0.15.1": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+    ]
+   },
+   "uses": [
+    "testdata/codecs"
+   ]
+  },
+  "github.com/ugorji/go/codec@v1.3.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "c8a84b926246b4ac76e3810722858b0f83bdea8378de49911dccbefd70b0692e"
+    ]
+   },
+   "uses": [
+    "integration/gin-old"
+   ]
+  },
+  "github.com/ugorji/go/codec@v1.3.1": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "c8a84b926246b4ac76e3810722858b0f83bdea8378de49911dccbefd70b0692e"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "github.com/ugorji/go/codec@v1.3.2": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "c8a84b926246b4ac76e3810722858b0f83bdea8378de49911dccbefd70b0692e"
+    ]
+   },
+   "uses": [
+    "integration/huma-gin"
+   ]
+  },
+  "github.com/uptrace/bunrouter@v1.0.23": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "94d6cde26ad195d96ddcd61adf15d8bfde429af16b8c919b52de3bfde73f03e4"
+    ]
+   },
+   "uses": [
+    "integration/bunrouter"
+   ]
+  },
+  "github.com/valyala/bytebufferpool@v1.0.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "c4c2923938be3bf985290743398835cb6097d277663eeb1addec34b4df28d806"
+    ]
+   },
+   "uses": [
+    "integration/custom-fast",
+    "integration/echo4",
+    "integration/fast-router",
+    "integration/fasthttp",
+    "integration/fiber2",
+    "integration/fiber3",
+    "integration/iris"
+   ]
+  },
+  "github.com/valyala/fasthttp@v1.83.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "891a84acaa8f66e247a3b7de506e31e3802c5030412dd491f7c2fb41b5a10a92"
+    ]
+   },
+   "uses": [
+    "integration/custom-fast",
+    "integration/fast-router",
+    "integration/fasthttp",
+    "integration/fiber2",
+    "integration/fiber3"
+   ]
+  },
+  "github.com/valyala/fasttemplate@v1.2.2": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "8a314211011ad9257fa38302e8bbfe4b137a583b2b6555c61a92713b07b0b124"
+    ]
+   },
+   "uses": [
+    "integration/echo4"
+   ]
+  },
+  "github.com/vmihailenco/msgpack/v5@v5.4.1": {
+   "notices": {
+    "LICENSE": [
+     "BSD-2-Clause",
+     "1530185dd39cdde7cb2f786a7a5fcf8bc34368b6ae73c15e72bafe88fd80b9a2"
+    ]
+   },
+   "uses": [
+    "integration/iris",
+    "testdata/codecs"
+   ]
+  },
+  "github.com/vmihailenco/tagparser/v2@v2.0.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-2-Clause",
+     "0f02aac22084ef463aa5f42f566feeec6aa4c99653519744a8c25cb079da5b5d"
+    ]
+   },
+   "uses": [
+    "integration/iris",
+    "testdata/codecs"
+   ]
+  },
+  "github.com/yosssi/ace@v0.0.5": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "ce8073dfae1749d02d3532f70f3b0bd9d9266112a494adc6619a728aefe8c066"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "github.com/zeebo/xxh3@v1.0.2": {
+   "notices": {
+    "LICENSE": [
+     "BSD-2-Clause",
+     "cc347497d766f469091ce91cb17cb927a286dcd76b075a9d75496bf4375af4b3"
+    ]
+   },
+   "uses": [
+    "integration/httprate"
+   ]
+  },
+  "github.com/zeromicro/go-zero@v1.11.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a31424b15cfcbb5f0269b4e9ba4ee6f24fdb4c0a991a9c7891fb184078c4eb98"
+    ]
+   },
+   "uses": [
+    "integration/zero"
+   ]
+  },
+  "go.mongodb.org/mongo-driver/v2@v2.10.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+   },
+   "uses": [
+    "integration/huma-gin"
+   ]
+  },
+  "go.mongodb.org/mongo-driver/v2@v2.5.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "go.opentelemetry.io/auto/sdk@v1.2.1": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "go.opentelemetry.io/otel/log@v1.47.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "go.opentelemetry.io/otel/metric@v1.47.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "go.opentelemetry.io/otel/trace@v1.47.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+    ]
+   },
+   "uses": [
+    "integration/ogen",
+    "integration/zero"
+   ]
+  },
+  "go.opentelemetry.io/otel@v1.47.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+    ]
+   },
+   "uses": [
+    "integration/ogen",
+    "integration/zero"
+   ]
+  },
+  "go.uber.org/automaxprocs@v1.6.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "5d7e88625cbc52ce4a5da7902d7afb09255635b5a60de640e202b1af943b9a19"
+    ]
+   },
+   "uses": [
+    "integration/zero"
+   ]
+  },
+  "go.uber.org/dig@v1.19.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "5cce09a0a02e15f476aa4385bf23d13ec8447de58a7057523a82dcc80f0aff04"
+    ]
+   },
+   "uses": [
+    "testdata/storage"
+   ]
+  },
+  "go.uber.org/fx@v1.24.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "bbe3f17ba5d70ac3277fb0551878c408f7f37cd8749056a3cf74b07c3b3eea09"
+    ]
+   },
+   "uses": [
+    "testdata/storage"
+   ]
+  },
+  "go.uber.org/multierr@v1.10.0": {
+   "notices": {
+    "LICENSE.txt": [
+     "MIT",
+     "dcdabe03bef2382a130640d1c3a4cd5ec42aba1035095c38272fde694eb72405"
+    ]
+   },
+   "uses": [
+    "testdata/storage"
+   ]
+  },
+  "go.uber.org/multierr@v1.11.0": {
+   "notices": {
+    "LICENSE.txt": [
+     "MIT",
+     "dcdabe03bef2382a130640d1c3a4cd5ec42aba1035095c38272fde694eb72405"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "go.uber.org/zap@v1.26.0": {
+   "notices": {
+    "LICENSE.txt": [
+     "MIT",
+     "7de716e70addb64f9305298ef32a9dd68e40d5b3095a5d868ba4461404dbfbcf"
+    ]
+   },
+   "uses": [
+    "testdata/storage"
+   ]
+  },
+  "go.uber.org/zap@v1.28.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "c2b97b3281be272711909076c8402499b4b5a3216196af47a25b1d3674d86152"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "go.yaml.in/yaml/v3@v3.0.6": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "d18f6323b71b0b768bb5e9616e36da390fbd39369a81807cca352de4e4e6aa0b"
+    ],
+    "NOTICE": [
+     "Apache-2.0",
+     "f6c2dd3a67b576eafb89b80200b8b1627230bf3821a0c14cb99a22ac19107d00"
+    ]
+   },
+   "uses": [
+    "examples/group-tool",
+    "examples/tool",
+    ".",
+    "integration/swagger",
+    "testdata/codecs",
+    "testdata/storage",
+    "testdata/validation"
+   ]
+  },
+  "goa.design/goa/v3@v3.38.0": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "dc6856a49be04a7fb37879eceb01e99e40106a5707a931444e50c216739c21b1"
+    ]
+   },
+   "uses": [
+    "integration/goa"
+   ]
+  },
+  "goji.io@v2.0.2+incompatible": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "1e7ed7b9544bfa346f5c7c1f59615682710c0df277488d7a21d25f6ec2ef1098"
+    ]
+   },
+   "uses": [
+    "integration/goji"
+   ]
+  },
+  "golang.org/x/arch@v0.0.0-20210923205945-b76863e36670": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "b73277f7730993ef8e7f80aed83e5309762fed4d77eced982abb2c00657c074d"
+    ]
+   },
+   "uses": [
+    "testdata/codecs"
+   ]
+  },
+  "golang.org/x/crypto@v0.60.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/beego",
+    "integration/echo4",
+    "integration/gin",
+    "integration/gin-old",
+    "integration/huma-gin",
+    "integration/iris",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "golang.org/x/crypto@v0.61.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "integration/fiber3",
+    "testdata/validation"
+   ]
+  },
+  "golang.org/x/exp@v0.0.0-20230725093048-515e97ebf090": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+    ]
+   },
+   "uses": [
+    "integration/ogen"
+   ]
+  },
+  "golang.org/x/exp@v0.0.0-20261109185158-a52e3aef5920": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "golang.org/x/mod@v0.44.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "examples/group-tool",
+    "examples/tool",
+    ".",
+    "testdata/codecs",
+    "testdata/storage",
+    "testdata/validation"
+   ]
+  },
+  "golang.org/x/net@v0.64.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/beego",
+    "integration/buffalo",
+    "integration/echo4",
+    "integration/gateway",
+    "integration/gin",
+    "integration/gin-old",
+    "integration/huma-gin",
+    "integration/iris",
+    "integration/kratos",
+    "integration/oapi-gin",
+    "integration/ogen",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "golang.org/x/net@v0.65.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "integration/fiber3",
+    "integration/swagger"
+   ]
+  },
+  "golang.org/x/sync@v0.25.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "examples/group-tool",
+    "examples/tool",
+    ".",
+    "integration/ogen",
+    "integration/swagger",
+    "testdata/codecs",
+    "testdata/storage",
+    "testdata/validation"
+   ]
+  },
+  "golang.org/x/sys@v0.47.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "integration/zero"
+   ]
+  },
+  "golang.org/x/sys@v0.50.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/beego",
+    "integration/buffalo",
+    "integration/echo4",
+    "integration/gateway",
+    "integration/gin",
+    "integration/gin-old",
+    "integration/huma-gin",
+    "integration/iris",
+    "integration/kratos",
+    "integration/oapi-gin",
+    "integration/ogen",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "golang.org/x/sys@v0.51.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "integration/fiber2",
+    "integration/fiber3",
+    "integration/swagger",
+    "testdata/storage",
+    "testdata/validation"
+   ]
+  },
+  "golang.org/x/term@v0.48.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "integration/buffalo"
+   ]
+  },
+  "golang.org/x/text@v0.41.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "testdata/storage"
+   ]
+  },
+  "golang.org/x/text@v0.44.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/beego",
+    "integration/buffalo",
+    "integration/echo4",
+    "integration/gin",
+    "integration/gin-old",
+    "integration/huma-gin",
+    "integration/iris",
+    "integration/kratos",
+    "integration/oapi-gin",
+    "integration/ogen",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "golang.org/x/text@v0.45.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "integration/fiber3",
+    "integration/gateway",
+    "integration/swagger",
+    "testdata/validation",
+    "testdata/validators"
+   ]
+  },
+  "golang.org/x/time@v0.16.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "golang.org/x/tools@v0.54.0": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    ]
+   },
+   "uses": [
+    "examples/group-tool",
+    "examples/tool",
+    ".",
+    "testdata/codecs",
+    "testdata/storage",
+    "testdata/validation"
+   ]
+  },
+  "google.golang.org/genproto/googleapis/api@v0.0.0-20260921155816-b14227669459": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/kratos"
+   ]
+  },
+  "google.golang.org/genproto/googleapis/api@v0.0.0-20261214173527-5f09e1c32006": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/gateway"
+   ]
+  },
+  "google.golang.org/genproto/googleapis/rpc@v0.0.0-20260904194346-d0f1323225a4": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/zero"
+   ]
+  },
+  "google.golang.org/genproto/googleapis/rpc@v0.0.0-20260921155816-b14227669459": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/kratos"
+   ]
+  },
+  "google.golang.org/genproto/googleapis/rpc@v0.0.0-20261208174415-ec42e8b014cb": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ]
+   },
+   "uses": [
+    "integration/gateway"
+   ]
+  },
+  "google.golang.org/grpc@v1.84.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ],
+    "NOTICE.txt": [
+     "Apache-2.0",
+     "693ff28ec216d5112ac1bbfe64ef539005867d1c7bd427b57d579683293b947f"
+    ]
+   },
+   "uses": [
+    "integration/zero"
+   ]
+  },
+  "google.golang.org/grpc@v1.86.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ],
+    "NOTICE.txt": [
+     "Apache-2.0",
+     "693ff28ec216d5112ac1bbfe64ef539005867d1c7bd427b57d579683293b947f"
+    ]
+   },
+   "uses": [
+    "integration/gateway",
+    "integration/kratos"
+   ]
+  },
+  "google.golang.org/protobuf@v1.36.10": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "4835612df0098ca95f8e7d9e3bffcb02358d435dbb38057c844c99d7f725eb20"
+    ]
+   },
+   "uses": [
+    "examples/groups",
+    "integration/gin",
+    "integration/oapi-gin",
+    "testdata/access",
+    "testdata/flow"
+   ]
+  },
+  "google.golang.org/protobuf@v1.36.12": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "4835612df0098ca95f8e7d9e3bffcb02358d435dbb38057c844c99d7f725eb20"
+    ]
+   },
+   "uses": [
+    "integration/gateway",
+    "integration/huma-gin",
+    "integration/iris",
+    "integration/kratos",
+    "integration/zero",
+    "testdata/codecs"
+   ]
+  },
+  "google.golang.org/protobuf@v1.36.6": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "4835612df0098ca95f8e7d9e3bffcb02358d435dbb38057c844c99d7f725eb20"
+    ]
+   },
+   "uses": [
+    "integration/beego"
+   ]
+  },
+  "google.golang.org/protobuf@v1.36.9": {
+   "notices": {
+    "LICENSE": [
+     "BSD-3-Clause",
+     "4835612df0098ca95f8e7d9e3bffcb02358d435dbb38057c844c99d7f725eb20"
+    ]
+   },
+   "uses": [
+    "integration/gin-old"
+   ]
+  },
+  "gopkg.in/ini.v1@v1.68.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "f6918bd93ffe07f4b2c61b8287c32cb3122e08aed0be50f1c7d0eddc87877a8f"
+    ]
+   },
+   "uses": [
+    "integration/iris"
+   ]
+  },
+  "gopkg.in/yaml.v2@v2.4.0": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    ],
+    "LICENSE.libyaml": [
+     "MIT",
+     "a94710b55e03b5285f77d048c5ba61bb9d6ee04a06c0eb90e68821e11b0c707a"
+    ],
+    "NOTICE": [
+     "Apache-2.0",
+     "f6c2dd3a67b576eafb89b80200b8b1627230bf3821a0c14cb99a22ac19107d00"
+    ]
+   },
+   "uses": [
+    "integration/zero"
+   ]
+  },
+  "gopkg.in/yaml.v3@v3.0.1": {
+   "notices": {
+    "LICENSE": [
+     "Apache-2.0",
+     "d18f6323b71b0b768bb5e9616e36da390fbd39369a81807cca352de4e4e6aa0b"
+    ],
+    "NOTICE": [
+     "Apache-2.0",
+     "f6c2dd3a67b576eafb89b80200b8b1627230bf3821a0c14cb99a22ac19107d00"
+    ]
+   },
+   "uses": [
+    "integration/beego",
+    "integration/buffalo",
+    "integration/iris",
+    "integration/kratos"
+   ]
+  },
+  "gorm.io/gorm@v1.31.2": {
+   "notices": {
+    "LICENSE": [
+     "MIT",
+     "a7535fe9fee1f534b47846eee31be7492c73fb766e6f4fe9433a427e16e147c3"
+    ]
+   },
+   "uses": [
+    "examples/groups"
+   ]
+  }
+ },
+ "goDependencies": 261,
+ "goModules": 55,
+ "npm": {
+  "@ai-sdk/gateway@4.0.167": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@ai-sdk/provider-utils@5.0.92": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@ai-sdk/provider@4.0.40": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@ai-sdk/vue@4.0.195": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@angular/common@22.3.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@angular/compiler-cli@22.3.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@angular/compiler@22.3.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@angular/core@22.3.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@angular/platform-browser@22.3.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@apidevtools/json-schema-ref-parser@11.7.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@apidevtools/json-schema-ref-parser@14.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@apidevtools/json-schema-ref-parser@14.2.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@apidevtools/json-schema-ref-parser@15.5.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@apidevtools/json-schema-ref-parser@16.1.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@apidevtools/openapi-schemas@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@apidevtools/swagger-methods@3.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@apidevtools/swagger-parser@10.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@apidevtools/swagger-parser@12.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@apidevtools/swagger-parser@13.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@babel/code-frame@7.29.20": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@babel/code-frame@8.1.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/compat-data@7.29.17": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/compat-data@8.1.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/core@7.29.21": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/core@8.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/generator@7.29.21": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/generator@8.1.9": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/helper-compilation-targets@7.29.17": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/helper-compilation-targets@8.1.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/helper-globals@7.29.17": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/helper-globals@8.1.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/helper-module-imports@7.18.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/helper-module-imports@7.29.17": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/helper-module-transforms@7.29.20": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/helper-plugin-utils@7.29.17": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/helper-string-parser@7.29.20": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@babel/helper-string-parser@8.1.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/helper-validator-identifier@7.29.20": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@babel/helper-validator-identifier@8.1.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/helper-validator-option@7.29.17": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/helper-validator-option@8.1.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/helpers@7.29.20": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/helpers@8.1.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/parser@7.29.21": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@babel/parser@8.1.9": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/plugin-syntax-jsx@7.29.17": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/runtime@7.29.20": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk",
+    "integration/sdk/rtk"
+   ]
+  },
+  "@babel/template@7.29.17": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/template@8.1.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/traverse@7.29.20": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@babel/traverse@8.1.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@babel/types@7.29.20": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@babel/types@8.1.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@biomejs/js-api@6.0.0": {
+   "license": "MIT OR Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@biomejs/wasm-nodejs@2.5.2": {
+   "license": "MIT OR Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@clack/core@1.6.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@clack/prompts@1.9.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@codemirror/autocomplete@6.20.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@codemirror/commands@6.11.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@codemirror/lang-css@6.3.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@codemirror/lang-html@6.4.12": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@codemirror/lang-javascript@6.2.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@codemirror/lang-json@6.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@codemirror/lang-xml@6.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@codemirror/lang-yaml@6.1.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@codemirror/language@6.13.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@codemirror/lint@6.9.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@codemirror/state@6.7.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@codemirror/streamparser@6.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@codemirror/view@6.44.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@commander-js/extra-typings@15.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@emotion/is-prop-valid@1.4.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@emotion/memoize@0.9.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@esbuild/aix-ppc64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/android-arm64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/android-arm@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/android-x64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/darwin-arm64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/darwin-x64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/freebsd-arm64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/freebsd-x64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/linux-arm64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/linux-arm@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/linux-ia32@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/linux-loong64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/linux-mips64el@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/linux-ppc64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/linux-riscv64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/linux-s390x@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/linux-x64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/netbsd-arm64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/netbsd-x64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/openbsd-arm64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/openbsd-x64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/openharmony-arm64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/sunos-x64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/win32-arm64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/win32-ia32@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@esbuild/win32-x64@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@exodus/schemasafe@1.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@floating-ui/core@1.8.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@floating-ui/dom@1.8.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@floating-ui/utils@0.2.12": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@floating-ui/utils@0.2.13": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@floating-ui/vue@1.1.11": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@floating-ui/vue@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@headlessui/tailwindcss@0.2.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@headlessui/vue@1.7.23": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@hey-api/client-fetch@0.13.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@hey-api/codegen-core@0.3.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@hey-api/codegen-core@0.9.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@hey-api/json-schema-ref-parser@1.2.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@hey-api/json-schema-ref-parser@1.4.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@hey-api/openapi-ts@0.87.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@hey-api/openapi-ts@0.99.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@hey-api/shared@0.5.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@hey-api/spec-types@0.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@hey-api/types@0.1.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@humanwhocodes/momoa@2.0.4": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@internationalized/date@3.12.4": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@internationalized/number@3.6.10": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@jridgewell/gen-mapping@0.3.13": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@jridgewell/gen-mapping@0.4.0-beta.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@jridgewell/remapping@2.3.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@jridgewell/resolve-uri@3.1.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended"
+   ]
+  },
+  "@jridgewell/sourcemap-codec@1.6.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@jridgewell/trace-mapping@0.3.31": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended"
+   ]
+  },
+  "@jsdevtools/ono@7.1.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@jsep-plugin/assignment@1.4.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@jsep-plugin/regex@1.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@kubb/ast@4.39.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@kubb/cli@4.39.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@kubb/core@4.39.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@kubb/fabric-core@0.16.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@kubb/oas@4.39.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@kubb/plugin-client@4.39.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@kubb/plugin-oas@4.39.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@kubb/plugin-react-query@4.39.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@kubb/plugin-ts@4.39.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@kubb/plugin-zod@4.39.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@kubb/react-fabric@0.16.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@lezer/common@1.5.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@lezer/css@1.3.9": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@lezer/highlight@1.2.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@lezer/html@1.3.14": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@lezer/javascript@1.5.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@lezer/json@1.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@lezer/lr@1.4.14": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@lezer/xml@1.0.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@lezer/yaml@1.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@liuli-util/fs-extra@0.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@lukeed/ms@2.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@marijn/find-cluster-break@1.0.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@oazapfts/runtime@1.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/angular@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/axios@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/core@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/effect@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/fetch@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/hono@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/mcp@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/mock@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/pinia-colada@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/query@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/solid-start@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/swr@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/valibot@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@orval/zod@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-android-arm-eabi@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-android-arm64@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-darwin-arm64@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-darwin-x64@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-freebsd-x64@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-linux-arm-gnueabihf@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-linux-arm-musleabihf@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-linux-arm64-gnu@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-linux-arm64-musl@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-linux-ppc64-gnu@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-linux-riscv64-gnu@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-linux-riscv64-musl@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-linux-s390x-gnu@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-linux-x64-gnu@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-linux-x64-musl@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-openharmony-arm64@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-win32-arm64-msvc@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-win32-ia32-msvc@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-parser/binding-win32-x64-msvc@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-project/types@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@oxc-project/types@0.163.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@playwright/test@1.66.1": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@readme/better-ajv-errors@2.4.0": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@readme/http-status-codes@7.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@readme/openapi-parser@6.3.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@readme/openapi-schemas@4.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@readme/postman-to-openapi@4.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@redocly/ajv@8.11.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@redocly/ajv@8.18.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@redocly/cli@2.97.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@redocly/config@0.22.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@redocly/config@0.91.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@redocly/openapi-core@1.34.25": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@redocly/openapi-core@2.97.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@redocly/redoc-opentelemetry@0.7.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@reduxjs/toolkit@1.7.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/rtk"
+   ]
+  },
+  "@remix-run/route-pattern@0.22.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@rolldown/binding-android-arm-eabi@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-android-arm64@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-darwin-arm64@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-darwin-x64@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-freebsd-x64@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-linux-arm-gnueabihf@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-linux-arm64-gnu@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-linux-arm64-musl@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-linux-ppc64-gnu@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-linux-s390x-gnu@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-linux-x64-gnu@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-linux-x64-musl@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-openharmony-arm64@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-wasm32-wasi@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-win32-arm64-msvc@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/binding-win32-x64-msvc@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rolldown/pluginutils@1.1.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@rtk-query/codegen-openapi@2.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@scalar/agent-chat@0.12.69": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/api-client@3.33.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/api-reference@1.89.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/asyncapi-to-markdown@0.2.25": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/asyncapi-upgrader@0.1.31": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/blocks@0.14.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/components@0.38.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/helpers@0.21.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@scalar/highlight@0.9.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/icons@0.7.13": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/json-magic@0.24.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@scalar/json-schema-validator@0.1.34": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@scalar/localization@0.2.23": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/markdown@0.2.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/oas-utils@0.20.38": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/openapi-parser@0.29.38": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@scalar/openapi-to-markdown@1.9.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/openapi-types@0.9.10": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@scalar/openapi-types@0.9.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@scalar/openapi-upgrader@0.5.10": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@scalar/openapi-validator@0.1.35": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@scalar/schemas@0.25.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/sidebar@0.13.13": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/snippetz@0.12.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/themes@0.24.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/typebox@0.1.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/types@0.37.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@scalar/use-codemirror@0.14.22": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/use-hooks@0.5.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/use-toasts@0.11.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/validation@0.6.11": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scalar/workspace-store@0.81.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@scarf/scarf@1.4.0": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@sec-ant/readable-stream@0.4.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@sindresorhus/merge-streams@4.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@standard-schema/spec@1.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@stoplight/ordered-object-literal@1.0.5": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@stoplight/types@14.1.1": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@stoplight/yaml-ast-parser@0.0.50": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@stoplight/yaml@4.3.0": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@sveltejs/acorn-typescript@1.0.13": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@sveltejs/load-config@0.2.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@sveltejs/vite-plugin-svelte@7.3.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@swc/helpers@0.5.24": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@tanstack/match-sorter-utils@8.19.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@tanstack/match-sorter-utils@9.2.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@tanstack/query-core@5.108.9": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@tanstack/query-core@5.90.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@tanstack/react-query@5.108.9": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@tanstack/solid-query@5.108.9": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@tanstack/svelte-query@6.4.12": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@tanstack/virtual-core@3.22.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@tanstack/vue-query@5.108.9": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@tanstack/vue-query@5.90.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@tanstack/vue-virtual@3.14.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/babel__core@7.20.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/babel__generator@7.27.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/babel__template@7.4.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/babel__traverse@7.28.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/debug@4.1.13": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/estree@1.0.11": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@types/fs-extra@9.0.13": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/gensync@1.0.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@types/hast@3.0.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/jsesc@3.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "@types/json-schema@7.0.15": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "@types/mdast@4.0.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/ms@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/node@26.6.12": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/react-dom@19.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@types/react@19.3.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@types/stylis@4.2.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/swagger-schema-official@2.0.25": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@types/trusted-types@2.0.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "@types/unist@3.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/web-bluetooth@0.0.20": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@types/web-bluetooth@0.0.22": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@typescript/typescript-aix-ppc64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-android-arm64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-darwin-arm64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-darwin-x64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-freebsd-arm64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-freebsd-x64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-linux-arm64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-linux-arm@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-linux-loong64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-linux-mips64el@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-linux-ppc64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-linux-riscv64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-linux-s390x@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-linux-x64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-netbsd-arm64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-netbsd-x64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-openbsd-arm64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-openbsd-x64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-sunos-x64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-win32-arm64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@typescript/typescript-win32-x64@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "@ungap/structured-clone@1.4.0": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@unhead/bundler@3.5.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@unhead/vue@3.5.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@vercel/oidc@3.2.0": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@vue/compiler-core@3.5.48": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@vue/compiler-dom@3.5.48": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@vue/compiler-sfc@3.5.48": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@vue/compiler-ssr@3.5.48": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@vue/devtools-api@6.6.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@vue/reactivity@3.5.48": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@vue/runtime-core@3.5.48": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@vue/runtime-dom@3.5.48": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@vue/server-renderer@3.5.48": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@vue/shared@3.5.48": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "@vueuse/core@10.11.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@vueuse/core@15.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@vueuse/metadata@10.11.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@vueuse/metadata@15.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@vueuse/shared@10.11.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@vueuse/shared@15.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@workflow/serde@4.1.0": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "@zodios/core@10.8.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "acorn@8.19.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "agent-base@6.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "agent-base@7.1.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "ai@7.1.5": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "ajv-draft-04@1.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "ajv-formats@3.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "ajv@8.20.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "ansi-colors@4.1.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "ansi-regex@5.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "ansi-regex@6.6.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "ansi-styles@4.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "ansi-styles@6.2.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "argparse@2.0.1": {
+   "license": "Python-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "argparse@3.0.5": {
+   "license": "PSF-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "aria-hidden@1.2.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "aria-query@5.3.1": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "asynckit@0.4.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "axios@1.22.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "axobject-query@4.1.0": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "babel-plugin-jsx-dom-expressions@0.40.14": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "babel-preset-solid@1.9.19": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "bail@2.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "balanced-match@1.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "baseline-browser-mapping@2.11.45": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended"
+   ]
+  },
+  "brace-expansion@2.1.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "browserslist@4.29.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended"
+   ]
+  },
+  "bundle-name@4.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "c12@3.3.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "c12@3.3.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "cac@6.7.14": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "call-bind-apply-helpers@1.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "call-me-maybe@1.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "callsites@3.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "camelcase@6.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "camelize@1.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "caniuse-lite@1.0.30001835": {
+   "license": "CC-BY-4.0",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended"
+   ]
+  },
+  "ccount@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "change-case@5.4.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "character-entities-html4@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "character-entities-legacy@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "character-entities@2.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "chokidar@4.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "chokidar@5.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "chokidar@6.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "citty@0.1.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "citty@0.2.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "class-variance-authority@0.7.1": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "cliui@8.0.1": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "cliui@9.0.1": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "clsx@2.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "collapse-white-space@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "color-convert@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "color-name@1.1.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "color-support@1.1.3": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "colorette@1.4.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "colorette@2.0.20": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "combined-stream@1.0.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "comma-separated-tokens@2.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "commander@14.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "commander@15.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "commander@15.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "commander@6.2.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "compare-versions@6.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "compute-gcd@1.2.1": {
+   "license": [
+    "MIT"
+   ],
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "compute-lcm@1.1.2": {
+   "license": [
+    "MIT"
+   ],
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "confbox@0.2.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "confbox@0.3.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "consola@3.4.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "convert-source-map@1.9.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "convert-source-map@2.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended"
+   ]
+  },
+  "cookie-es@3.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "cosmiconfig@9.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "crelt@1.0.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "cross-spawn@7.0.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "cross-spawn@7.1.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "css-color-keywords@1.0.0": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "css-to-react-native@3.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "csstype@3.2.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "csstype@3.2.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "cva@1.0.0-beta.4": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "d@1.0.2": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "dayjs@1.11.23": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "debug@4.4.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "decode-named-character-reference@1.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "default-browser-id@5.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "default-browser@5.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "define-lazy-prop@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "defu@6.1.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "delayed-stream@1.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "dequal@2.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "destr@2.0.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "detect-libc@2.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "devalue@6.0.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "devlop@1.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "dompurify@3.5.1": {
+   "license": "(MPL-2.0 OR Apache-2.0)",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "dotenv@17.4.2": {
+   "license": "BSD-2-Clause",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "dunder-proto@1.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "electron-to-chromium@1.5.513": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended"
+   ]
+  },
+  "emoji-regex@10.6.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "emoji-regex@8.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "empathic@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk"
+   ]
+  },
+  "entities@6.0.1": {
+   "license": "BSD-2-Clause",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "entities@7.0.1": {
+   "license": "BSD-2-Clause",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "entities@9.0.0": {
+   "license": "BSD-2-Clause",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "env-paths@2.2.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "error-ex@1.3.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "es-define-property@1.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "es-errors@1.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "es-object-atoms@1.1.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "es-set-tostringtag@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "es-toolkit@1.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "es5-ext@0.10.64": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "es6-iterator@2.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "es6-promise@3.3.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "es6-symbol@3.1.4": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "es6-weak-map@2.0.3": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "esbuild@0.28.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "escalade@3.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "escape-string-regexp@5.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "eslint-scope@9.1.3": {
+   "license": "BSD-2-Clause",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "esm-env@1.2.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "esniff@2.0.1": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "esrap@2.4.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "estraverse@5.3.0": {
+   "license": "BSD-2-Clause",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "estree-walker@2.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "esutils@2.0.3": {
+   "license": "BSD-2-Clause",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "eta@3.5.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "eval-estree-expression@3.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "event-emitter@0.3.7": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "eventsource-parser@3.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "execa@9.6.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "exsolve@1.3.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "ext@1.7.0": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "extend@3.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "fast-deep-equal@3.1.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "fast-safe-stringify@2.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "fast-string-truncated-width@3.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "fast-string-width@3.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "fast-uri@3.1.9": {
+   "license": "BSD-3-Clause",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "fast-wrap-ansi@0.2.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "fastest-levenshtein@1.0.16": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "fdir@6.5.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "fflate@0.8.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "figures@6.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "flatted@3.6.1": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "flru@1.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "follow-redirects@1.16.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "form-data@4.0.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "fs-extra@10.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "fs-extra@11.4.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "fsevents@2.3.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "function-bind@1.1.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "fuse.js@7.5.0": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "gensync@1.0.0-beta.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended"
+   ]
+  },
+  "get-caller-file@2.0.5": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk"
+   ]
+  },
+  "get-east-asian-width@1.7.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "get-intrinsic@1.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "get-proto@1.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "get-stream@9.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "get-tsconfig@4.14.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "get-tsconfig@4.14.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "giget@2.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "giget@3.3.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "globals@17.15.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "gopd@1.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "graceful-fs@4.2.12": {
+   "license": "BlueOak-1.0.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "graphql@16.15.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "guess-json-indent@3.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "handlebars@4.7.10": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "has-symbols@1.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "has-tostringtag@1.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "hasown@2.0.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "hast-util-embedded@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-format@1.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-from-html@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-from-parse5@8.0.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-has-property@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-is-body-ok-link@3.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-is-element@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-minify-whitespace@1.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-parse-selector@4.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-phrasing@3.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-raw@9.2.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-sanitize@5.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-to-html@9.0.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-to-mdast@10.1.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-to-parse5@8.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-to-text@4.0.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hast-util-whitespace@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hastscript@9.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "hookable@6.1.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "html-entities@2.3.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "html-void-elements@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "html-whitespace-sensitive-tag-names@3.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "http2-client@1.3.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "https-proxy-agent@5.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "https-proxy-agent@7.0.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "human-signals@8.0.1": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "immer@9.0.21": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/rtk"
+   ]
+  },
+  "import-fresh@3.3.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "import-meta-resolve@4.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "index-to-position@1.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "is-absolute-url@4.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "is-arrayish@0.2.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "is-docker@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "is-fullwidth-code-point@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "is-in-ssh@1.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "is-inside-container@1.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "is-plain-obj@4.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "is-promise@2.2.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "is-reference@3.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "is-stream@4.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "is-unicode-supported@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "is-what@4.1.16": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "is-wsl@3.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "isexe@2.0.0": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "jiti@2.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "jiti@2.7.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "js-base64@3.9.11": {
+   "license": "BSD-3-Clause",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "js-levenshtein@1.1.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "js-tokens@10.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "js-tokens@4.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "js-yaml@4.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "js-yaml@4.3.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "js-yaml@4.3.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "js-yaml@5.6.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "jsep@1.6.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "jsesc@3.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "json-parse-even-better-errors@2.3.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "json-schema-compare@0.2.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "json-schema-merge-allof@0.8.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "json-schema-to-ts@3.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "json-schema-traverse@1.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "json-schema@0.4.0": {
+   "license": "(AFL-2.1 OR BSD-3-Clause)",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "json5@2.2.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "jsonc-parser@3.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "jsonc-parser@3.3.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "jsonfile@6.2.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "jsonpath-plus@10.4.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "jsonpath-rfc9535@1.3.0": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "jsonpointer@5.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "leven@3.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "lightningcss-android-arm64@1.33.0": {
+   "license": "MPL-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "lightningcss-darwin-arm64@1.33.0": {
+   "license": "MPL-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "lightningcss-darwin-x64@1.33.0": {
+   "license": "MPL-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "lightningcss-freebsd-x64@1.33.0": {
+   "license": "MPL-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "lightningcss-linux-arm-gnueabihf@1.33.0": {
+   "license": "MPL-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "lightningcss-linux-arm64-gnu@1.33.0": {
+   "license": "MPL-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "lightningcss-linux-arm64-musl@1.33.0": {
+   "license": "MPL-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "lightningcss-linux-x64-gnu@1.33.0": {
+   "license": "MPL-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "lightningcss-linux-x64-musl@1.33.0": {
+   "license": "MPL-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "lightningcss-win32-arm64-msvc@1.33.0": {
+   "license": "MPL-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "lightningcss-win32-x64-msvc@1.33.0": {
+   "license": "MPL-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "lightningcss@1.33.0": {
+   "license": "MPL-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "lines-and-columns@1.2.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "locate-character@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "lodash.camelcase@4.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "lodash@4.18.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "longest-streak@3.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "lru-cache@5.1.1": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "lru-queue@0.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "magic-string@0.30.21": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "magic-string@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "markdown-table@3.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "marked@4.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "math-intrinsics@1.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "mdast-util-find-and-replace@3.0.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "mdast-util-from-markdown@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "mdast-util-gfm-autolink-literal@2.1.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "mdast-util-gfm-footnote@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "mdast-util-gfm-strikethrough@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "mdast-util-gfm-table@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "mdast-util-gfm-task-list-item@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "mdast-util-gfm@3.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "mdast-util-phrasing@4.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "mdast-util-to-hast@13.2.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "mdast-util-to-markdown@2.2.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "mdast-util-to-string@4.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "memoizee@0.4.17": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "merge-anything@5.1.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "microdiff@1.6.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-core-commonmark@2.0.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-extension-gfm-autolink-literal@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-extension-gfm-footnote@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-extension-gfm-strikethrough@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-extension-gfm-table@2.1.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-extension-gfm-tagfilter@2.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-extension-gfm-task-list-item@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-extension-gfm@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-factory-destination@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-factory-label@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-factory-space@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-factory-title@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-factory-whitespace@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-character@2.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-chunked@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-classify-character@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-combine-extensions@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-decode-numeric-character-reference@2.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-decode-string@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-edit-map@1.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-encode@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-html-tag-name@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-normalize-identifier@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-resolve-all@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-sanitize-uri@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-subtokenize@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-symbol@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark-util-types@2.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "micromark@4.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "mime-db@1.52.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "mime-types@2.1.35": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "minimatch@5.1.9": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "minimist@1.2.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "mri@1.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "ms@2.1.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "mustache@4.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "nanoid@3.3.20": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "nanoid@5.1.16": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "nanoid@6.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "napi-windows-process-start-time@0.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "neo-async@2.6.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "neverpanic@0.0.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "next-tick@1.1.0": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "node-fetch-h2@2.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "node-fetch-native@1.6.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "node-fetch@2.7.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "node-linux-x64@24.24.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/node24"
+   ]
+  },
+  "node-readfiles@0.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "node-releases@2.0.70": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended"
+   ]
+  },
+  "npm-run-path@6.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "nypm@0.6.12": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "oas-kit-common@1.0.8": {
+   "license": "BSD-3-Clause",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "oas-linter@3.2.2": {
+   "license": "BSD-3-Clause",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "oas-normalize@16.1.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "oas-resolver@2.5.6": {
+   "license": "BSD-3-Clause",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "oas-schema-walker@1.1.5": {
+   "license": "BSD-3-Clause",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "oas-validator@5.0.8": {
+   "license": "BSD-3-Clause",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "oas@31.1.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "oazapfts@6.4.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "obug@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended"
+   ]
+  },
+  "ohash@2.0.12": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "open@10.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "open@11.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "openapi-fetch@0.17.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "openapi-react-query@0.5.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "openapi-types@12.1.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "openapi-types@13.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "openapi-typescript-codegen@0.32.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "openapi-typescript-helpers@0.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "openapi-typescript@7.13.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "openapi-zod-client@1.18.3": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "openapi3-ts@3.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "orval@8.54.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "oxc-parser@0.159.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "oxc-walker@1.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "p-limit@7.3.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "parent-module@1.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "parse-json@5.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "parse-json@8.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "parse-ms@4.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "parse5@7.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "parse5@8.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "pastable@2.2.1": {
+   "license": [
+    "MIT"
+   ],
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "path-key@3.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "path-key@4.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "path-to-regexp@8.4.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "pathe@2.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "perfect-debounce@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "picocolors@1.1.1": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "picomatch@4.0.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "pkg-types@2.4.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "playwright-core@1.66.1": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "playwright@1.66.1": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "pluralize@8.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "postcss-value-parser@4.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "postcss@8.5.35": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "powershell-utils@0.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "prettier@2.8.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "prettier@3.8.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "pretty-ms@10.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "pretty-ms@9.3.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "property-information@7.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "radix-vue@1.9.17": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "rc9@2.1.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "rc9@3.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "react-devtools-core@6.1.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "react-dom@19.3.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "react-router@8.5.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "react@19.3.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "readdirp@4.1.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "readdirp@5.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk"
+   ]
+  },
+  "redoc@3.4.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "redux-thunk@2.4.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/rtk"
+   ]
+  },
+  "redux@4.2.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/rtk"
+   ]
+  },
+  "reflect-metadata@0.2.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "reftools@1.1.9": {
+   "license": "BSD-3-Clause",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "rehype-external-links@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "rehype-format@5.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "rehype-minify-whitespace@6.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "rehype-parse@9.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "rehype-raw@7.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "rehype-remark@10.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "rehype-sanitize@6.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "rehype-stringify@10.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "remark-gfm@4.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "remark-parse@11.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "remark-rehype@11.1.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "remark-stringify@11.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "remeda@2.62.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "remove-accents@0.5.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "remove-undefined-objects@7.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "require-directory@2.1.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "require-from-string@2.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "reselect@4.1.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/rtk"
+   ]
+  },
+  "resolve-from@4.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "resolve-pkg-maps@1.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "rolldown@1.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "run-applescript@7.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "rxjs@7.8.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "sade@1.8.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "scheduler@0.28.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "semver@6.3.2": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "semver@7.7.2": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "semver@7.8.4": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "semver@7.8.6": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "seroval-plugins@1.6.12": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "seroval@1.6.12": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "set-cookie-parser@4.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "shebang-command@2.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "shebang-regex@3.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "shell-quote@1.12.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "should-equal@2.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "should-format@3.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "should-type-adaptors@1.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "should-type@1.4.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "should-util@1.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "should@13.2.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "signal-exit@4.1.0": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "sisteransi@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "solid-js@1.9.21": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "solid-refresh@0.6.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "source-map-js@1.3.0": {
+   "license": "BSD-3-Clause",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "source-map@0.6.1": {
+   "license": "BSD-3-Clause",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "space-separated-tokens@2.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "string-argv@0.3.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "string-byte-length@3.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "string-byte-slice@3.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "string-width@4.2.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "string-width@7.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "string-width@8.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "stringify-entities@4.0.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "strip-ansi@6.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "strip-ansi@7.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "strip-final-newline@4.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "style-mod@4.1.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "styled-components@6.7.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "stylis@4.3.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "supports-color@10.2.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "svelte-check@4.8.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "svelte@5.62.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "swagger-schema-official@2.0.0-bab6bed": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "swagger-typescript-api@13.15.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "swagger-ui-dist@5.36.0": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "swagger2openapi@7.0.8": {
+   "license": "BSD-3-Clause",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "swr@2.5.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "swrv@1.3.0": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "tagged-tag@1.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "tailwind-merge@3.7.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "tailwindcss@4.3.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "tanu@0.1.13": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "tapable@2.3.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "timers-ext@0.1.8": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "tinyexec@1.6.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "tinyglobby@0.2.17": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "tr46@0.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "trim-lines@3.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "trim-trailing-lines@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "trough@2.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "truncate-json@3.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "ts-algebra@2.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "ts-pattern@5.9.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "ts-toolbelt@9.6.0": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "tslib@2.8.1": {
+   "license": "0BSD",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "tslib@2.9.1": {
+   "license": "0BSD",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "type-fest@3.13.1": {
+   "license": "(MIT OR CC0-1.0)",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "type-fest@4.41.0": {
+   "license": "(MIT OR CC0-1.0)",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "type-fest@5.10.0": {
+   "license": "(MIT OR CC0-1.0)",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "type@2.7.3": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "typescript@4.9.5": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "typescript@5.9.3": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "typescript@6.0.3": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "typescript@7.1.2": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk/regression"
+   ]
+  },
+  "uglify-js@3.19.3": {
+   "license": "BSD-2-Clause",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "ulid@3.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "undici-types@8.9.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "undici@6.29.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "undici@8.14.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "unhead@3.5.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "unicorn-magic@0.3.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "unified@11.0.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "unist-util-is@6.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "unist-util-position@5.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "unist-util-stringify-position@4.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "unist-util-visit-parents@6.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "unist-util-visit@5.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "universalify@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "unplugin@3.8.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "update-browserslist-db@1.4.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk/extended"
+   ]
+  },
+  "uri-js-replace@1.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "use-sync-external-store@1.7.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "utility-types@3.11.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "validate.io-array@1.0.6": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "validate.io-function@1.0.2": {
+   "license": [
+    "MIT"
+   ],
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "validate.io-integer-array@1.0.0": {
+   "license": [
+    "MIT"
+   ],
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "validate.io-integer@1.0.5": {
+   "license": [
+    "MIT"
+   ],
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "validate.io-number@1.0.3": {
+   "license": [
+    "MIT"
+   ],
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "verkit@0.5.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "vfile-location@5.0.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "vfile-message@4.0.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "vfile@6.0.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "vite-plugin-solid@2.11.17": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "vite@8.4.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "vitefu@1.1.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "vue-component-type-helpers@3.4.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "vue-demi@0.14.10": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "vue-sonner@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "vue@3.5.48": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk",
+    "integration/sdk/regression"
+   ]
+  },
+  "w3c-keyname@2.2.8": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "web-namespaces@2.0.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "webidl-conversions@3.0.1": {
+   "license": "BSD-2-Clause",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "webpack-virtual-modules@0.6.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "whatwg-url@5.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "whence@2.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "which@2.0.2": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "wordwrap@1.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "wrap-ansi@7.0.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "wrap-ansi@9.0.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "ws@7.5.16": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "ws@8.21.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "wsl-utils@0.1.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "wsl-utils@0.3.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "y18n@5.0.8": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/angular",
+    "integration/sdk"
+   ]
+  },
+  "yallist@3.1.1": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "yaml-ast-parser@0.0.43": {
+   "license": "Apache-2.0",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "yaml@1.10.3": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "yaml@2.9.1": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "yargs-parser@21.1.1": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "yargs-parser@22.0.1": {
+   "license": "ISC",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "yargs@17.7.3": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "yargs@18.2.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/angular"
+   ]
+  },
+  "yocto-queue@1.2.2": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "yoctocolors@2.2.0": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "yummies@7.20.1": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk"
+   ]
+  },
+  "zimmerframe@1.1.5": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "zod@3.25.76": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  },
+  "zod@4.6.7": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended",
+    "integration/sdk"
+   ]
+  },
+  "zwitch@2.0.4": {
+   "license": "MIT",
+   "uses": [
+    "integration/sdk/extended"
+   ]
+  }
+ },
+ "npmPackages": 901,
+ "scope": "Go build and test imports. npm lockfile inventory includes optional platform and regression dependencies. File signatures are heuristic. Review all license texts before distribution.",
+ "unclassified": []
+}

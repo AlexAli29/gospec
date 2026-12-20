@@ -1,0 +1,6 @@
+@hey-api/openapi-ts@0.87.0 + @hey-api/client-fetch@0.13.1 OAS 3.1.2
+Contract SHA256 3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360
+Woohoo! Your API description is valid. 🎉
+Chromium 159.0.8154.112
+Validated models, strict compiler flags and live consumer
+PASS beego/F05-tanstack

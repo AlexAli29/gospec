@@ -1,0 +1,7 @@
+orval@8.54.0 + @tanstack/react-query@5.108.9 OAS 3.1.2
+Contract SHA256 2cd332dd90533b568a82ac4291b71322951bff0095abcc1b4681d37a329b89d8
+Woohoo! Your API description is valid. 🎉
+🍻 orval v8.54.0 - A swagger client generator for typescript
+Chromium 159.0.8154.112
+Validated models, strict compiler flags and live consumer
+PASS fasthttp/F02-react-query

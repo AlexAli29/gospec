@@ -1,0 +1,224 @@
+{
+  ".": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "examples/group-tool": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "examples/groups": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "examples/tool": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/bare": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/beego": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/buffalo": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/bunrouter": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/chi": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/chi-old": {
+    "govulncheck": "PASS",
+    "additional_findings": [
+      "GO-2026-6824"
+    ]
+  },
+  "integration/custom-fast": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/custom-http": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/dual": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/echo4": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/echo5": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/external": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/external/transport": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/fast-router": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/fasthttp": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/fiber2": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/fiber3": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/gateway": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/gin": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/gin-old": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/goa": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/goji": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/gorilla": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/handler": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/handlerfunc": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/handlers": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/httprate": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/httprouter": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/huma-chi": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/huma-gin": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/iris": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/kit": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/kratos": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/mux-classic": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/mux-modern": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/nested": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/oapi-chi": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/oapi-gin": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/ogen": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/ozzo": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/registry": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/restful": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/servehttp": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/swagger": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "integration/zero": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "testdata/access": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "testdata/codecs": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "testdata/flow": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "testdata/storage": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "testdata/validation": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  },
+  "testdata/validators": {
+    "govulncheck": "PASS",
+    "additional_findings": []
+  }
+}

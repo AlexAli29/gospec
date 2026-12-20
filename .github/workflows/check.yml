@@ -1,0 +1,83 @@
+name: GoSpec verification
+on:
+  pull_request:
+  schedule:
+    - cron: '17 2 * * 6'
+  workflow_dispatch:
+  push:
+    branches: [main, 'codex/**']
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  core:
+    name: Go ${{ matrix.go }} / ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-15, windows-2025]
+        go: ['1.26.12', '1.27.5']
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7.0.1
+        # Preserve byte-for-byte fixtures and the generated plan on Windows.
+        env:
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: core.autocrlf
+          GIT_CONFIG_VALUE_0: 'false'
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v7.1.0
+        with:
+          go-version: ${{ matrix.go }}
+      - run: go run ./cmd/check download
+      - run: go test -count=1 -shuffle=on -timeout=30m ./...
+  clients:
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['24.24.0', '26.15.1']
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v7.1.0
+        with:
+          go-version: '1.27.5'
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: ${{ matrix.node }}
+      - run: make bootstrap
+      - run: make test test-dialects
+      - run: make test-fuzz
+        env:
+          FUZZTIME: 10s
+  acceptance:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v')
+    needs: [core, clients]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v7.1.0
+        with:
+          go-version: '1.27.5'
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '26.15.1'
+      - run: make bootstrap
+      - run: integration/sdk/node_modules/.bin/playwright install --with-deps chromium firefox webkit
+      - run: make release-check
+        env:
+          ALL_BROWSERS: "1"
+      - if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: verification
+          path: |
+            reports/
+            dist/

@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "node-linux-x64": "24.24.0"
+  },
+  "name": "node24",
+  "private": true
+}

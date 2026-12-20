@@ -1,0 +1,248 @@
+go run ./cmd/check bootstrap
+go version go1.27.4-X:nodwarf5 linux/amd64
+Temurin JRE 21.0.13.1+2, OpenAPI Generator 7.28.0, ASP.NET Core 10.0.16, NSwag 14.8.0
+bash scripts/server-tools.sh
+go run ./cmd/check fuzz
+go run ./cmd/matrix -run -full -j 4 -resume
+node integration/sdk/wire.mjs
+968 expected, 968 PASS, 0 FAIL, 0 NOT_RUN.
+PASS bare
+PASS beego
+PASS buffalo
+PASS bunrouter
+PASS chi
+PASS chi-old
+PASS custom-fast
+PASS custom-http
+PASS dual
+PASS echo4
+PASS echo5
+PASS external
+PASS fast-router
+PASS fasthttp
+PASS fiber2
+PASS fiber3
+PASS gateway
+PASS gin
+PASS gin-old
+PASS goa
+PASS goji
+PASS gorilla
+PASS handler
+PASS handlerfunc
+PASS handlers
+PASS httprate
+PASS httprouter
+PASS huma-chi
+PASS huma-gin
+PASS iris
+PASS kit
+PASS kratos
+PASS mux-classic
+PASS mux-modern
+PASS nested
+PASS oapi-chi
+PASS oapi-gin
+PASS ogen
+PASS ozzo
+PASS registry
+PASS restful
+PASS servehttp
+PASS swagger
+PASS zero
+go run ./cmd/check test
+ok  	github.com/AlexAli29/gospec	66.693s
+ok  	github.com/AlexAli29/gospec/cmd/check	(cached)
+ok  	github.com/AlexAli29/gospec/cmd/gospec	(cached)
+ok  	github.com/AlexAli29/gospec/cmd/matrix	(cached)
+ok  	github.com/AlexAli29/gospec/internal/registry	(cached)
+ok  	github.com/AlexAli29/gospec/observe	(cached)
+bash scripts/test-go-clients.sh
+ok  	example.org/clients	0.017s
+ok  	github.com/AlexAli29/gospec	3.444s
+node integration/sdk/dialects.mjs
+PASS OAI schema and Ajv metaschema https://spec.openapis.org/oas/3.1/schema/2026-11-05
+PASS version 3.1.2
+PASS version 3.0.4
+PASS operation removal /v2/accounts GoSpec and oasdiff
+PASS version 2.0
+PASS OAI schema and Ajv metaschema https://spec.openapis.org/oas/3.2/schema/2026-11-12
+PASS version 3.2.1
+go run ./cmd/matrix -run -id gin -out .work/codegen
+PASS gin/F01-fetch
+PASS gin/F02-axios
+PASS gin/F01-tags
+PASS gin/F02-react-query
+PASS gin/F03-zod
+PASS gin/F03-vue-query
+PASS gin/F04-openapi-fetch
+PASS gin/F05-sdk
+PASS gin/F05-tanstack
+PASS gin/F06-client
+PASS gin/F05-zod
+PASS gin/F06-react-query
+PASS gin/F06-zod
+PASS gin/F07-fetch
+PASS gin/F08-axios
+PASS gin/F10-rtk
+PASS gin/F11-fetch
+PASS gin/F09-angular
+PASS gin/F11-axios
+PASS gin/F11-modular-fetch
+PASS gin/F11-modular-axios
+PASS gin/F12-fetch
+968 expected, 22 PASS, 0 FAIL, 946 NOT_RUN.
+node integration/sdk/groups.mjs
+PASS groups React chromium 159.0.8154.112
+PASS groups React firefox 162.0.1
+PASS groups React webkit 27.2
+node integration/sdk/test.mjs gin extra-angular
+PASS gin/extra-angular
+node integration/sdk/extended/profiles.mjs
+PASS legacy
+PASS zodios
+PASS swr
+PASS query
+PASS solid
+PASS svelte
+node integration/sdk/extended/render.mjs
+PASS Swagger UI 159.0.8154.112 [ '/api/v1/items', '/api/v1/items/{id}' ]
+PASS Redoc 159.0.8154.112 [ '/api/v1/items', '/api/v1/items/{id}' ]
+PASS Scalar 159.0.8154.112 [ '/api/v1/items', '/api/v1/items/{id}' ]
+node integration/sdk/extended/transfers.mjs
+PASS query, CORS, bearer, files, partial download, cancellation chromium 159.0.8154.112
+PASS query, CORS, bearer, files, partial download, cancellation firefox 162.0.1
+PASS query, CORS, bearer, files, partial download, cancellation webkit 27.2
+node integration/sdk/boundaries.mjs
+PASS presence, pointer depth, nested aliases, special keys, JS bounds and wire negatives
+node integration/sdk/documentation.mjs
+PASS local documentation chromium 1440
+PASS local documentation chromium 1024
+PASS local documentation chromium 768
+PASS local documentation chromium 320
+PASS local documentation firefox 1440
+PASS local documentation firefox 1024
+PASS local documentation firefox 768
+PASS local documentation firefox 320
+PASS local documentation webkit 1440
+PASS local documentation webkit 1024
+PASS local documentation webkit 768
+PASS local documentation webkit 320
+PASS 275 pairs across 1470 checks
+node integration/sdk/advanced-run.mjs
+PASS F01-fetch 5.744
+PASS F01-tags 4.111
+PASS F02-axios 4.251
+PASS F02-react-query 5.391
+PASS F03-vue-query 7.864
+PASS F03-zod 6.605
+PASS F04-openapi-fetch 5.862
+PASS F05-sdk 5.032
+PASS F05-tanstack 5.188
+PASS F05-zod 10.154
+PASS F06-client 7.021
+PASS F06-react-query 5.902
+PASS F06-zod 6.943
+PASS F07-fetch 5.88
+PASS F08-axios 5.712
+PASS F09-angular 14.227
+PASS F10-rtk 5.655
+PASS F11-fetch 5.899
+PASS F11-axios 5.606
+PASS F11-modular-fetch 5.316
+PASS F11-modular-axios 5.861
+PASS F12-fetch 4.766
+python3 scripts/lifecycle.py
+PASS 7 CLI commands, exit codes, six concurrent processes, watch recovery, local serving and shutdown
+go run ./cmd/check verify
+. go test -race -shuffle=on -timeout=20m -coverprofile=.work/core.cov ./...
+PASS FuzzMerge 1183169
+PASS FuzzNames 1567059
+PASS FuzzCache 1444350
+PASS FuzzPointer 1948338
+PASS FuzzGraph 786815
+PASS FuzzParameters 1894408
+PASS FuzzFields 1680421
+PASS FuzzSerialization 672177
+PASS FuzzRoute 1514331
+PASS FuzzDocument 493537
+ok  	github.com/AlexAli29/gospec	46.498s	coverage: 91.8% of statements
+ok  	github.com/AlexAli29/gospec/cmd/check	1.018s	coverage: 11.8% of statements
+ok  	github.com/AlexAli29/gospec/cmd/gospec	1.969s	coverage: 51.4% of statements
+ok  	github.com/AlexAli29/gospec/cmd/matrix	1.024s	coverage: 22.9% of statements
+ok  	github.com/AlexAli29/gospec/internal/registry	1.022s	coverage: 100.0% of statements
+ok  	github.com/AlexAli29/gospec/observe	1.011s	coverage: 97.1% of statements
+integration/chi-old Additional module or package findings [GO-2026-6824]
+python3 scripts/licenses.py
+Go modules 55 Go dependencies 261 npm dependencies 901 unclassified 0
+python3 scripts/evolution.py --resume
+baseline 540e3732a9e505761ebee4af740d25e33857b03521feb41d1b2815eda0913645
+F01-fetch baseline REUSE
+F02-axios baseline REUSE
+F01-tags baseline REUSE
+F03-vue-query baseline REUSE
+F03-zod baseline REUSE
+F04-openapi-fetch baseline REUSE
+F05-sdk baseline REUSE
+F02-react-query baseline REUSE
+F05-zod baseline REUSE
+F06-client baseline REUSE
+F05-tanstack baseline REUSE
+F06-react-query baseline REUSE
+F06-zod baseline REUSE
+F07-fetch baseline REUSE
+F08-axios baseline REUSE
+F10-rtk baseline REUSE
+F11-fetch baseline REUSE
+F11-axios baseline REUSE
+F09-angular baseline REUSE
+F11-modular-fetch baseline REUSE
+F12-fetch baseline REUSE
+F11-modular-axios baseline REUSE
+moved 540e3732a9e505761ebee4af740d25e33857b03521feb41d1b2815eda0913645
+F01-fetch moved REUSE
+F01-tags moved REUSE
+F02-axios moved REUSE
+F03-vue-query moved REUSE
+F03-zod moved REUSE
+F04-openapi-fetch moved REUSE
+F05-sdk moved REUSE
+F02-react-query moved REUSE
+F05-zod moved REUSE
+F06-client moved REUSE
+F05-tanstack moved REUSE
+F06-zod moved REUSE
+F06-react-query moved REUSE
+F08-axios moved REUSE
+F07-fetch moved REUSE
+F10-rtk moved REUSE
+F11-fetch moved REUSE
+F11-axios moved REUSE
+F11-modular-fetch moved REUSE
+F09-angular moved REUSE
+F11-modular-axios moved REUSE
+F12-fetch moved REUSE
+broken 53731732ffd2c629fee10d298f249308806bad4c812611bcb42bfb36772bd51d
+F01-fetch broken REUSE
+F01-tags broken REUSE
+F02-axios broken REUSE
+F02-react-query broken REUSE
+F03-vue-query broken REUSE
+F03-zod broken REUSE
+F05-sdk broken REUSE
+F04-openapi-fetch broken REUSE
+F05-tanstack broken REUSE
+F05-zod broken REUSE
+F06-client broken REUSE
+F06-react-query broken REUSE
+F06-zod broken REUSE
+F08-axios broken REUSE
+F07-fetch broken REUSE
+F09-angular broken REUSE
+F11-fetch broken REUSE
+F10-rtk broken REUSE
+F11-axios broken REUSE
+F11-modular-axios broken REUSE
+F11-modular-fetch broken REUSE
+F12-fetch broken REUSE
+go run ./cmd/check build

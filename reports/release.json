@@ -1,0 +1,81 @@
+{
+  "tree": "b486fe88c979fce62e6c7971fb79c3ddd874099ab57e69df5c0cd65ddfd90acc",
+  "os": "linux/amd64",
+  "go": "go1.27.4-X:nodwarf5",
+  "node": "v26.15.1",
+  "npm": "11.21.3",
+  "release": "BLOCKED",
+  "linuxGate": {
+    "command": "make release-check RESUME=1 MATRIX_JOBS=4 FUZZ_JOBS=10",
+    "status": "PASS",
+    "exit": 0,
+    "logExcerpt": "release-check.log",
+    "resumed": true,
+    "description": "The full common matrix and SDK evolution suite were completed on the same tree before this invocation. The runner revalidated their checkpoints. The Gin codegen subset executed all 22 profiles again.",
+    "additionalRuns": {
+      "goVersions": [
+        "1.26.12",
+        "1.27.5"
+      ],
+      "log": "native-go.log",
+      "regeneration": "PASS",
+      "quickStart": "PASS",
+      "sha256Checks": 5
+    }
+  },
+  "remoteCI": "NOT_RUN",
+  "nativeCore": {
+    "linux/amd64": "PASS",
+    "darwin/arm64": "NOT_RUN",
+    "windows/amd64": "NOT_RUN"
+  },
+  "common": {
+    "report": "matrix.json",
+    "junit": "junit.xml",
+    "variants": 22,
+    "servers": 44,
+    "passed": 968
+  },
+  "advanced": {
+    "report": "advanced/results.json",
+    "passed": 22,
+    "scope": "One boundary application, with live HTTP, schema and consumer assertions."
+  },
+  "evolution": {
+    "report": "evolution.json",
+    "profiles": 22,
+    "phases": [
+      "baseline",
+      "moved",
+      "broken"
+    ],
+    "validatedLogHashes": 66
+  },
+  "crossBuild": "cross-build.json",
+  "database": {
+    "archiveSHA256": "2a891a181d0cb0ea969c1c53e0f463eff366aafff51e0fad5972f3f2abab6b53",
+    "modified": "2026-12-16T21:59:06Z"
+  },
+  "artifactSHA256": {
+    "bench-samples.json": "0bfaf3209bba3bcb8cde24d714723f4d7b58651dd5aa6eb574be284fd22eaa53",
+    "bench.json": "ef789a00ec8bb957e0d09f43a33730c113416e1a7f35c31a732e361e1cc8a42e",
+    "codec-pairs.json": "54293577718505dbdd2105db68cc4267c8b4bba5f5725d2aa53e8d7c1b21ec25",
+    "common-spec-sha256.txt": "9ce387af8c293b5490d6bc5f0c8aacc0e8f431d3ddec6518864439fa4bdaf85a",
+    "coverage.json": "b0ab2f72aede030335c90a9d77f55de19c4bc31efec48b346e32db0cfb874d47",
+    "coverage.txt": "459176220cc34a8f5a3c022e38c60c7e4a6b75e971d3d25debc763791e70defd",
+    "cross-build.json": "24c92ed67108caa691c5a73c7a0667ac3b33b411f8ff5f784ed99b08122bd756",
+    "dependencies.json": "93cb119949030920c94ef9e9526876f3213022697085579473f9d967b6296768",
+    "evolution.json": "b892cbe9428ef117b072844f06f19e092563e92b3afcfd889cf941a0b6d71ca4",
+    "fuzz-standalone.json": "03aa2173fa24bf71aefaae07b3166940ce059300372cc9a55657774da9bda845",
+    "fuzz.json": "8154e1557bb07908d3b6a62702f3b492417caa41f90707778975553487d08f63",
+    "junit.xml": "c61950d138c1177b3f2f53ef4738b805f068f352347ea04d95c61b561353cf41",
+    "licenses.json": "9ee216e788d6a5c97af5704997a14dd559be9cfe850ccbabaf0d5d234c8a5f0c",
+    "matrix.json": "3089d6d5acbf3c91d491dfe42d023a2f1d689286c3490ef849d3682baee4e7fa",
+    "offline.json": "dcd7820c505c47c586d592185cc8d416b0cab41ff3a2ff7a64442f65ce870391",
+    "release-check.log": "8db9e885f28f62f14c80e44d94c097f718bf65c7ed9eb47db122ce8a18553c73",
+    "scale-alloc.txt": "86136773c2194b97a08c74c2a45fed5d1913bd9de224d5b6c53009e00156fc0d",
+    "scale-cpu.txt": "5300fdd32ab1898c93f57cd84e6bc7709c5646405bdb62faad50ede267386e3b",
+    "native-go.log": "641c26bff0760240d6f165d10cd9235d783189c9f63beae10226edfcb158d2e3"
+  },
+  "binaryManifestSHA256": "01ac632a994dfc7b5de57132af3c18f63fed6832b85bf970dbd6f0c2afae4706"
+}

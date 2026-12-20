@@ -1,0 +1,16 @@
+type: google.api.Service
+config_version: 3
+http:
+  rules:
+    - selector: items.Inventory.ListItems
+      get: /api/v1/items
+    - selector: items.Inventory.CreateItem
+      post: /api/v1/items
+      body: '*'
+    - selector: items.Inventory.ReadItem
+      get: /api/v1/items/{id}
+    - selector: items.Inventory.ChangeItem
+      patch: /api/v1/items/{id}
+      body: body
+    - selector: items.Inventory.RemoveItem
+      delete: /api/v1/items/{id}

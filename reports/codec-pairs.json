@@ -1,0 +1,519 @@
+{
+  "scope": "Codec fixture. One live wire run per Go version, cross-checked against each document and Node validator run.",
+  "excluded": [
+    "Swagger 2 cannot describe different media per response in this sample. The Go test requires explicit rejection.",
+    "encoding/json/v2 is compiled only on Go 1.27 in this fixture.",
+    "Swagger Parser 13.1.0 is not a 3.2 validator. The dated OAI schema check targets only 3.1 and 3.2."
+  ],
+  "os": "linux",
+  "combinations": 1470,
+  "expectedPairs": 275,
+  "coveredPairs": 275,
+  "missing": [],
+  "reports": [
+    {
+      "go": "go1.27.4-X:nodwarf5",
+      "node": "v26.15.1",
+      "wireCases": [
+        "TestCodecs/basic/easyjson",
+        "TestCodecs/basic/fastjson",
+        "TestCodecs/basic/json",
+        "TestCodecs/basic/jsoniter",
+        "TestCodecs/basic/jsonv2",
+        "TestCodecs/basic/msgpack",
+        "TestCodecs/basic/proto",
+        "TestCodecs/basic/protojson",
+        "TestCodecs/basic/sonic",
+        "TestCodecs/basic/xml",
+        "TestCodecs/basic/yaml",
+        "TestCodecs/cors/easyjson",
+        "TestCodecs/cors/fastjson",
+        "TestCodecs/cors/json",
+        "TestCodecs/cors/jsoniter",
+        "TestCodecs/cors/jsonv2",
+        "TestCodecs/cors/msgpack",
+        "TestCodecs/cors/proto",
+        "TestCodecs/cors/protojson",
+        "TestCodecs/cors/sonic",
+        "TestCodecs/cors/xml",
+        "TestCodecs/cors/yaml",
+        "TestCodecs/gzip/easyjson",
+        "TestCodecs/gzip/fastjson",
+        "TestCodecs/gzip/json",
+        "TestCodecs/gzip/jsoniter",
+        "TestCodecs/gzip/jsonv2",
+        "TestCodecs/gzip/msgpack",
+        "TestCodecs/gzip/proto",
+        "TestCodecs/gzip/protojson",
+        "TestCodecs/gzip/sonic",
+        "TestCodecs/gzip/xml",
+        "TestCodecs/gzip/yaml",
+        "TestCodecs/plain/easyjson",
+        "TestCodecs/plain/fastjson",
+        "TestCodecs/plain/json",
+        "TestCodecs/plain/jsoniter",
+        "TestCodecs/plain/jsonv2",
+        "TestCodecs/plain/msgpack",
+        "TestCodecs/plain/proto",
+        "TestCodecs/plain/protojson",
+        "TestCodecs/plain/sonic",
+        "TestCodecs/plain/xml",
+        "TestCodecs/plain/yaml",
+        "TestCodecs/recovery/easyjson",
+        "TestCodecs/recovery/fastjson",
+        "TestCodecs/recovery/json",
+        "TestCodecs/recovery/jsoniter",
+        "TestCodecs/recovery/jsonv2",
+        "TestCodecs/recovery/msgpack",
+        "TestCodecs/recovery/proto",
+        "TestCodecs/recovery/protojson",
+        "TestCodecs/recovery/sonic",
+        "TestCodecs/recovery/xml",
+        "TestCodecs/recovery/yaml"
+      ],
+      "docs": [
+        {
+          "node": "v26.15.1",
+          "dialect": "3.0.4",
+          "validators": [
+            "Redocly",
+            "Swagger Parser"
+          ],
+          "sha256": "3bb157142578aa064d1eb2cd0e59af1bb4a2252daf63f70c80f0e30dd6e3d40a",
+          "paths": [
+            "/easyjson",
+            "/fastjson",
+            "/json",
+            "/jsoniter",
+            "/jsonv2",
+            "/msgpack",
+            "/proto",
+            "/protojson",
+            "/sonic",
+            "/xml",
+            "/yaml"
+          ]
+        },
+        {
+          "node": "v26.15.1",
+          "dialect": "3.1.2",
+          "validators": [
+            "Redocly",
+            "Swagger Parser",
+            "OAI schema"
+          ],
+          "sha256": "87f4186d536f3c253ebde0ae4e9c7bfb6be44c332a59aa9676ab158f3eef00a4",
+          "paths": [
+            "/easyjson",
+            "/fastjson",
+            "/json",
+            "/jsoniter",
+            "/jsonv2",
+            "/msgpack",
+            "/proto",
+            "/protojson",
+            "/sonic",
+            "/xml",
+            "/yaml"
+          ]
+        },
+        {
+          "node": "v26.15.1",
+          "dialect": "3.2.1",
+          "validators": [
+            "Redocly",
+            "OAI schema"
+          ],
+          "sha256": "37bf9fb78f854d45c8ece67bfab40e28beefb85d41aa2a6d5928845a88d0879e",
+          "paths": [
+            "/easyjson",
+            "/fastjson",
+            "/json",
+            "/jsoniter",
+            "/jsonv2",
+            "/msgpack",
+            "/proto",
+            "/protojson",
+            "/sonic",
+            "/xml",
+            "/yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "go": "go1.27.4-X:nodwarf5",
+      "node": "v24.24.0",
+      "wireCases": [
+        "TestCodecs/basic/easyjson",
+        "TestCodecs/basic/fastjson",
+        "TestCodecs/basic/json",
+        "TestCodecs/basic/jsoniter",
+        "TestCodecs/basic/jsonv2",
+        "TestCodecs/basic/msgpack",
+        "TestCodecs/basic/proto",
+        "TestCodecs/basic/protojson",
+        "TestCodecs/basic/sonic",
+        "TestCodecs/basic/xml",
+        "TestCodecs/basic/yaml",
+        "TestCodecs/cors/easyjson",
+        "TestCodecs/cors/fastjson",
+        "TestCodecs/cors/json",
+        "TestCodecs/cors/jsoniter",
+        "TestCodecs/cors/jsonv2",
+        "TestCodecs/cors/msgpack",
+        "TestCodecs/cors/proto",
+        "TestCodecs/cors/protojson",
+        "TestCodecs/cors/sonic",
+        "TestCodecs/cors/xml",
+        "TestCodecs/cors/yaml",
+        "TestCodecs/gzip/easyjson",
+        "TestCodecs/gzip/fastjson",
+        "TestCodecs/gzip/json",
+        "TestCodecs/gzip/jsoniter",
+        "TestCodecs/gzip/jsonv2",
+        "TestCodecs/gzip/msgpack",
+        "TestCodecs/gzip/proto",
+        "TestCodecs/gzip/protojson",
+        "TestCodecs/gzip/sonic",
+        "TestCodecs/gzip/xml",
+        "TestCodecs/gzip/yaml",
+        "TestCodecs/plain/easyjson",
+        "TestCodecs/plain/fastjson",
+        "TestCodecs/plain/json",
+        "TestCodecs/plain/jsoniter",
+        "TestCodecs/plain/jsonv2",
+        "TestCodecs/plain/msgpack",
+        "TestCodecs/plain/proto",
+        "TestCodecs/plain/protojson",
+        "TestCodecs/plain/sonic",
+        "TestCodecs/plain/xml",
+        "TestCodecs/plain/yaml",
+        "TestCodecs/recovery/easyjson",
+        "TestCodecs/recovery/fastjson",
+        "TestCodecs/recovery/json",
+        "TestCodecs/recovery/jsoniter",
+        "TestCodecs/recovery/jsonv2",
+        "TestCodecs/recovery/msgpack",
+        "TestCodecs/recovery/proto",
+        "TestCodecs/recovery/protojson",
+        "TestCodecs/recovery/sonic",
+        "TestCodecs/recovery/xml",
+        "TestCodecs/recovery/yaml"
+      ],
+      "docs": [
+        {
+          "node": "v24.24.0",
+          "dialect": "3.0.4",
+          "validators": [
+            "Redocly",
+            "Swagger Parser"
+          ],
+          "sha256": "3bb157142578aa064d1eb2cd0e59af1bb4a2252daf63f70c80f0e30dd6e3d40a",
+          "paths": [
+            "/easyjson",
+            "/fastjson",
+            "/json",
+            "/jsoniter",
+            "/jsonv2",
+            "/msgpack",
+            "/proto",
+            "/protojson",
+            "/sonic",
+            "/xml",
+            "/yaml"
+          ]
+        },
+        {
+          "node": "v24.24.0",
+          "dialect": "3.1.2",
+          "validators": [
+            "Redocly",
+            "Swagger Parser",
+            "OAI schema"
+          ],
+          "sha256": "87f4186d536f3c253ebde0ae4e9c7bfb6be44c332a59aa9676ab158f3eef00a4",
+          "paths": [
+            "/easyjson",
+            "/fastjson",
+            "/json",
+            "/jsoniter",
+            "/jsonv2",
+            "/msgpack",
+            "/proto",
+            "/protojson",
+            "/sonic",
+            "/xml",
+            "/yaml"
+          ]
+        },
+        {
+          "node": "v24.24.0",
+          "dialect": "3.2.1",
+          "validators": [
+            "Redocly",
+            "OAI schema"
+          ],
+          "sha256": "37bf9fb78f854d45c8ece67bfab40e28beefb85d41aa2a6d5928845a88d0879e",
+          "paths": [
+            "/easyjson",
+            "/fastjson",
+            "/json",
+            "/jsoniter",
+            "/jsonv2",
+            "/msgpack",
+            "/proto",
+            "/protojson",
+            "/sonic",
+            "/xml",
+            "/yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "go": "go1.26.12",
+      "node": "v26.15.1",
+      "wireCases": [
+        "TestCodecs/basic/easyjson",
+        "TestCodecs/basic/fastjson",
+        "TestCodecs/basic/json",
+        "TestCodecs/basic/jsoniter",
+        "TestCodecs/basic/msgpack",
+        "TestCodecs/basic/proto",
+        "TestCodecs/basic/protojson",
+        "TestCodecs/basic/sonic",
+        "TestCodecs/basic/xml",
+        "TestCodecs/basic/yaml",
+        "TestCodecs/cors/easyjson",
+        "TestCodecs/cors/fastjson",
+        "TestCodecs/cors/json",
+        "TestCodecs/cors/jsoniter",
+        "TestCodecs/cors/msgpack",
+        "TestCodecs/cors/proto",
+        "TestCodecs/cors/protojson",
+        "TestCodecs/cors/sonic",
+        "TestCodecs/cors/xml",
+        "TestCodecs/cors/yaml",
+        "TestCodecs/gzip/easyjson",
+        "TestCodecs/gzip/fastjson",
+        "TestCodecs/gzip/json",
+        "TestCodecs/gzip/jsoniter",
+        "TestCodecs/gzip/msgpack",
+        "TestCodecs/gzip/proto",
+        "TestCodecs/gzip/protojson",
+        "TestCodecs/gzip/sonic",
+        "TestCodecs/gzip/xml",
+        "TestCodecs/gzip/yaml",
+        "TestCodecs/plain/easyjson",
+        "TestCodecs/plain/fastjson",
+        "TestCodecs/plain/json",
+        "TestCodecs/plain/jsoniter",
+        "TestCodecs/plain/msgpack",
+        "TestCodecs/plain/proto",
+        "TestCodecs/plain/protojson",
+        "TestCodecs/plain/sonic",
+        "TestCodecs/plain/xml",
+        "TestCodecs/plain/yaml",
+        "TestCodecs/recovery/easyjson",
+        "TestCodecs/recovery/fastjson",
+        "TestCodecs/recovery/json",
+        "TestCodecs/recovery/jsoniter",
+        "TestCodecs/recovery/msgpack",
+        "TestCodecs/recovery/proto",
+        "TestCodecs/recovery/protojson",
+        "TestCodecs/recovery/sonic",
+        "TestCodecs/recovery/xml",
+        "TestCodecs/recovery/yaml"
+      ],
+      "docs": [
+        {
+          "node": "v26.15.1",
+          "dialect": "3.0.4",
+          "validators": [
+            "Redocly",
+            "Swagger Parser"
+          ],
+          "sha256": "52d95ad42bf842e60c95bd80c0eb972a469ca5fca9fc4324024fdc4d6caae147",
+          "paths": [
+            "/easyjson",
+            "/fastjson",
+            "/json",
+            "/jsoniter",
+            "/msgpack",
+            "/proto",
+            "/protojson",
+            "/sonic",
+            "/xml",
+            "/yaml"
+          ]
+        },
+        {
+          "node": "v26.15.1",
+          "dialect": "3.1.2",
+          "validators": [
+            "Redocly",
+            "Swagger Parser",
+            "OAI schema"
+          ],
+          "sha256": "70286f0c167f598b5b78617e0d824811457f2082a2d6c122afc9e9f103ca619d",
+          "paths": [
+            "/easyjson",
+            "/fastjson",
+            "/json",
+            "/jsoniter",
+            "/msgpack",
+            "/proto",
+            "/protojson",
+            "/sonic",
+            "/xml",
+            "/yaml"
+          ]
+        },
+        {
+          "node": "v26.15.1",
+          "dialect": "3.2.1",
+          "validators": [
+            "Redocly",
+            "OAI schema"
+          ],
+          "sha256": "01be70a37d7ecf0757f2aab2e3b6a116b75bfdf8be395abdc4583bb334153d3f",
+          "paths": [
+            "/easyjson",
+            "/fastjson",
+            "/json",
+            "/jsoniter",
+            "/msgpack",
+            "/proto",
+            "/protojson",
+            "/sonic",
+            "/xml",
+            "/yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "go": "go1.26.12",
+      "node": "v24.24.0",
+      "wireCases": [
+        "TestCodecs/basic/easyjson",
+        "TestCodecs/basic/fastjson",
+        "TestCodecs/basic/json",
+        "TestCodecs/basic/jsoniter",
+        "TestCodecs/basic/msgpack",
+        "TestCodecs/basic/proto",
+        "TestCodecs/basic/protojson",
+        "TestCodecs/basic/sonic",
+        "TestCodecs/basic/xml",
+        "TestCodecs/basic/yaml",
+        "TestCodecs/cors/easyjson",
+        "TestCodecs/cors/fastjson",
+        "TestCodecs/cors/json",
+        "TestCodecs/cors/jsoniter",
+        "TestCodecs/cors/msgpack",
+        "TestCodecs/cors/proto",
+        "TestCodecs/cors/protojson",
+        "TestCodecs/cors/sonic",
+        "TestCodecs/cors/xml",
+        "TestCodecs/cors/yaml",
+        "TestCodecs/gzip/easyjson",
+        "TestCodecs/gzip/fastjson",
+        "TestCodecs/gzip/json",
+        "TestCodecs/gzip/jsoniter",
+        "TestCodecs/gzip/msgpack",
+        "TestCodecs/gzip/proto",
+        "TestCodecs/gzip/protojson",
+        "TestCodecs/gzip/sonic",
+        "TestCodecs/gzip/xml",
+        "TestCodecs/gzip/yaml",
+        "TestCodecs/plain/easyjson",
+        "TestCodecs/plain/fastjson",
+        "TestCodecs/plain/json",
+        "TestCodecs/plain/jsoniter",
+        "TestCodecs/plain/msgpack",
+        "TestCodecs/plain/proto",
+        "TestCodecs/plain/protojson",
+        "TestCodecs/plain/sonic",
+        "TestCodecs/plain/xml",
+        "TestCodecs/plain/yaml",
+        "TestCodecs/recovery/easyjson",
+        "TestCodecs/recovery/fastjson",
+        "TestCodecs/recovery/json",
+        "TestCodecs/recovery/jsoniter",
+        "TestCodecs/recovery/msgpack",
+        "TestCodecs/recovery/proto",
+        "TestCodecs/recovery/protojson",
+        "TestCodecs/recovery/sonic",
+        "TestCodecs/recovery/xml",
+        "TestCodecs/recovery/yaml"
+      ],
+      "docs": [
+        {
+          "node": "v24.24.0",
+          "dialect": "3.0.4",
+          "validators": [
+            "Redocly",
+            "Swagger Parser"
+          ],
+          "sha256": "52d95ad42bf842e60c95bd80c0eb972a469ca5fca9fc4324024fdc4d6caae147",
+          "paths": [
+            "/easyjson",
+            "/fastjson",
+            "/json",
+            "/jsoniter",
+            "/msgpack",
+            "/proto",
+            "/protojson",
+            "/sonic",
+            "/xml",
+            "/yaml"
+          ]
+        },
+        {
+          "node": "v24.24.0",
+          "dialect": "3.1.2",
+          "validators": [
+            "Redocly",
+            "Swagger Parser",
+            "OAI schema"
+          ],
+          "sha256": "70286f0c167f598b5b78617e0d824811457f2082a2d6c122afc9e9f103ca619d",
+          "paths": [
+            "/easyjson",
+            "/fastjson",
+            "/json",
+            "/jsoniter",
+            "/msgpack",
+            "/proto",
+            "/protojson",
+            "/sonic",
+            "/xml",
+            "/yaml"
+          ]
+        },
+        {
+          "node": "v24.24.0",
+          "dialect": "3.2.1",
+          "validators": [
+            "Redocly",
+            "OAI schema"
+          ],
+          "sha256": "01be70a37d7ecf0757f2aab2e3b6a116b75bfdf8be395abdc4583bb334153d3f",
+          "paths": [
+            "/easyjson",
+            "/fastjson",
+            "/json",
+            "/jsoniter",
+            "/msgpack",
+            "/proto",
+            "/protojson",
+            "/sonic",
+            "/xml",
+            "/yaml"
+          ]
+        }
+      ]
+    }
+  ]
+}
