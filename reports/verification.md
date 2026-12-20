@@ -1,6 +1,6 @@
 # GoSpec local verification
 
-**Linux release-check PASS. Release BLOCKED.** This report covers the local Linux run. [GitHub Actions](https://github.com/AlexAli29/gospec/actions/workflows/check.yml) records native checks separately.
+**Linux release-check PASS. Release BLOCKED.** This report covers the local Linux baseline. The [subsequent native CI results](../STATUS.md#native-ci-follow-up) cover a later revision with a workspace cache fix.
 
 On 2026-12-20 the command `make release-check RESUME=1 MATRIX_JOBS=4 FUZZ_JOBS=10` exited 0 in the verified clean copy. See the [release manifest](release.json), [selected log lines](release-check.log), [Go toolchain logs](native-go.log) and [reproduction commands](../docs/testing.md). The log includes a 22-cell Gin subset. Its 946 unselected cells belong to that focused rerun. The separate full matrix below has no unselected cases.
 
@@ -83,7 +83,7 @@ The five locally built CLI checksums matched between the clean copy and the work
 
 ## Remaining scope
 
-The common product covers all registered server and client variants. The advanced suite exercises a separate boundary application. Project-specific combinations beyond those examples remain unverified. Broader conformance includes user-defined validators, branch joins through arbitrary calls, runtime-only registrations, streaming semantics, richer security policies, package migrations and client-specific schema features. Native macOS and Windows results require actual runs. Cross-compilation and a CI definition do not provide them. See [STATUS.md](../STATUS.md) for current commands and evidence.
+The common product covers all registered server and client variants. The advanced suite exercises a separate boundary application. Project-specific combinations beyond those examples remain unverified. Broader conformance includes user-defined validators, branch joins through arbitrary calls, runtime-only registrations, streaming semantics, richer security policies, package migrations and client-specific schema features. See [STATUS.md](../STATUS.md) for current commands and evidence.
 
 
 For an application using unresolved registrations, supply a reviewed symbol adapter and compare with a trusted test inventory. Keep the reviewed API contract in use until generated routes, security and serialization match live samples. Reproduce the unsupported public slices with `APP=whoami bash scripts/corpus.sh` or `APP=blackbox_exporter bash scripts/corpus.sh` and inspect the corresponding .work/corpus/out log. The unfiltered corpus command also checks the sampled route manifest.

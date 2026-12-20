@@ -1,14 +1,24 @@
 # GoSpec handoff
 
-**Linux baseline release-check PASS. Release BLOCKED.** Local baseline verified on 2026-12-20. The [GitHub Actions workflow](https://github.com/AlexAli29/gospec/actions/workflows/check.yml) records native results for each commit. Examples use ProductGroup, Product, Store, PriceChange, CatalogItem and InvoiceSummary.
+**Native CI PASS. Linux baseline release-check PASS. Release BLOCKED.** Verified on 2026-12-20. Examples use ProductGroup, Product, Store, PriceChange, CatalogItem and InvoiceSummary.
 
 The [baseline](https://github.com/AlexAli29/gospec/commit/ac7d62b375b59477b4794ed49df4aa57302174e0) matrix input digest is `b486fe88c979fce62e6c7971fb79c3ddd874099ab57e69df5c0cd65ddfd90acc`. The [acceptance plan](PLAN.md), [release manifest](reports/release.json), [verification summary](reports/verification.md) and [test guide](docs/testing.md) index the work.
 
 ## Native CI follow-up
 
-The [first run](https://github.com/AlexAli29/gospec/actions/runs/50613355817) passed both Go versions on Linux and Windows and both Node jobs. Both macOS jobs failed during Go tests. A symlinked temporary directory reproduced a workspace cache miss locally. The cache now preserves the logical working directory when invoking `go list`. The regression test and shuffled suite passed locally on Go 1.26.12 and 1.27.5 with a symlinked temporary directory. Check the [latest branch run](https://github.com/AlexAli29/gospec/actions/workflows/check.yml?query=branch%3Acodex%2Fgospec) for the native retest.
+Both macOS jobs failed during Go tests in the [first run](https://github.com/AlexAli29/gospec/actions/runs/50613355817). A symlinked temporary directory reproduced a workspace cache miss locally. The cache now preserves the logical working directory when invoking `go list`. The regression test and shuffled suite passed locally on both Go versions with a symlinked temporary directory.
 
-The cache change affects the source fingerprint. Run `go run ./cmd/matrix -fingerprint` to identify the current tree and start a fresh release check before publishing.
+The [retest of f6f8f9c](https://github.com/AlexAli29/gospec/actions/runs/50614238141) passed all eight push jobs. The separate acceptance job was skipped by the push trigger.
+
+|Native runner|Go 1.26.12|Go 1.27.5|
+|---|---|---|
+|Ubuntu 24.04|[PASS](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267772)|[PASS](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267782)|
+|macOS 15|[PASS](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267870)|[PASS](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267768)|
+|Windows 2025|[PASS](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267627)|[PASS](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267788)|
+
+The Linux client, dialect and short fuzz checks passed on [Node 24.24.0](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267859) and [Node 26.15.1](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267961).
+
+The fixed tree has fingerprint `ccddabd1fcd692292f81158fe5e3340380ca0ade9e9f5b4456d6b0639607479c`. In a clean Linux checkout of f6f8f9c, Go 1.27.5 passed race tests and all 44 regenerated contracts matched the [baseline hashes](reports/common-spec-sha256.txt). The five CLI builds matched the workspace builds. Run `make release-check` without RESUME for a fresh release matrix on this tree.
 
 ## Completed locally
 
@@ -24,6 +34,6 @@ The cache change affects the source fingerprint. Run `go run ./cmd/matrix -finge
 
 The Linux run resumed from verified checkpoints after interruptions. The final `make release-check RESUME=1 MATRIX_JOBS=4 FUZZ_JOBS=10` exited 0 and revalidated the common matrix and SDK evolution logs. See the [selected lines](reports/release-check.log). For a new checkout, follow [the test guide](docs/testing.md) starting without RESUME. Never merge different input digests.
 
-1. Check the native results for the target commit in [GitHub Actions](https://github.com/AlexAli29/gospec/actions/workflows/check.yml). The workflow runs the core suite on Linux, macOS and Windows for Go 1.26.12 and 1.27.5. The local [cross-build report](reports/cross-build.json) covers compilation only.
+1. Compare `go run ./cmd/matrix -fingerprint` with the intended release inputs and check the [workflow for the target commit](https://github.com/AlexAli29/gospec/actions/workflows/check.yml).
 2. Verify application-specific validation, dynamic registration and streaming against a reviewed contract. The advanced suite uses a separate catalog application. See [the external corpus](reports/corpus.md) for the limits of route recovery.
 3. Refresh the Go advisory database before release and review the outstanding coverage boundaries. This checkout does not publish a release.
