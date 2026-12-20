@@ -60,7 +60,8 @@ jobs:
       - uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ matrix.node }}
-      - run: make bootstrap
+      - name: Install client dependencies
+        run: bash .github/scripts/bootstrap.sh
       - run: make test test-dialects
       - run: make test-fuzz
         env:
@@ -80,7 +81,8 @@ jobs:
       - uses: actions/setup-node@v7.2.0
         with:
           node-version: '26.15.1'
-      - run: make bootstrap
+      - name: Install client dependencies
+        run: bash .github/scripts/bootstrap.sh
       - run: integration/sdk/node_modules/.bin/playwright install --with-deps chromium firefox webkit
       - run: make release-check
         env:

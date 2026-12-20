@@ -18,6 +18,8 @@ The [retest of f6f8f9c](https://github.com/AlexAli29/gospec/actions/runs/5061423
 
 The Linux client, dialect and short fuzz checks passed on [Node 24.24.0](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267859) and [Node 26.15.1](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267961).
 
+On the [documentation follow-up](https://github.com/AlexAli29/gospec/actions/runs/50614916931/job/156179416883), Node 24 stopped at `make bootstrap` before testing. The public check reported exit 2 without the underlying error. CI now annotates installation errors and retries once for recognized transient download failures. Check the [latest workflow](https://github.com/AlexAli29/gospec/actions/workflows/check.yml) for the outcome. On the same source fingerprint, local checks passed for 55 Go modules, two generated Go clients and 308 requests to 44 servers.
+
 The fixed tree has fingerprint `ccddabd1fcd692292f81158fe5e3340380ca0ade9e9f5b4456d6b0639607479c`. In a clean Linux checkout of f6f8f9c, Go 1.27.5 passed race tests and all 44 regenerated contracts matched the [baseline hashes](reports/common-spec-sha256.txt). The five CLI builds matched the workspace builds. Run `make release-check` without RESUME for a fresh release matrix on this tree.
 
 ## Completed locally
