@@ -2,8 +2,16 @@ package gospec
 
 import (
 	"fmt"
+	"maps"
+	"slices"
 	"strings"
 )
+
+// Conversion stops at the first unsupported construct. Visit object keys in
+// lexical order so the diagnostic is reproducible across builds and formats.
+func sortedKeys(o Object) []string {
+	return slices.Sorted(maps.Keys(o))
+}
 
 func convert(doc Object, dialect string) error {
 	switch dialect {
@@ -36,16 +44,16 @@ func convert(doc Object, dialect string) error {
 			if legacy || base["type"] == nil || base["enum"] != nil || base["const"] != nil || len(object(variants[1])) != 1 {
 				return fmt.Errorf("nullable reference or union has no enabled exact conversion to %s", dialect)
 			}
-			for key := range s {
+			for _, key := range sortedKeys(s) {
 				if key != "anyOf" && key != "description" && !strings.HasPrefix(key, "x-") {
 					return fmt.Errorf("nullable union with sibling %s", key)
 				}
 			}
-			for k, v := range base {
+			for _, k := range sortedKeys(base) {
 				if _, ok := s[k]; ok {
 					return fmt.Errorf("overlapping nullable schema key %s", k)
 				}
-				s[k] = v
+				s[k] = base[k]
 			}
 			s["nullable"] = true
 			delete(s, "anyOf")
@@ -95,8 +103,9 @@ func convert(doc Object, dialect string) error {
 				s["$ref"] = ref
 			}
 		}
-		for _, v := range object(s["properties"]) {
-			if err := lower(v); err != nil {
+		props := object(s["properties"])
+		for _, name := range sortedKeys(props) {
+			if err := lower(props[name]); err != nil {
 				return err
 			}
 		}
@@ -119,8 +128,8 @@ func convert(doc Object, dialect string) error {
 	}
 	components := object(doc["components"])
 	defs := object(components["schemas"])
-	for name, v := range defs {
-		if err := lower(v); err != nil {
+	for _, name := range sortedKeys(defs) {
+		if err := lower(defs[name]); err != nil {
 			return fmt.Errorf("%s: %w", name, err)
 		}
 	}
@@ -131,12 +140,14 @@ func convert(doc Object, dialect string) error {
 		delete(doc, "components")
 		doc["definitions"] = defs
 	}
-	for _, item := range object(doc["paths"]) {
-		for method, v := range object(item) {
+	paths := object(doc["paths"])
+	for _, path := range sortedKeys(paths) {
+		item := object(paths[path])
+		for _, method := range sortedKeys(item) {
 			if !isMethod(strings.ToUpper(method)) {
 				continue
 			}
-			op := object(v)
+			op := object(item[method])
 			if legacy && op["servers"] != nil {
 				return fmt.Errorf("operation-level host constraints cannot be represented in Swagger 2")
 			}
@@ -161,9 +172,10 @@ func convert(doc Object, dialect string) error {
 				if legacy && len(content) > 1 {
 					return fmt.Errorf("multiple media representations in Swagger 2")
 				}
-				for m, val := range content {
-					schema := object(object(val)["schema"])
-					if err := lower(object(val)["schema"]); err != nil {
+				for _, m := range sortedKeys(content) {
+					val := object(content[m])
+					schema := object(val["schema"])
+					if err := lower(val["schema"]); err != nil {
 						return err
 					}
 					if legacy {
@@ -188,12 +200,14 @@ func convert(doc Object, dialect string) error {
 					delete(op, "requestBody")
 				}
 			}
-			for _, r := range object(op["responses"]) {
-				if err := translate(object(r), "produces"); err != nil {
+			responses := object(op["responses"])
+			for _, code := range sortedKeys(responses) {
+				r := object(responses[code])
+				if err := translate(r, "produces"); err != nil {
 					return err
 				}
 				if legacy {
-					for _, h := range object(object(r)["headers"]) {
+					for _, h := range object(r["headers"]) {
 						header := object(h)
 						for k, v := range object(header["schema"]) {
 							header[k] = v

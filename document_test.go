@@ -229,6 +229,47 @@ func TestInvalidDocuments(t *testing.T) {
 		}
 	}
 }
+
+func TestStableConversionError(t *testing.T) {
+	optional := func(kind string) Object {
+		return Object{"anyOf": []any{Object{"type": kind}, Object{"type": "null"}}}
+	}
+	for range 32 {
+		// Both models require nullable fields that Swagger 2 cannot express.
+		schemas := Object{
+			"Patch": Object{"properties": Object{"name": optional("string")}},
+			"Page": Object{"properties": Object{
+				"items": optional("array"),
+				"total": Object{"const": nil},
+			}},
+		}
+		doc := Object{"components": Object{"schemas": schemas}}
+		err := convert(doc, "2.0")
+		if err == nil || err.Error() != "Page: nullable reference or union has no enabled exact conversion to 2.0" {
+			t.Fatalf("unexpected first schema error: %v", err)
+		}
+
+		paths := Object{
+			"/z": Object{"get": Object{"servers": []any{}}},
+			"/a": Object{"post": Object{"servers": []any{}}, "get": Object{"parameters": []any{Object{"in": "cookie"}}}},
+		}
+		err = convert(Object{"paths": paths}, "2.0")
+		if err == nil || err.Error() != "cookie not representable in Swagger 2" {
+			t.Fatalf("unexpected first operation error: %v", err)
+		}
+
+		responses := Object{
+			"404": Object{"content": Object{"a": Object{}, "b": Object{}}},
+			"200": Object{"content": Object{"application/json": Object{"schema": Object{"type": "null"}}}},
+		}
+		paths = Object{"/": Object{"get": Object{"responses": responses}}}
+		err = convert(Object{"paths": paths}, "2.0")
+		if err == nil || err.Error() != "unsupported type union in 2.0" {
+			t.Fatalf("unexpected first response error: %v", err)
+		}
+	}
+}
+
 func TestLower(t *testing.T) {
 	doc := func(schema Object) Object { return Object{"components": Object{"schemas": Object{"Model": schema}}} }
 	for _, c := range []struct {
