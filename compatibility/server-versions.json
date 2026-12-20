@@ -1,5 +1,5 @@
 {
-  "commit": "a2ceeabe02aac01a14308e61e7f7e64e8d03aedf",
+  "commit": "9bdc2858629e3b9a949ef4e8ecf6f789dfb5024c",
   "note": "Registry std entries record the Go version at fixture selection. The executed standard library matches the Go toolchain in matrix.json.",
   "servers": {
     "bare": {
@@ -267,5 +267,5 @@
       "source": "integration/zero/go.mod"
     }
   },
-  "tree": "9f086ca95cd26ff43dc996ab74b258e995dcd3be7630bd5a7929bdb1d672d753"
+  "tree": "6139d2e4f0fc0b735506f48edb0637a2c397d94a5b8c4f2a89d419f4e2891bca"
 }

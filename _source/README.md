@@ -20,7 +20,7 @@ git diff --check
 
 ## Refresh the release data
 
-Copy `reports/matrix.json` and `reports/server-versions.json` from the verified tag to `compatibility/`. Check profile names, platform versions, hashes and counts before changing any assertions. The builder rejects incomplete reports. Compare the public release links and update the release notes, guide and example captions.
+Copy `reports/matrix.json` and the 22 `reports/logs/gin-*.log` files from a successful build of the tagged sources to `compatibility/`, preserving the relative paths. Verify the module versions and the toolchain before updating `compatibility/server-versions.json`. Check profile names, platform versions, hashes and counts before changing any assertions. The builder rejects incomplete reports. Compare the public release links and update the release notes, guide and example captions.
 
 The sample source is `integration/gin/main.go`. Generate JSON and YAML in strict mode from that module. Export the create operation with `gospec explain`. For the second JSON snapshot, change just the Item ID tag to `identifier` in a temporary copy and regenerate. Verify that `gospec diff` returns 3 and refresh `diff.json`. Generate `client.ts` using the pinned Orval Fetch configuration in the guide and the illustrative loopback URL `http://127.0.0.1:8080`. The read-only [Swagger UI](../swagger/) distribution is version 5.36.0 with its notices included.
 

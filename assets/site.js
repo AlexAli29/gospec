@@ -25,7 +25,7 @@ document.addEventListener('click',async e=>{
   if(!e.target.closest('.doc-menu,.hamb'))closeMenus()
   const copy=e.target.closest('[data-copy]')
   if(!copy)return
-  const element=one('code',copy.closest('.install,.code-pane,.snippet'))
+  const element=one('code',copy.closest('.install,.code-pane,.snippet') || one('[data-config]:not([hidden])',copy.closest('.embed')))
   try{
     await navigator.clipboard.writeText(element.textContent)
     copy.classList.add('ok')
@@ -89,6 +89,10 @@ if(one('.routes')){
     sync(b.hasAttribute('data-route'))
   })
 }
+for(const btn of all('[data-server]'))btn.addEventListener('click',()=>{
+  switchButtons(btn)
+  for(const example of all('[data-config]')) example.hidden=example.dataset.config!==btn.dataset.server
+})
 for(const btn of all('[data-revision]'))btn.addEventListener('click',()=>{
   const changed=btn.dataset.revision==='after'
   switchButtons(btn)
@@ -145,7 +149,7 @@ function searchResults(){
     }
     return {...e,weight}
   }).filter(Boolean).sort((a,b)=>b.weight-a.weight)
-  const picks=needle.length?rows.slice(0,22):entries.filter(e=>['Quick start','CLI reference','Go library','Compatibility','Watch the overview','Diagnostics'].includes(e.title))
+  const picks=needle.length?rows.slice(0,22):entries.filter(e=>['Quick start','CLI reference','Go library','Compatibility','Watch the overview','Diagnostics','Embedded Swagger UI'].includes(e.title))
   list.replaceChildren();selected=-1
   for(const e of picks){
     const link=document.createElement('a')

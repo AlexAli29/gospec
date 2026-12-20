@@ -42,10 +42,10 @@
   {
     "start": 33.5,
     "seconds": 8.0,
-    "voice": 7.168,
-    "title": "OpenAPI",
-    "en": "The path, its parameter, and both responses are now in the spec. Open it in Swagger UI to explore the contract.",
-    "ru": "В спецификации уже есть путь, параметр и оба ответа. Откройте контракт в Swagger UI."
+    "voice": 6.442666666666667,
+    "title": "Embedded Swagger UI",
+    "en": "Embed Swagger UI in your Go application. Open the docs and try a live request, all on the same port.",
+    "ru": "Встройте Swagger UI в своё Go-приложение. Откройте документацию и отправьте запрос к API на том же порту."
   },
   {
     "start": 41.5,

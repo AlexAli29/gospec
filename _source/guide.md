@@ -5,7 +5,7 @@
 Use Go 1.26 or newer. Run this once, from any directory. The version suffix pins the tool separately from your service.
 
 ```sh
-go install github.com/AlexAli29/gospec/cmd/gospec@v0.1.0
+go install github.com/AlexAli29/gospec/cmd/gospec@v0.2.0
 gospec help
 ```
 
@@ -35,7 +35,11 @@ gospec explain Create.name
 
 Each record connects a decision to a symbol or source position. Compare one valid request and one invalid request with your handler. Pay particular attention to required fields, nulls and status codes.
 
-## Share the result
+## Serve Swagger UI in your app
+
+[Embed Swagger UI](/gospec/docs/swaggerui/) with `swaggerui.Mount(mux, spec)` or use `swaggerui.Wrap(router, spec)` with Gin. Your application serves the UI at `/docs/` and the contract at `/openapi.json` on its existing port. Generate the document before you build the binary.
+
+## Preview without the application
 
 Generate YAML when reviewing a patch, or JSON for a downstream generator. The format flag controls serialization. A filename alone does not select a format.
 
@@ -44,7 +48,7 @@ gospec generate -strict -format yaml -o candidate.yaml
 gospec serve -strict -addr 127.0.0.1:8080
 ```
 
-Open [the local viewer](http://127.0.0.1:8080/) while the command runs. The document is at `/spec`. Use Ctrl+C to stop it. To use the standard Swagger UI, follow [Swagger UI and validation](/gospec/docs/swagger/).
+Open the [read-only Swagger UI](http://127.0.0.1:8080/docs/) while the command runs. Visit `/spec` for the original document or `/` for the local reader. Use Ctrl+C to stop it. See [validation](/gospec/docs/swagger/) for downstream checks.
 
 ## Before merging
 
@@ -63,7 +67,7 @@ go env GOOS GOARCH GOPATH GOBIN
 ## Install with Go
 
 ```sh
-go install github.com/AlexAli29/gospec/cmd/gospec@v0.1.0
+go install github.com/AlexAli29/gospec/cmd/gospec@v0.2.0
 ```
 
 When `GOBIN` is empty the default installation directory is usually the first GOPATH entry followed by `bin`. In a typical POSIX shell with a single GOPATH entry, add it for this session.
@@ -78,17 +82,17 @@ go version -m "$bin/gospec"
 
 ## Download binaries
 
-Choose a [v0.1.0 release binary](https://github.com/AlexAli29/gospec/releases/tag/v0.1.0) for the machine that runs the analyzer. The server you are analyzing may have a different deployment target.
+Choose a [v0.2.0 release binary](https://github.com/AlexAli29/gospec/releases/tag/v0.2.0) for the machine that runs the analyzer. The server you are analyzing may have a different deployment target.
 
 |Platform|Architecture|Download|
 |---|---|---|
-|Linux|x86-64|[gospec-linux-amd64](https://github.com/AlexAli29/gospec/releases/download/v0.1.0/gospec-linux-amd64)|
-|Linux|ARM64|[gospec-linux-arm64](https://github.com/AlexAli29/gospec/releases/download/v0.1.0/gospec-linux-arm64)|
-|macOS|Apple silicon|[gospec-darwin-arm64](https://github.com/AlexAli29/gospec/releases/download/v0.1.0/gospec-darwin-arm64)|
-|macOS|Intel|[gospec-darwin-amd64](https://github.com/AlexAli29/gospec/releases/download/v0.1.0/gospec-darwin-amd64)|
-|Windows|x86-64|[gospec-windows-amd64.exe](https://github.com/AlexAli29/gospec/releases/download/v0.1.0/gospec-windows-amd64.exe)|
+|Linux|x86-64|[gospec-linux-amd64](https://github.com/AlexAli29/gospec/releases/download/v0.2.0/gospec-linux-amd64)|
+|Linux|ARM64|[gospec-linux-arm64](https://github.com/AlexAli29/gospec/releases/download/v0.2.0/gospec-linux-arm64)|
+|macOS|Apple silicon|[gospec-darwin-arm64](https://github.com/AlexAli29/gospec/releases/download/v0.2.0/gospec-darwin-arm64)|
+|macOS|Intel|[gospec-darwin-amd64](https://github.com/AlexAli29/gospec/releases/download/v0.2.0/gospec-darwin-amd64)|
+|Windows|x86-64|[gospec-windows-amd64.exe](https://github.com/AlexAli29/gospec/releases/download/v0.2.0/gospec-windows-amd64.exe)|
 
-Download [SHA256SUMS](https://github.com/AlexAli29/gospec/releases/download/v0.1.0/SHA256SUMS) from the same release. Check the matching line before running your file. For example, on Linux amd64, in the download directory, run
+Download [SHA256SUMS](https://github.com/AlexAli29/gospec/releases/download/v0.2.0/SHA256SUMS) from the same release. Check the matching line before running your file. For example, on Linux amd64, in the download directory, run
 
 ```sh
 grep '  gospec-linux-amd64$' SHA256SUMS | sha256sum -c -
@@ -101,13 +105,13 @@ On macOS use `shasum -a 256` and compare the digest with the entry for your arch
 ## Build from a checkout
 
 ```sh
-git clone --branch v0.1.0 --depth 1 https://github.com/AlexAli29/gospec.git
+git clone --branch v0.2.0 --depth 1 https://github.com/AlexAli29/gospec.git
 cd gospec
 go build -o .work/gospec ./cmd/gospec
 .work/gospec help
 ```
 
-For library use, add `github.com/AlexAli29/gospec@v0.1.0` to a separate [tool module](/gospec/docs/library/). Installing the CLI by version leaves the target service's module requirements alone.
+For library use, add `github.com/AlexAli29/gospec@v0.2.0` to a separate [tool module](/gospec/docs/library/). Installing the CLI by version leaves the target service's module requirements alone.
 
 @@First steps|stdlib|Your first Go service|A small net/http example you can generate without any framework, server process or runtime dependency on GoSpec.
 ## Create the module
@@ -190,7 +194,7 @@ A nonzero result is expected. The old client still reads `id`. Restore the origi
 @@First steps|gin|Gin walkthrough|Trace a real Gin application from grouped routes and validation tags to generated models, five operations and an HTTP response.
 ## Reproduce the example
 
-The sample is a separate Go module at [integration/gin](https://github.com/AlexAli29/gospec/tree/v0.1.0/integration/gin). It uses Gin 1.12.0 and ordinary Go declarations. From the root of a GoSpec checkout, run
+The sample is a separate Go module at [integration/gin](https://github.com/AlexAli29/gospec/tree/v0.2.0/integration/gin). It uses Gin 1.12.0 and ordinary Go declarations. From the root of a GoSpec checkout, run
 
 ```sh
 go -C integration/gin mod download
@@ -261,60 +265,169 @@ curl -i -X POST "$BASE_URL/api/v1/items" \
 
 Expect `200` with `{"id":"42","name":"alpha"}` for the first call and `400` with `{"message":"name required"}` for the second. The response header `X-Route` echoes the actual method and request URI in this example.
 
-@@First steps|swagger|Swagger UI & validation|View an interactive API reference and decide which checks belong in your build.
-## Open a working example
+@@First steps|swaggerui|Embedded Swagger UI|Ship your API, its OpenAPI document and the official Swagger UI in one Go binary. All three use the application's existing HTTP listener.
 
-Use the [standard Swagger UI](/gospec/swagger/) bundled with this site. Expand a method to inspect its parameters, responses and models. This read-only example loads the [Gin contract](/gospec/assets/example/openapi.json) from the same origin. No demonstration backend is exposed.
+## See it running
 
-## View your own API
+This integration is available in **v0.2.0**. Start the [complete example](https://github.com/AlexAli29/gospec/tree/v0.2.0/examples/swaggerui) from a GoSpec checkout with Go 1.26 or newer.
+
+```sh
+git clone --branch v0.2.0 --depth 1 https://github.com/AlexAli29/gospec.git
+cd gospec
+go run ./examples/swaggerui
+```
+
+Open [Swagger UI on your machine](http://127.0.0.1:8080/docs/), expand `GET /hello/{name}` and choose **Try it out**. Enter `Ada` and select **Execute**. The application returns status 200 and this body.
+
+```json
+{"message":"Hello, Ada!"}
+```
+
+|Path|What the running application serves|
+|---|---|
+|[`/docs/`](http://127.0.0.1:8080/docs/)|Official Swagger UI 5.36.0. The scripts and stylesheet are embedded in the binary.|
+|[`/openapi.json`](http://127.0.0.1:8080/openapi.json)|The OpenAPI document, also usable as input to a client generator.|
+|[`/hello/Ada`](http://127.0.0.1:8080/hello/Ada)|A response from the real Go handler on the same port.|
+
+Stop the example with Ctrl+C. If port 8080 is busy, pass `-addr 127.0.0.1:0` and use the printed URL instead. The [hosted Swagger UI sample](/gospec/swagger/) is read-only because the website serves static files.
+
+## Add the runtime package
+
+In your own application module install the generator and add the optional package. The CLI works independently. Only applications that want to serve the UI need this import.
+
+```sh
+go install github.com/AlexAli29/gospec/cmd/gospec@v0.2.0
+go get github.com/AlexAli29/gospec/swaggerui@v0.2.0
+```
+
+Generate the initial contract **before** adding `go:embed`. Put it next to the Go file with the embed directive. For a root `main.go` and a separate package that registers the HTTP routes, run the following.
+
+```sh
+gospec generate -strict -o openapi.json ./api
+gospec validate openapi.json
+```
+
+Replace `./api` with the packages containing your real routes and any helpers the analyzer needs. If all registration happens in the root package, omit the package argument and keep the generated file in source control. See [package selection](/gospec/docs/packages/).
+
+## Mount on net/http
+
+This example uses `example.org/catalog/api` for the application's existing route package. Substitute your own registration call. The crucial line is `swaggerui.Mount(mux, spec)` before starting the server.
+
+```go
+package main
+
+import (
+    _ "embed"
+    "log"
+    "net/http"
+    "time"
+
+    "example.org/catalog/api"
+    "github.com/AlexAli29/gospec/swaggerui"
+)
+
+//go:embed openapi.json
+var spec []byte
+
+func main() {
+    mux := http.NewServeMux()
+    api.Register(mux)
+    if err := swaggerui.Mount(mux, spec); err != nil {
+        log.Fatal(err)
+    }
+
+    server := &http.Server{
+        Addr:              "127.0.0.1:8080",
+        Handler:           mux,
+        ReadHeaderTimeout: 5 * time.Second,
+    }
+    log.Fatal(server.ListenAndServe())
+}
+```
+
+The call validates a snapshot before it installs any routes. JSON input keeps its original bytes. YAML input becomes JSON for the browser. Invalid input returns an error. Call `Mount` once, before the server accepts requests. A conflicting registration panics just like a conflicting call to `mux.Handle`.
+
+## Wrap Gin, chi or another HTTP handler
+
+For a Gin engine named `router`, use the same `spec` variable and wrap the initialized engine. Pass the returned handler to the server that runs the application.
+
+```go
+handler, err := swaggerui.Wrap(router, spec)
+if err != nil {
+    log.Fatal(err)
+}
+server := &http.Server{
+    Addr:              "127.0.0.1:8080",
+    Handler:           handler,
+    ReadHeaderTimeout: 5 * time.Second,
+}
+log.Fatal(server.ListenAndServe())
+```
+
+Keep a single server start. Calling `router.Run` would bypass the wrapper. The same pattern works with other routers that implement `http.Handler`. A framework with a different HTTP interface needs a suitable adapter.
+
+`Wrap` reserves `/docs`, `/docs/` and its children, plus `/openapi.json`. All other requests reach the original handler unchanged. The [Gin walkthrough](/gospec/docs/gin/) shows how to generate the five-operation document used in the overview.
+
+## Control access
+
+For a documentation-only view, pass `swaggerui.ReadOnly()` when registering the handler.
+
+```go
+if err := swaggerui.Mount(mux, spec, swaggerui.ReadOnly()); err != nil {
+    log.Fatal(err)
+}
+```
+
+The wrapper accepts the same option as its third argument. Read-only mode hides the interactive execution controls. Your API must still enforce its own authentication and authorization rules.
+
+Apply shared authentication around the final handler to protect the UI, assets and raw document. Middleware installed inside a wrapped Gin engine only receives the requests forwarded to that engine. Check unauthenticated access to both public paths before deployment. If the contract is internal, restrict access at the server or gateway, or leave the package out of the deployment.
+
+## Deploy a single binary
+
+This sequence works in the GoSpec checkout. The example generates the document from [the route package](https://github.com/AlexAli29/gospec/blob/v0.2.0/examples/swaggerui/api/api.go) separately from the program that embeds it. A clean build can therefore generate the contract even when the file is missing.
+
+```sh
+go generate ./examples/swaggerui
+go test ./examples/swaggerui
+go build -o ./greeting ./examples/swaggerui
+./greeting -addr 127.0.0.1:8080
+```
+
+The test compares the checked-in JSON with a strict build of the API. For your own CI, generate and validate the contract, check the diff and build the application last. See [continuous integration](/gospec/docs/ci/). Only the resulting executable is required at runtime. The embedded setup does not start `gospec serve` or launch any background process.
+
+## Troubleshoot the deployment
+
+|Symptom|What to check|
+|---|---|
+|The build reports “no matching files found”|Generate the document first. Relative embed paths start at the Go source file's directory.|
+|The UI opens but the document is missing|Visit `/openapi.json` directly. Confirm the proxy forwards both paths and uses consistent access rules.|
+|The application responds but the docs return 404|Verify the HTTP server uses the wrapped handler. Check for a second server start or a conflicting route.|
+|The operation has no Execute button|Expand the operation and select Try it out. Read-only mode and the standalone CLI preview disable this control.|
+|A request points to another host|Use the same public origin for the UI, contract and API. Check the server URLs in the document and any proxy prefix.|
+|A route still looks stale|Regenerate the contract, rebuild the binary and deploy the new build. Editing a file on disk cannot update an embedded snapshot.|
+
+The embedded UI uses a relative document URL and same-origin requests. The remote Swagger validator and URL-based configuration overrides are disabled. To preview a project separately or validate other dialects, see [Swagger UI and validation](/gospec/docs/swagger/).
+
+
+@@First steps|swagger|Swagger UI & validation|Choose a live application or a local preview and decide which checks belong in your build.
+
+## Choose where to run it
+
+|Goal|How to open the documentation|
+|---|---|
+|Send requests to a running service|Use [the embedded integration](/gospec/docs/swaggerui/) in your application and open `/docs/` on its port.|
+|Review a contract without starting the service|Run `gospec serve -strict` from the Go module for a local, read-only preview.|
+|Explore the example in this guide|Open the [hosted Swagger UI](/gospec/swagger/). It shows five operations from the [Gin API](/gospec/docs/gin/) without running a public demonstration server.|
+
+## Preview your own contract
 
 ```sh
 gospec serve -strict -addr 127.0.0.1:8080
 ```
 
-The command generates a document at startup. Visit the built-in reader at `http://127.0.0.1:8080/` and the raw document at `http://127.0.0.1:8080/spec`. Keep it on loopback for development. After a source edit, restart the command to refresh that snapshot.
+Open [Swagger UI](http://127.0.0.1:8080/docs/) to view parameters, responses and schemas. The [local reader](http://127.0.0.1:8080/) also has search and schema navigation. The CLI builds a snapshot at startup. Keep the listener on loopback and restart after edits.
 
-## Use Swagger UI locally
-
-You can serve a generated document with an existing Swagger UI deployment. For a local test, copy the files from the installed Swagger UI distribution into an empty directory and serve that directory over HTTP. These commands use a POSIX shell, npm and Python 3.
-
-```sh
-gospec generate -strict -o openapi.json
-npm install --prefix .work/swagger --ignore-scripts swagger-ui-dist@5.36.0
-mkdir -p .work/swagger/public
-cp .work/swagger/node_modules/swagger-ui-dist/swagger-ui-bundle.js .work/swagger/public/
-cp .work/swagger/node_modules/swagger-ui-dist/swagger-ui.css .work/swagger/public/
-cp openapi.json .work/swagger/public/
-```
-
-Create `.work/swagger/public/index.html` with the following HTML.
-
-```html
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <title>Local API reference</title>
-    <link rel="stylesheet" href="swagger-ui.css">
-  </head>
-  <body>
-    <div id="api"></div>
-    <script src="swagger-ui-bundle.js"></script>
-    <script>
-      SwaggerUIBundle({
-        dom_id: "#api", url: "./openapi.json",
-        validatorUrl: null, supportedSubmitMethods: []
-      })
-    </script>
-  </body>
-</html>
-```
-
-```sh
-python3 -m http.server 8090 --bind 127.0.0.1 --directory .work/swagger/public
-```
-
-Open `http://127.0.0.1:8090/`. The example disables requests from the UI and external validation. For an API owned by your team, configure the actual server URL, authentication and CORS deliberately before enabling interactive calls.
+The CLI serves JSON at `/openapi.json`. The [original document](http://127.0.0.1:8080/spec) retains the format selected by `-format`, including YAML. You can load that file into an existing documentation system. Keep remote validation disabled for internal contracts.
 
 ## Validate in layers
 
@@ -333,7 +446,7 @@ Open `http://127.0.0.1:8090/`. The example disables requests from the UI and ext
 |`gospec explain [flags] FILTER`|Print evidence matching an operation, field, type or source position.|
 |`gospec diff OLD NEW`|Validate both inputs and print a structured change inventory.|
 |`gospec watch [flags]`|Rebuild the document when watched Go inputs change.|
-|`gospec serve [flags]`|Serve a snapshot on a local HTTP listener.|
+|`gospec serve [flags]`|Serve a read-only Swagger UI at `/docs/` and a snapshot at `/spec`.|
 |`gospec init [flags]`|Write a small Go program that calls the library.|
 
 Use `gospec COMMAND -h` for the flag descriptions. Put flags before positional arguments. The shared flag parser exposes controls that only some commands consume.
@@ -482,7 +595,7 @@ A failed analysis prints a diagnostic and preserves the last good output. After 
 gospec serve -strict -addr 127.0.0.1:8080
 ```
 
-Visit `/` for the embedded viewer and `/spec` for the document. The server generates once. It does not automatically reload the file produced by a separate watch process. Stop with Ctrl+C. To use continuous updates with another viewer, point a local static server at the watched file and reload that viewer.
+Visit `/docs/` for read-only Swagger UI, `/` for the local reader, `/openapi.json` for JSON and `/spec` for the original document. For interactive requests use the [one-process integration](/gospec/docs/swaggerui/). The server generates once. It does not automatically reload the file produced by a separate watch process. Stop with Ctrl+C. To use continuous updates with another viewer, point a local static server at the watched file and reload that viewer.
 
 ## Avoid accidental exposure
 
@@ -498,7 +611,7 @@ Run these commands at the root of a service with an existing Go module. A nested
 mkdir -p tools/openapi
 cd tools/openapi
 go mod init example.com/catalog/openapi
-go get github.com/AlexAli29/gospec@v0.1.0
+go get github.com/AlexAli29/gospec@v0.2.0
 ```
 
 ## Build a document
@@ -566,7 +679,7 @@ Use `Version` for the version of your API. Use `Dialect` for the OpenAPI version
 
 Builder methods configure the same builder. Create a fresh one for each independent policy. Finish configuration before concurrent use and make callbacks concurrency safe. Use a deadline when analyzing large modules. Reusing a [Cache](/gospec/docs/performance/) is optional.
 
-See the [complete external Go example](https://github.com/AlexAli29/gospec/blob/v0.1.0/examples/tool/main.go) for a field rule, an operation rule, a document plugin and an adapter in a single program.
+See the [complete external Go example](https://github.com/AlexAli29/gospec/blob/v0.2.0/examples/tool/main.go) for a field rule, an operation rule, a document plugin and an adapter in a single program.
 
 @@Go library|models|Models & nullability|Distinguish a missing JSON key from a present null, then encode those differences in Go and TypeScript.
 ## Three states of one field
@@ -624,7 +737,7 @@ GoSpec can report `WIRE_NULL` for a known zero value that conflicts with an over
 
 Field selection accounts for exported visibility, depth, JSON tags and equal-depth ambiguity. An outer field can hide an embedded field of a different type. Nil embedded pointers can also make a promoted key disappear. Check a zero instance and a populated instance.
 
-A named recursive model refers back to its own component. Generic instantiations and separate input and output uses may need different components. Inspect the [recursive groups example](https://github.com/AlexAli29/gospec/tree/v0.1.0/examples/groups) with and without its archive build tag.
+A named recursive model refers back to its own component. Generic instantiations and separate input and output uses may need different components. Inspect the [recursive groups example](https://github.com/AlexAli29/gospec/tree/v0.2.0/examples/groups) with and without its archive build tag.
 
 ```sh
 go -C examples/group-tool run . > groups.json
@@ -675,7 +788,7 @@ Use a package and declared type name, without a receiver. The builder stores a J
 
 ## Keep opaque data honest
 
-The codec suite includes JSON implementations, YAML, XML, MessagePack, protobuf and protojson. Binary protobuf and arbitrary streams need the actual media type and representation. A successful JSON example says nothing about the byte encoding of the same Go type in another codec. See [the codec fixtures](https://github.com/AlexAli29/gospec/tree/v0.1.0/testdata/codecs) and [the test report](https://github.com/AlexAli29/gospec/blob/v0.1.0/reports/verification.md).
+The codec suite includes JSON implementations, YAML, XML, MessagePack, protobuf and protojson. Binary protobuf and arbitrary streams need the actual media type and representation. A successful JSON example says nothing about the byte encoding of the same Go type in another codec. See [the codec fixtures](https://github.com/AlexAli29/gospec/tree/v0.2.0/testdata/codecs) and [the test report](https://github.com/AlexAli29/gospec/blob/v0.1.0/reports/verification.md).
 
 @@Go library|identity|Stable SDK names|Preserve public component names across package moves and protect existing imports when two Go models share a short name.
 ## Reserve a public name
@@ -722,7 +835,7 @@ b.Operations(gospec.OperationRule{
 })
 ```
 
-GoSpec disambiguates distinct paths that normalize to the same name. Duplicate registrations of the same method and path are errors. After a package move, compare imports, exported types and client call signatures. For hooks also check the query key. The [compatibility tests](https://github.com/AlexAli29/gospec/blob/v0.1.0/scripts/evolution.py) use the same consumer across 22 profiles.
+GoSpec disambiguates distinct paths that normalize to the same name. Duplicate registrations of the same method and path are errors. After a package move, compare imports, exported types and client call signatures. For hooks also check the query key. The [compatibility tests](https://github.com/AlexAli29/gospec/blob/v0.2.0/scripts/evolution.py) use the same consumer across 22 profiles.
 
 @@Go library|adapters|Custom routers|Teach GoSpec what a routing helper does by matching a Go declaration and identifying its arguments.
 ## Start with discovery
@@ -870,7 +983,7 @@ Each requirement is a conjunction. Put two credentials in one requirement if bot
 
 Exercise a public route, a missing credential, an invalid credential and an authorized request in a trusted integration environment. Verify status, documented response shape and headers. If a route was intended to be public, test it inside the protected group too. These are independent assertions about the real application. Documentation settings cannot enforce access.
 
-See [the access fixtures](https://github.com/AlexAli29/gospec/tree/v0.1.0/testdata/access) and [security tests](https://github.com/AlexAli29/gospec/blob/v0.1.0/security_test.go).
+See [the access fixtures](https://github.com/AlexAli29/gospec/tree/v0.2.0/testdata/access) and [security tests](https://github.com/AlexAli29/gospec/blob/v0.2.0/security_test.go).
 
 @@Go library|observe|Runtime inventory|Compare three sets of operations in a trusted test: registered routes, static analysis and requests that were actually made.
 ## Wrap a registered template
@@ -937,7 +1050,7 @@ A supported example shows which code patterns worked at the recorded version. Ch
 
 ## Try a different stack
 
-From the GoSpec v0.1.0 checkout, choose one of the directories above the example's `go.mod`. Here the reference application uses Echo v5.
+From the GoSpec v0.2.0 checkout, choose one of the directories above the example's `go.mod`. Here the reference application uses Echo v5.
 
 ```sh
 go -C integration/echo5 mod download
@@ -946,7 +1059,7 @@ gospec validate echo.json
 gospec explain -dir integration/echo5 'GET /api/v1/items/:id'
 ```
 
-The explanation uses Echo's original `:id` syntax. The document uses `{id}`. For comparison, try [Fiber v3](https://github.com/AlexAli29/gospec/tree/v0.1.0/integration/fiber3), [chi](https://github.com/AlexAli29/gospec/tree/v0.1.0/integration/chi) or [gRPC-Gateway](https://github.com/AlexAli29/gospec/tree/v0.1.0/integration/gateway). Inspect the source before copying a package pattern to your service.
+The explanation uses Echo's original `:id` syntax. The document uses `{id}`. For comparison, try [Fiber v3](https://github.com/AlexAli29/gospec/tree/v0.2.0/integration/fiber3), [chi](https://github.com/AlexAli29/gospec/tree/v0.2.0/integration/chi) or [gRPC-Gateway](https://github.com/AlexAli29/gospec/tree/v0.2.0/integration/gateway). Inspect the source before copying a package pattern to your service.
 
 ## Review one real endpoint
 
@@ -1004,7 +1117,7 @@ The RTK Query and NSwag examples use 3.0.4. The other 20 profiles in this matrix
 @@Integration|orval|TypeScript with Orval|Reproduce the overview by generating a Fetch client, calling the Gin service and watching the compiler catch a removed field.
 ## Start the sample server
 
-Use a GoSpec v0.1.0 checkout, the installed CLI, Node.js 24 or 26 and npm. In one terminal, run the server and keep it open.
+Use a GoSpec v0.2.0 checkout, the installed CLI, Node.js 24 or 26 and npm. In one terminal, run the server and keep it open.
 
 ```sh
 go -C integration/gin mod download
@@ -1097,12 +1210,12 @@ The compiler reports `TS2339` because `id` is missing from `Item`. The server in
 
 ## Adapt it to your project
 
-Commit the lockfile and generator configuration. In CI run `npm ci`, regenerate from the checked contract and type-check the application. For caching libraries, also verify the generated hook names, parameter order, query keys and invalidation behavior. Compare [other client profiles](/gospec/compatibility/?client=F02) and the [recursive React Query example](https://github.com/AlexAli29/gospec/blob/v0.1.0/integration/sdk/groups.mjs).
+Commit the lockfile and generator configuration. In CI run `npm ci`, regenerate from the checked contract and type-check the application. For caching libraries, also verify the generated hook names, parameter order, query keys and invalidation behavior. Compare [other client profiles](/gospec/compatibility/?client=F02) and the [recursive React Query example](https://github.com/AlexAli29/gospec/blob/v0.2.0/integration/sdk/groups.mjs).
 
 @@Integration|transport|Browser clients & files|Check what crosses the network when a generated client sends parameters, credentials, uploads, ranges and cancellation.
 ## Follow a request in the browser
 
-A successful compilation checks the consumer's use of the generated types. Send the request to a real handler to check serialization. The [Axios example](https://github.com/AlexAli29/gospec/blob/v0.1.0/docs/axios.md) starts the test server and a production Vite build on separate loopback origins.
+A successful compilation checks the consumer's use of the generated types. Send the request to a real handler to check serialization. The [Axios example](https://github.com/AlexAli29/gospec/blob/v0.2.0/docs/axios.md) starts the test server and a production Vite build on separate loopback origins.
 
 |Case|What to assert|
 |---|---|
@@ -1144,7 +1257,7 @@ Here `api` is the configured Axios DefaultApi from the linked example. This call
 
 ## Streams and cancellation
 
-GoSpec can describe a stream as a string with `x-gospec-stream` metadata. Check message framing, flush behavior, partial reads, disconnects and retry rules separately. An OpenAPI response schema cannot predict whether your proxy buffers data. Keep an integration test that observes a canceled request on both sides. The [browser test source](https://github.com/AlexAli29/gospec/blob/v0.1.0/integration/sdk/extended/transfers.mjs) is a starting point.
+GoSpec can describe a stream as a string with `x-gospec-stream` metadata. Check message framing, flush behavior, partial reads, disconnects and retry rules separately. An OpenAPI response schema cannot predict whether your proxy buffers data. Keep an integration test that observes a canceled request on both sides. The [browser test source](https://github.com/AlexAli29/gospec/blob/v0.2.0/integration/sdk/extended/transfers.mjs) is a starting point.
 
 
 @@Integration|migration|Migrating from Swaggo|Move one service at a time, keep the published API available and preserve consumer behavior during the switch.
@@ -1215,7 +1328,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          go install github.com/AlexAli29/gospec/cmd/gospec@v0.1.0
+          go install github.com/AlexAli29/gospec/cmd/gospec@v0.2.0
           go mod download
           gospec generate -strict -report diagnostics.json -o candidate.json
           gospec validate candidate.json
@@ -1286,7 +1399,7 @@ For a focused explanation, run `gospec explain` with a substring of the path, ty
 
 When a status comes from an arbitrary runtime expression, permissive generation may record a default response and emit `STATUS`. A default response covers otherwise unspecified status codes. It does not tell a client whether the intended success status is 200 or 201.
 
-Check the final write on each branch. An informational 103 can precede the actual response. Preserve that distinction in tests. The [dynamic status test](https://github.com/AlexAli29/gospec/blob/v0.1.0/defensive_test.go) contains both cases. Run strict generation again after the change.
+Check the final write on each branch. An informational 103 can precede the actual response. Preserve that distinction in tests. The [dynamic status test](https://github.com/AlexAli29/gospec/blob/v0.2.0/defensive_test.go) contains both cases. Run strict generation again after the change.
 
 ## Troubleshoot the environment
 
@@ -1345,7 +1458,7 @@ Five runs on Linux amd64 with Go 1.27.5 and a populated Go build cache gave the 
 |1,000|280|63|268|
 |10,000|878|73|861|
 
-These are measurements of a synthetic service with a fixed route shape. Dependency graph size, hardware and compiler cache state can dominate the result on your project. Inspect [all samples](https://github.com/AlexAli29/gospec/blob/v0.1.0/reports/bench-samples.json) and [profiling instructions](https://github.com/AlexAli29/gospec/blob/v0.1.0/docs/budgets.md). When comparing two runs, require identical cold and warm documents and a changed output after the edit.
+These are measurements of a synthetic service with a fixed route shape. Dependency graph size, hardware and compiler cache state can dominate the result on your project. Inspect [all samples](https://github.com/AlexAli29/gospec/blob/v0.1.0/reports/bench-samples.json) and [profiling instructions](https://github.com/AlexAli29/gospec/blob/v0.2.0/docs/budgets.md). When comparing two runs, require identical cold and warm documents and a changed output after the edit.
 
 @@Operations|reference|Go API reference|Find the builder method or package function that controls a specific part of contract generation.
 ## Configure a builder
@@ -1383,7 +1496,19 @@ Import `github.com/AlexAli29/gospec`. Call `gospec.New()` to initialize the defa
 
 Use `RequiredByDefault`, `NullablePointers`, `NullableMaps`, `NullableSlices`, `RespectOmitEmpty` and `RespectOmitZero` with either directional policy. Pass `true` or `false` explicitly when you need to override an inherited decision.
 
-`TypeOf[T]()` builds a selector for a named type. `Method[T](name, expr)` checks the named method's signature. Two expressions with identical signatures still require a correct name. `Argument(i)` supplies a pointer for an optional argument index, including zero. See [custom routers](/gospec/docs/adapters/) and [the compiling tool](https://github.com/AlexAli29/gospec/blob/v0.1.0/examples/tool/main.go).
+`TypeOf[T]()` builds a selector for a named type. `Method[T](name, expr)` checks the named method's signature. Two expressions with identical signatures still require a correct name. `Argument(i)` supplies a pointer for an optional argument index, including zero. See [custom routers](/gospec/docs/adapters/) and [the compiling tool](https://github.com/AlexAli29/gospec/blob/v0.2.0/examples/tool/main.go).
+
+## Serve a verified document
+
+The optional `github.com/AlexAli29/gospec/swaggerui` package accepts serialized JSON or YAML from `b.Build(ctx)` or an embedded file. Check the build error first.
+
+|Call|Behavior|
+|---|---|
+|`swaggerui.Mount(mux, data)`|Adds the documentation routes to an existing `*http.ServeMux` and returns a validation error on invalid input.|
+|`swaggerui.Wrap(router, data)`|Returns an `http.Handler` and an error. Routes outside the documentation paths go to the application unchanged.|
+|`swaggerui.ReadOnly()`|Optional final argument to Mount or Wrap. Hides interactive requests in the UI.|
+
+See [Embedded Swagger UI](/gospec/docs/swaggerui/) for complete examples, middleware placement and startup checks.
 
 ## Inspect the installed version
 
@@ -1394,6 +1519,7 @@ go list -m github.com/AlexAli29/gospec
 go doc github.com/AlexAli29/gospec.Builder
 go doc github.com/AlexAli29/gospec.Diagnostic
 go doc github.com/AlexAli29/gospec/observe.Inventory
+go doc github.com/AlexAli29/gospec/swaggerui
 ```
 
 @@Operations|verification|Verification & limits|Read the release evidence, replay one client and decide what still needs verification for your own application.
@@ -1405,9 +1531,11 @@ The common suite checks successful reads, a list with pagination, create, partia
 
 ## Follow the evidence
 
+The [v0.2.0 release run](https://github.com/AlexAli29/gospec/actions/runs/50636233355) includes the one-process Swagger UI browser tests. The [downloadable matrix](/gospec/compatibility/matrix.json) comes from an independent build of that tag. The detailed wire, format, evolution and codec reports below preserve the v0.1.0 baseline for comparison.
+
 |Evidence|What it checks|
 |---|---|
-|[Native jobs](https://github.com/AlexAli29/gospec/actions/runs/50619677618)|Core Go tests on Linux, macOS and Windows with two Go versions. Linux client checks with two Node versions.|
+|[Native jobs](https://github.com/AlexAli29/gospec/actions/runs/50636233355)|Core Go tests on Linux, macOS and Windows with two Go versions. Linux client checks with two Node versions.|
 |[Wire results](https://github.com/AlexAli29/gospec/blob/v0.1.0/reports/wire.json)|572 requests over 44 servers, including Unicode, encoded queries and missing or empty patch values.|
 |[Formats](https://github.com/AlexAli29/gospec/blob/v0.1.0/reports/formats.json)|132 JSON and YAML comparisons and explicit Swagger 2.0 rejection on incompatible models.|
 |[Advanced profiles](https://github.com/AlexAli29/gospec/blob/v0.1.0/reports/advanced/results.json)|22 additional checks on a separate application for nested values, nullability and event variants.|
@@ -1417,7 +1545,7 @@ The common suite checks successful reads, a list with pagination, create, partia
 
 ## Reproduce a single profile
 
-Use a clean, trusted checkout on Linux amd64 with the documented [test prerequisites](https://github.com/AlexAli29/gospec/blob/v0.1.0/docs/testing.md). The complete toolchain downloads pinned generators and browser dependencies. The ordinary CLI installation is much smaller.
+Use a clean, trusted checkout on Linux amd64 with the documented [test prerequisites](https://github.com/AlexAli29/gospec/blob/v0.2.0/docs/testing.md). The complete toolchain downloads pinned generators and browser dependencies. The ordinary CLI installation is much smaller.
 
 ```sh
 make bootstrap
@@ -1431,7 +1559,7 @@ integration/sdk/node_modules/.bin/playwright install --with-deps chromium firefo
 ALL_BROWSERS=1 make release-check
 ```
 
-All ten jobs in the [v0.1.0 tag workflow](https://github.com/AlexAli29/gospec/actions/runs/50626359896) passed. The release job checked the five binary hashes against the [reviewed checksum list](https://github.com/AlexAli29/gospec/blob/v0.1.0/reports/SHA256SUMS) before publication. Keep the earlier evidence with its original commit and tool versions. Use `go run ./cmd/matrix -fingerprint` to compare the analysis inputs.
+The [v0.2.0 tag workflow](https://github.com/AlexAli29/gospec/actions/runs/50636233355) runs all ten jobs before completing a release. The publication step checks the five binary hashes against the [reviewed checksum list](https://github.com/AlexAli29/gospec/blob/v0.2.0/reports/v0.2.0/SHA256SUMS) before publication. Keep the earlier evidence with its original commit and tool versions. Use `go run ./cmd/matrix -fingerprint` to compare the analysis inputs.
 
 ## Set a deployment boundary
 

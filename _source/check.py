@@ -65,13 +65,23 @@ for source, target in links:
     if parsed.fragment:
         assert unquote(parsed.fragment) in anchors[path], (source, target)
 
-results = read_json("compatibility/matrix.json")["Results"]
-servers = read_json("compatibility/server-versions.json")["servers"]
+matrix = read_json("compatibility/matrix.json")
+registry = read_json("compatibility/server-versions.json")
+assert registry["tree"] == matrix["Tree"]
+results = matrix["Results"]
+servers = registry["servers"]
 profiles = {row["Profile"] for row in results}
 assert len(servers) == 44 and len(profiles) == 22 and len(results) == 968
 assert {(row["Adapter"], row["Profile"]) for row in results if row["Status"] == "PASS"} == {
     (server, profile) for server in servers for profile in profiles
 }
+
+for row in results:
+    server = servers[row["Adapter"]]
+    assert server["module"] == row["Framework"] and server["registry"] == row["Version"]
+    if row["Adapter"] == "gin":
+        log = (root / "compatibility" / row["Log"]).read_text(encoding="utf-8")
+        assert log.rstrip().endswith("PASS " + row["ID"]), row["ID"]
 
 timeline = read_json("_source/timing.json")
 assert timeline[0]["start"] == 0 and timeline[-1]["start"] + timeline[-1]["seconds"] == 95
@@ -80,10 +90,12 @@ for name, count in (("chapters", 1), ("overview-en", 2), ("overview-ru", 2)):
     header, *cues = track.split("\n\n")
     assert header == "WEBVTT" and len(cues) == count * len(timeline)
     last = "00:00:00.000"
-    for cue in cues:
+    for i, cue in enumerate(cues):
         times, text = cue.split("\n", 1)
         begin, end = times.split(" --> ")
         assert last <= begin < end <= "00:01:35.000" and text.strip(), cue
+        if name == "chapters":
+            assert text == timeline[i]["title"]
         last = end
 print(f"Checked {len(files)} HTML files, {len(links)} references, {len(index)} search entries, "
       f"{len(results)} test results and {len(timeline)} chapters.")

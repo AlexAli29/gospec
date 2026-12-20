@@ -308,3 +308,26 @@ tr:last-child td{border-bottom:0}
 
 .prose :is(p,li,td) a{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#39859c}
 .prose :is(p,li,td) a:hover{text-decoration-color:currentColor}
+.embed{border-bottom:1px solid var(--line)}
+.embed p code{font-size:.91em;color:var(--ice)}
+.embed .btn{width:fit-content}
+.embed .console{min-width:0}
+.embed .choices{border:none;background:transparent;padding:0}
+.embed .shiki{padding:24px 24px 28px;font-size:.88rem}
+.embed .toolbar{padding:9px 13px 9px 18px}
+.embed .explainer{padding-inline:22px}
+.embed .explainer svg{flex-shrink:0}
+@media(min-width:931px){
+  .embed{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+  .embed .console{grid-area:1/1}
+}
+@media(max-width:520px){
+  .embed .toolbar{gap:2px;flex-wrap:nowrap;padding-left:7px;padding-right:4px}
+  .embed .choices button{font-size:.82rem;padding-inline:8px}
+  .embed .choices{gap:0}
+  .embed .shiki{padding:16px;font-size:.84rem}
+}
+@media(max-width:760px){
+  .embed .shiki{white-space:pre-wrap;overflow-wrap:anywhere}
+  .docs .prose h1{text-wrap:balance}
+}

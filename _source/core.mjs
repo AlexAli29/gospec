@@ -7,7 +7,7 @@ export const site = resolve(import.meta.dirname,'..')
 export const origin='https://alexali29.github.io/gospec/'
 export const base='/gospec/'
 export const gh='https://github.com/AlexAli29/gospec'
-export const ver='v0.1.0'
+export const ver='v0.2.0'
 export const release=gh+'/releases'
 export const install='go install github.com/AlexAli29/gospec/cmd/gospec@'+ver
 export const file=p=>read(join(site,p),'utf8')
@@ -38,7 +38,7 @@ const icons={
 export const ico=(k,s=20)=>`<svg aria-hidden="true" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icons[k]}</svg>`
 export const brand=`<a href="${base}" class="brand" aria-label="GoSpec home"><img alt="" src="${base}assets/mark.svg" width="40" height="35">GoSpec</a>`
 export const copy=(label="Copy code")=>`<button class="copy" type="button" data-copy aria-label="${h(label)}" title="${h(label)}">${ico('copy',18)}${ico('check',19)}</button>`
-export const installBar=`<div class="install"><span class="prompt" aria-hidden="true">$</span><code><span>go install</span> github.com/AlexAli29/<wbr>gospec/cmd/gospec<span>@v0.1.0</span></code>${copy('Copy install command')}</div>`
+export const installBar=`<div class="install"><span class="prompt" aria-hidden="true">$</span><code><span>go install</span> github.com/AlexAli29/<wbr>gospec/cmd/gospec<span>@${ver}</span></code>${copy('Copy install command')}</div>`
 const nav=[['','Overview'],['docs/','Documentation'],['examples/','Examples'],['compatibility/','Compatibility']]
 export const video=`<video controls playsinline preload="none" poster="${base}assets/poster.webp" width="1920" height="1080" aria-label="GoSpec overview in English"><source src="${base}assets/overview.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="${base}assets/overview-en.vtt"><track kind="subtitles" srclang="ru" label="Русский" src="${base}assets/overview-ru.vtt"><track kind="chapters" srclang="en" label="Chapters" src="${base}assets/chapters.vtt">Read the <a href="${base}watch/">transcript</a>.</video>`
 export function html({title,desc,url,body,cls='',navKey,extra=''}) {
@@ -60,7 +60,7 @@ export function html({title,desc,url,body,cls='',navKey,extra=''}) {
 <a href="${gh}" class="github" aria-label="GoSpec on GitHub">${ico('github',23)}<span>GitHub</span></a>
 <button class="hamb" aria-label="Navigation" aria-controls="navlinks" aria-expanded="false">${ico('menu',24)}${ico('close',24)}</button></div></div></header>
 <main id="main">${body}</main>
-<footer><div class="wrap footer">${brand}<span class="version">v0.1.0</span>
+<footer><div class="wrap footer">${brand}<span class="version">${ver}</span>
 <nav aria-label="Footer"><a href="${base}docs/">Docs</a><a href="${base}watch/">Video</a><a href="${base}swagger/">Swagger UI</a><a href="${release}">Releases</a><a href="${gh}/issues">Issues</a><a href="${gh}">GitHub</a></nav></div></footer>
 <dialog id="search-box" aria-label="Search documentation">
  <div class="search-line">${ico('search',22)}<input type="search" autocomplete="off" placeholder="Search guides, flags, and API…" aria-label="Search the GoSpec docs"><button class="dismiss" aria-label="Close search">${ico('close')}</button></div>

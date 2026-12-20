@@ -37,13 +37,12 @@ No extra annotations.
 00:00:30.191 --> 00:00:32.913
 The application never needs to start.
 
-00:00:33.680 --> 00:00:37.980
-The path, its parameter, and both
-responses are now in the spec.
+00:00:33.680 --> 00:00:36.373
+Embed Swagger UI in your Go application.
 
-00:00:37.980 --> 00:00:41.138
-Open it in Swagger UI to
-explore the contract.
+00:00:36.373 --> 00:00:40.413
+Open the docs and try a live
+request, all on the same port.
 
 00:00:41.680 --> 00:00:44.866
 Wonder why a field is required?
