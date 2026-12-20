@@ -1,0 +1,56 @@
+{
+  "JSON field selection": {
+    "functions": [
+      "validTag",
+      "fields",
+      "deref",
+      "parseFieldTag"
+    ],
+    "covered": 87,
+    "total": 88,
+    "uncoveredBlocks": [
+      "fields.go:95"
+    ]
+  },
+  "Component names and identities": {
+    "functions": [
+      "identityRules",
+      "typeKey",
+      "sanitize",
+      "suffix",
+      "short",
+      "prepare"
+    ],
+    "covered": 114,
+    "total": 115,
+    "uncoveredBlocks": [
+      "identity.go:65"
+    ]
+  },
+  "Presence and nullability": {
+    "functions": [
+      "structure",
+      "fieldNull",
+      "canNull",
+      "nullable",
+      "checkLiteral",
+      "apply"
+    ],
+    "covered": 110,
+    "total": 111,
+    "uncoveredBlocks": [
+      "schema.go:190"
+    ]
+  },
+  "Local references": {
+    "functions": [
+      "pointer",
+      "localRef"
+    ],
+    "covered": 28,
+    "total": 29,
+    "uncoveredBlocks": [
+      "document.go:154"
+    ]
+  }
+}

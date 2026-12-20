@@ -1,0 +1,139 @@
+{
+  "commit": "a2ceeabe02aac01a14308e61e7f7e64e8d03aedf",
+  "tree": "9f086ca95cd26ff43dc996ab74b258e995dcd3be7630bd5a7929bdb1d672d753",
+  "go": "go1.27.5",
+  "node": "v26.15.1",
+  "host": "linux/amd64",
+  "scope": "Live HTTP checks of route, query, status, body and schema. The extended run prepended six cases to the base list and repeated the seven base cases.",
+  "harness": "integration/sdk/wire.mjs",
+  "harnessSHA256": "65e7dbe3db60609be979f27e448e9b4f5fcc941c64762ebce469d97805fb8e32",
+  "servers": 44,
+  "baseRequests": 308,
+  "additionalRequests": 264,
+  "extendedRunRequests": 572,
+  "caseColumns": [
+    "method",
+    "pathSuffix",
+    "requestBody",
+    "status",
+    "responseBody"
+  ],
+  "additionalCases": [
+    [
+      "POST",
+      "",
+      "{\"name\":\"Café + / 東京\"}",
+      201,
+      {
+        "id": "42",
+        "name": "Café + / 東京"
+      }
+    ],
+    [
+      "GET",
+      "?page=a%20b%2B%2F%D1%8F",
+      null,
+      200,
+      {
+        "page": "a b+/я",
+        "items": [
+          {
+            "id": "42",
+            "name": "alpha"
+          }
+        ]
+      }
+    ],
+    [
+      "GET",
+      "?page=0",
+      null,
+      200,
+      {
+        "page": "0",
+        "items": [
+          {
+            "id": "42",
+            "name": "alpha"
+          }
+        ]
+      }
+    ],
+    [
+      "PATCH",
+      "/42",
+      "{}",
+      200,
+      {
+        "id": "42",
+        "name": "alpha"
+      }
+    ],
+    [
+      "PATCH",
+      "/42",
+      "{\"name\":\"\"}",
+      200,
+      {
+        "id": "42",
+        "name": ""
+      }
+    ],
+    [
+      "PATCH",
+      "/42",
+      "{\"name\":\"Δ + / 東京\"}",
+      200,
+      {
+        "id": "42",
+        "name": "Δ + / 東京"
+      }
+    ]
+  ],
+  "extendedRun": {
+    "bare": "PASS",
+    "beego": "PASS",
+    "buffalo": "PASS",
+    "bunrouter": "PASS",
+    "chi": "PASS",
+    "chi-old": "PASS",
+    "custom-fast": "PASS",
+    "custom-http": "PASS",
+    "dual": "PASS",
+    "echo4": "PASS",
+    "echo5": "PASS",
+    "external": "PASS",
+    "fast-router": "PASS",
+    "fasthttp": "PASS",
+    "fiber2": "PASS",
+    "fiber3": "PASS",
+    "gateway": "PASS",
+    "gin": "PASS",
+    "gin-old": "PASS",
+    "goa": "PASS",
+    "goji": "PASS",
+    "gorilla": "PASS",
+    "handler": "PASS",
+    "handlerfunc": "PASS",
+    "handlers": "PASS",
+    "httprate": "PASS",
+    "httprouter": "PASS",
+    "huma-chi": "PASS",
+    "huma-gin": "PASS",
+    "iris": "PASS",
+    "kit": "PASS",
+    "kratos": "PASS",
+    "mux-classic": "PASS",
+    "mux-modern": "PASS",
+    "nested": "PASS",
+    "oapi-chi": "PASS",
+    "oapi-gin": "PASS",
+    "ogen": "PASS",
+    "ozzo": "PASS",
+    "registry": "PASS",
+    "restful": "PASS",
+    "servehttp": "PASS",
+    "swagger": "PASS",
+    "zero": "PASS"
+  }
+}

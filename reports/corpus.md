@@ -1,6 +1,6 @@
 # External source review
 
-Linux, go1.27.4, offline analysis in a separate bubblewrap namespace. Each application tree was mounted read-only. No application executable was run. Reproduce with `bash scripts/corpus.sh` after installing the dependencies described in docs/testing.md. Set APP to a row ID to repeat one.
+Linux amd64. The a2ceeab CLI was built with Go 1.27.5. Offline analysis used the system Go 1.27.4 toolchain inside separate bubblewrap namespaces. Each application tree and its dependency cache were mounted read-only. No application executable was run. Reproduce with `bash scripts/corpus.sh` after installing the dependencies described in [testing](../docs/testing.md). Set APP to a row ID to repeat one.
 
 |ID|Upstream revision|License|Manually reviewed slice|Result|
 |---|---|---|---|---|

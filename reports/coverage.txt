@@ -6,11 +6,11 @@ github.com/AlexAli29/gospec/analyze.go:110:			flags			85.7%
 github.com/AlexAli29/gospec/analyze.go:121:			analyze			95.0%
 github.com/AlexAli29/gospec/branches.go:12:			splitRequired		91.3%
 github.com/AlexAli29/gospec/branches.go:52:			split			73.1%
-github.com/AlexAli29/gospec/cache.go:27:			Cache			100.0%
-github.com/AlexAli29/gospec/cache.go:28:			Hits			100.0%
-github.com/AlexAli29/gospec/cache.go:29:			get			100.0%
-github.com/AlexAli29/gospec/cache.go:38:			put			100.0%
-github.com/AlexAli29/gospec/cache.go:45:			identity		86.5%
+github.com/AlexAli29/gospec/cache.go:26:			Cache			100.0%
+github.com/AlexAli29/gospec/cache.go:27:			Hits			100.0%
+github.com/AlexAli29/gospec/cache.go:28:			get			100.0%
+github.com/AlexAli29/gospec/cache.go:37:			put			100.0%
+github.com/AlexAli29/gospec/cache.go:44:			identity		86.5%
 github.com/AlexAli29/gospec/cache.go:98:			environment		100.0%
 github.com/AlexAli29/gospec/cmd/check/fuzz.go:22:		fuzz			0.0%
 github.com/AlexAli29/gospec/cmd/check/main.go:16:		check			0.0%
@@ -43,7 +43,8 @@ github.com/AlexAli29/gospec/codecs.go:23:			opaque			100.0%
 github.com/AlexAli29/gospec/codecs.go:30:			codec			100.0%
 github.com/AlexAli29/gospec/diagnostic.go:12:			diagnostic		100.0%
 github.com/AlexAli29/gospec/diagnostic.go:39:			warn			100.0%
-github.com/AlexAli29/gospec/dialect.go:8:			convert			94.7%
+github.com/AlexAli29/gospec/dialect.go:12:			sortedKeys		100.0%
+github.com/AlexAli29/gospec/dialect.go:16:			convert			95.0%
 github.com/AlexAli29/gospec/dispatch.go:15:			matchBranch		81.8%
 github.com/AlexAli29/gospec/dispatch.go:34:			dispatchSwitch		94.4%
 github.com/AlexAli29/gospec/dispatch.go:87:			dispatchHandler		85.7%

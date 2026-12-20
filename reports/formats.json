@@ -1,0 +1,1372 @@
+{
+  "go": "go1.27.5",
+  "mode": "-strict",
+  "parser": "PyYAML 6.0.4",
+  "results": {
+    "bare": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.529,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.415,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.889,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.54,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "beego": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.975,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.76,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 3.314,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 3.218,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "buffalo": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.197,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.79,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.303,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.745,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "bunrouter": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.126,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.828,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.381,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.356,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "chi": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.963,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.579,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.24,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.98,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "chi-old": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.425,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.691,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.524,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.805,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "custom-fast": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 0.943,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.282,
+        "sha256": {
+          "json": "b963730a4425ea24c961aa34a258fd879d808d250d40ab57b989d9bfcd941da6",
+          "yaml": "04503af86a7a92ddb73ad238fb71fcae10e174e9691fc14959499c91246a4d1a"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.937,
+        "sha256": {
+          "json": "2cd332dd90533b568a82ac4291b71322951bff0095abcc1b4681d37a329b89d8",
+          "yaml": "c4c121e840d573b79dca79685854174fa2ec76ad1f35c69f1c70f031106ee475"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.963,
+        "sha256": {
+          "json": "e1bff81fdc8565c9831a288bdada6d43d35e6a874f7c5d2fef9ee3fe2eb8d83b",
+          "yaml": "0ee17cd1a9978c4c5a034a20c47e4d17f6f6feeeceea0ade0bac5b5eeb20810f"
+        },
+        "status": "PASS"
+      }
+    },
+    "custom-http": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.254,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.078,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.501,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.942,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "dual": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.408,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.083,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.681,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.097,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "echo4": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.659,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.802,
+        "sha256": {
+          "json": "d83c758c11a5d3f4be2648b0bff8107a783cda30d13067d258b11a8897b0ef97",
+          "yaml": "59c8bc5579059fea18bca9c6f91df9363f5f6b1feb6143a08ea66f7ecbae69c2"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.885,
+        "sha256": {
+          "json": "540e3732a9e505761ebee4af740d25e33857b03521feb41d1b2815eda0913645",
+          "yaml": "30319af4ea3c734af7d04b802508b7e8661090370866691ff051d2b1fe702f5a"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.673,
+        "sha256": {
+          "json": "59c7a66072ed61aa173b842bd46f35fc7fa597d92de54283eb9253b145b98846",
+          "yaml": "39f6e4044579ee4b3accf2538056f1d50bf29907f826e378be969379dc15e9d1"
+        },
+        "status": "PASS"
+      }
+    },
+    "echo5": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.357,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.03,
+        "sha256": {
+          "json": "d83c758c11a5d3f4be2648b0bff8107a783cda30d13067d258b11a8897b0ef97",
+          "yaml": "59c8bc5579059fea18bca9c6f91df9363f5f6b1feb6143a08ea66f7ecbae69c2"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.507,
+        "sha256": {
+          "json": "540e3732a9e505761ebee4af740d25e33857b03521feb41d1b2815eda0913645",
+          "yaml": "30319af4ea3c734af7d04b802508b7e8661090370866691ff051d2b1fe702f5a"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.535,
+        "sha256": {
+          "json": "59c7a66072ed61aa173b842bd46f35fc7fa597d92de54283eb9253b145b98846",
+          "yaml": "39f6e4044579ee4b3accf2538056f1d50bf29907f826e378be969379dc15e9d1"
+        },
+        "status": "PASS"
+      }
+    },
+    "external": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.23,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.048,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.761,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.726,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "fast-router": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.268,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.692,
+        "sha256": {
+          "json": "b963730a4425ea24c961aa34a258fd879d808d250d40ab57b989d9bfcd941da6",
+          "yaml": "04503af86a7a92ddb73ad238fb71fcae10e174e9691fc14959499c91246a4d1a"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.114,
+        "sha256": {
+          "json": "2cd332dd90533b568a82ac4291b71322951bff0095abcc1b4681d37a329b89d8",
+          "yaml": "c4c121e840d573b79dca79685854174fa2ec76ad1f35c69f1c70f031106ee475"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.493,
+        "sha256": {
+          "json": "e1bff81fdc8565c9831a288bdada6d43d35e6a874f7c5d2fef9ee3fe2eb8d83b",
+          "yaml": "0ee17cd1a9978c4c5a034a20c47e4d17f6f6feeeceea0ade0bac5b5eeb20810f"
+        },
+        "status": "PASS"
+      }
+    },
+    "fasthttp": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.333,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.43,
+        "sha256": {
+          "json": "b963730a4425ea24c961aa34a258fd879d808d250d40ab57b989d9bfcd941da6",
+          "yaml": "04503af86a7a92ddb73ad238fb71fcae10e174e9691fc14959499c91246a4d1a"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.694,
+        "sha256": {
+          "json": "2cd332dd90533b568a82ac4291b71322951bff0095abcc1b4681d37a329b89d8",
+          "yaml": "c4c121e840d573b79dca79685854174fa2ec76ad1f35c69f1c70f031106ee475"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.586,
+        "sha256": {
+          "json": "e1bff81fdc8565c9831a288bdada6d43d35e6a874f7c5d2fef9ee3fe2eb8d83b",
+          "yaml": "0ee17cd1a9978c4c5a034a20c47e4d17f6f6feeeceea0ade0bac5b5eeb20810f"
+        },
+        "status": "PASS"
+      }
+    },
+    "fiber2": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.163,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.536,
+        "sha256": {
+          "json": "73afaa19999e58fb37dafe0807914f88349076db6659bead5f73cd83461839dc",
+          "yaml": "c54b830f851a7cb2e7eafb62493f12fa959e988fc5259d4dcec6825024edb8fb"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.604,
+        "sha256": {
+          "json": "e072a9e1bcc5ad327d7017b7cccd5e81538efacf870b4a69a2cf049dc1482b3e",
+          "yaml": "c5a20edb76d1c55b0e0bcdede4d17dde82d99c9fc890067a2fc53623d0a9a4de"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.736,
+        "sha256": {
+          "json": "bd1acc429dd91d0271748061364e22ef20d57f5590bd78b2945da82afbf1a9e7",
+          "yaml": "e06f19023ab2f49bfba3fbcd61602f3e7eb30266aaa197d2cf9dd81b7c610d01"
+        },
+        "status": "PASS"
+      }
+    },
+    "fiber3": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.06,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.366,
+        "sha256": {
+          "json": "73afaa19999e58fb37dafe0807914f88349076db6659bead5f73cd83461839dc",
+          "yaml": "c54b830f851a7cb2e7eafb62493f12fa959e988fc5259d4dcec6825024edb8fb"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.074,
+        "sha256": {
+          "json": "e072a9e1bcc5ad327d7017b7cccd5e81538efacf870b4a69a2cf049dc1482b3e",
+          "yaml": "c5a20edb76d1c55b0e0bcdede4d17dde82d99c9fc890067a2fc53623d0a9a4de"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.141,
+        "sha256": {
+          "json": "bd1acc429dd91d0271748061364e22ef20d57f5590bd78b2945da82afbf1a9e7",
+          "yaml": "e06f19023ab2f49bfba3fbcd61602f3e7eb30266aaa197d2cf9dd81b7c610d01"
+        },
+        "status": "PASS"
+      }
+    },
+    "gateway": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.467,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.051,
+        "sha256": {
+          "json": "0e627d9a706f1ba6d42d5cc6212594341022af3702dcd5bc138be79471209025",
+          "yaml": "6229b11bd823d068b2272fc55c92d2d2733056b3c6655427041dada04028371d"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.577,
+        "sha256": {
+          "json": "2683afcbfb774b3d277818e17e95992abc515d84b6168c8e1dca40421ea35b7e",
+          "yaml": "fbf5f0d9902d39af396dcb5b0cd0c9931f1423512b9c520b496748492d1bd223"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.993,
+        "sha256": {
+          "json": "d8fe003ee369b8dfb078026ac91084c08518bc396c0024c9d585e49c9c9240fb",
+          "yaml": "e9e48d915d982f2dc9d8e53ff6dff0d7e6027c392978e3c0496b233e208685ca"
+        },
+        "status": "PASS"
+      }
+    },
+    "gin": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.636,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.942,
+        "sha256": {
+          "json": "d83c758c11a5d3f4be2648b0bff8107a783cda30d13067d258b11a8897b0ef97",
+          "yaml": "59c8bc5579059fea18bca9c6f91df9363f5f6b1feb6143a08ea66f7ecbae69c2"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.152,
+        "sha256": {
+          "json": "540e3732a9e505761ebee4af740d25e33857b03521feb41d1b2815eda0913645",
+          "yaml": "30319af4ea3c734af7d04b802508b7e8661090370866691ff051d2b1fe702f5a"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.891,
+        "sha256": {
+          "json": "59c7a66072ed61aa173b842bd46f35fc7fa597d92de54283eb9253b145b98846",
+          "yaml": "39f6e4044579ee4b3accf2538056f1d50bf29907f826e378be969379dc15e9d1"
+        },
+        "status": "PASS"
+      }
+    },
+    "gin-old": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.744,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.034,
+        "sha256": {
+          "json": "d83c758c11a5d3f4be2648b0bff8107a783cda30d13067d258b11a8897b0ef97",
+          "yaml": "59c8bc5579059fea18bca9c6f91df9363f5f6b1feb6143a08ea66f7ecbae69c2"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.713,
+        "sha256": {
+          "json": "540e3732a9e505761ebee4af740d25e33857b03521feb41d1b2815eda0913645",
+          "yaml": "30319af4ea3c734af7d04b802508b7e8661090370866691ff051d2b1fe702f5a"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.652,
+        "sha256": {
+          "json": "59c7a66072ed61aa173b842bd46f35fc7fa597d92de54283eb9253b145b98846",
+          "yaml": "39f6e4044579ee4b3accf2538056f1d50bf29907f826e378be969379dc15e9d1"
+        },
+        "status": "PASS"
+      }
+    },
+    "goa": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.773,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.132,
+        "sha256": {
+          "json": "0e627d9a706f1ba6d42d5cc6212594341022af3702dcd5bc138be79471209025",
+          "yaml": "6229b11bd823d068b2272fc55c92d2d2733056b3c6655427041dada04028371d"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.809,
+        "sha256": {
+          "json": "2683afcbfb774b3d277818e17e95992abc515d84b6168c8e1dca40421ea35b7e",
+          "yaml": "fbf5f0d9902d39af396dcb5b0cd0c9931f1423512b9c520b496748492d1bd223"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.765,
+        "sha256": {
+          "json": "d8fe003ee369b8dfb078026ac91084c08518bc396c0024c9d585e49c9c9240fb",
+          "yaml": "e9e48d915d982f2dc9d8e53ff6dff0d7e6027c392978e3c0496b233e208685ca"
+        },
+        "status": "PASS"
+      }
+    },
+    "goji": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.024,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.834,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.238,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.241,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "gorilla": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.629,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.397,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.502,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.489,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "handler": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.184,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.77,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.284,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.02,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "handlerfunc": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.606,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.378,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.242,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.68,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "handlers": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.493,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.894,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 3.016,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.06,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "httprate": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.254,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.195,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.564,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.734,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "httprouter": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.602,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.946,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.647,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.932,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "huma-chi": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.204,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.446,
+        "sha256": {
+          "json": "0552d4e641134c20afedf31f0d882a4591140a7aeb032a924588c4dd8080c54b",
+          "yaml": "6859692e4d325e50702c2cfcc8ccf4a8b572e76cccca8ef63f588b173be14066"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.69,
+        "sha256": {
+          "json": "f207c4dac954eba9e9abb0993f70dcb06b900a79ad0bd7d8962672c2fa543ca5",
+          "yaml": "5e71dec96d699155777feabee8060e4c72a287f59a50ccce53cb3ddabfb7be8e"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.88,
+        "sha256": {
+          "json": "9c67f7b263a3c03d489e9ac492dd0fee63ed085b7a34baeba7bfb0a234faa38b",
+          "yaml": "f8aa219a51900b7d17083bb951761a6eb31ed0d03bc2837f755a85905c9ea413"
+        },
+        "status": "PASS"
+      }
+    },
+    "huma-gin": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.139,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.32,
+        "sha256": {
+          "json": "0552d4e641134c20afedf31f0d882a4591140a7aeb032a924588c4dd8080c54b",
+          "yaml": "6859692e4d325e50702c2cfcc8ccf4a8b572e76cccca8ef63f588b173be14066"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.93,
+        "sha256": {
+          "json": "f207c4dac954eba9e9abb0993f70dcb06b900a79ad0bd7d8962672c2fa543ca5",
+          "yaml": "5e71dec96d699155777feabee8060e4c72a287f59a50ccce53cb3ddabfb7be8e"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.303,
+        "sha256": {
+          "json": "9c67f7b263a3c03d489e9ac492dd0fee63ed085b7a34baeba7bfb0a234faa38b",
+          "yaml": "f8aa219a51900b7d17083bb951761a6eb31ed0d03bc2837f755a85905c9ea413"
+        },
+        "status": "PASS"
+      }
+    },
+    "iris": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 3.26,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.882,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 3.183,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 3.01,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "kit": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.815,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.928,
+        "sha256": {
+          "json": "b963730a4425ea24c961aa34a258fd879d808d250d40ab57b989d9bfcd941da6",
+          "yaml": "04503af86a7a92ddb73ad238fb71fcae10e174e9691fc14959499c91246a4d1a"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.89,
+        "sha256": {
+          "json": "2cd332dd90533b568a82ac4291b71322951bff0095abcc1b4681d37a329b89d8",
+          "yaml": "c4c121e840d573b79dca79685854174fa2ec76ad1f35c69f1c70f031106ee475"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.515,
+        "sha256": {
+          "json": "e1bff81fdc8565c9831a288bdada6d43d35e6a874f7c5d2fef9ee3fe2eb8d83b",
+          "yaml": "0ee17cd1a9978c4c5a034a20c47e4d17f6f6feeeceea0ade0bac5b5eeb20810f"
+        },
+        "status": "PASS"
+      }
+    },
+    "kratos": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.268,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.757,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 3.066,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.009,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "mux-classic": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.54,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.705,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.029,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.266,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "mux-modern": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.773,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.706,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.506,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.269,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "nested": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.76,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.46,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.785,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.065,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "oapi-chi": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.552,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.456,
+        "sha256": {
+          "json": "e83f8e200c7394b48fee25821d6a7faa9d075332cfb66a3a0e8f563a66c384c5",
+          "yaml": "d6d22c66c757102a985a48b172002b1d4d3dfc692672422e20b58c3ebd14c0fe"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.807,
+        "sha256": {
+          "json": "429595dc3b2cd2a5067bfb2ad6cbe9a7800391a92668bdbc10d4ac482d390676",
+          "yaml": "c679cb4ceab0a8a052e6f83c68ff8831fc35f5c9a3ce1eb635cd49297f30a0cf"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.835,
+        "sha256": {
+          "json": "3dbc52f75c39aa846fbbb596ccbd8d3a977c6b578c4c2be1c88409e4803ddb5f",
+          "yaml": "91a36ca260c3f2daa47a0265369c9679783ecc89e23532582922f87da76dc68d"
+        },
+        "status": "PASS"
+      }
+    },
+    "oapi-gin": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.997,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.148,
+        "sha256": {
+          "json": "e83f8e200c7394b48fee25821d6a7faa9d075332cfb66a3a0e8f563a66c384c5",
+          "yaml": "d6d22c66c757102a985a48b172002b1d4d3dfc692672422e20b58c3ebd14c0fe"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.257,
+        "sha256": {
+          "json": "429595dc3b2cd2a5067bfb2ad6cbe9a7800391a92668bdbc10d4ac482d390676",
+          "yaml": "c679cb4ceab0a8a052e6f83c68ff8831fc35f5c9a3ce1eb635cd49297f30a0cf"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.374,
+        "sha256": {
+          "json": "3dbc52f75c39aa846fbbb596ccbd8d3a977c6b578c4c2be1c88409e4803ddb5f",
+          "yaml": "91a36ca260c3f2daa47a0265369c9679783ecc89e23532582922f87da76dc68d"
+        },
+        "status": "PASS"
+      }
+    },
+    "ogen": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 3.015,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.942,
+        "sha256": {
+          "json": "0e627d9a706f1ba6d42d5cc6212594341022af3702dcd5bc138be79471209025",
+          "yaml": "6229b11bd823d068b2272fc55c92d2d2733056b3c6655427041dada04028371d"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.011,
+        "sha256": {
+          "json": "2683afcbfb774b3d277818e17e95992abc515d84b6168c8e1dca40421ea35b7e",
+          "yaml": "fbf5f0d9902d39af396dcb5b0cd0c9931f1423512b9c520b496748492d1bd223"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.358,
+        "sha256": {
+          "json": "d8fe003ee369b8dfb078026ac91084c08518bc396c0024c9d585e49c9c9240fb",
+          "yaml": "e9e48d915d982f2dc9d8e53ff6dff0d7e6027c392978e3c0496b233e208685ca"
+        },
+        "status": "PASS"
+      }
+    },
+    "ozzo": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.734,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.601,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.964,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.816,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "registry": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.972,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.299,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.584,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.511,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "restful": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 0.913,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 0.903,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.654,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.314,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "servehttp": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.186,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.583,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.239,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 1.666,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    },
+    "swagger": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 2.657,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 2.012,
+        "sha256": {
+          "json": "030f97ac0d2f058253aa8d4a54dc68fd39962e321ba9fc3ab4c45dbce3b7a50e",
+          "yaml": "c865ef2a8b1d928ae70e9ae3ea5224cda2d42a077205177ade846dabeae1867b"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 2.942,
+        "sha256": {
+          "json": "482d756c0c52b4e2d298531116ddf74514b155d8d47f8e077a8730e76505b9d1",
+          "yaml": "a724f41e1bcc20aa5df1a9d779155d108c5a16884c3cfc88a489a036b8af63c3"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.106,
+        "sha256": {
+          "json": "25eb157800d440a615ae8199f81cde8ddeb8280da9acefbcdb003da276156978",
+          "yaml": "7ff0d21b36594399236a376609368dd10b776951f6548d32e6573d4cdb726106"
+        },
+        "status": "PASS"
+      }
+    },
+    "zero": {
+      "2.0": {
+        "diagnostic": "Page: nullable reference or union has no enabled exact conversion to 2.0",
+        "seconds": 1.624,
+        "status": "UNSUPPORTED"
+      },
+      "3.0.4": {
+        "seconds": 1.727,
+        "sha256": {
+          "json": "38bb0fe62a99ab8cd5c014d4144bd67de2301fed68c5106f9dd52a3b5216acab",
+          "yaml": "c7ecb74778f920236a37fb069ba3ecebe79b6dbe2a82643b03cde54419341561"
+        },
+        "status": "PASS"
+      },
+      "3.1.2": {
+        "seconds": 1.678,
+        "sha256": {
+          "json": "3e45343c7142e710240ddfbe677e83b849e4d04234cc25c7e721ac4416d6d360",
+          "yaml": "ae65949e2e68c2b5363786644a978b7230d4b7c598e3af5150a3b30223b4df0d"
+        },
+        "status": "PASS"
+      },
+      "3.2.1": {
+        "seconds": 2.081,
+        "sha256": {
+          "json": "1f35840dc8e1974347d21590d6bd3a109451787668b4306521045ee0bd106918",
+          "yaml": "e884470d31882954d4dc34663c8533c61e0703bbd369cc5f8ce638ad01c05bdb"
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  "tree": "9f086ca95cd26ff43dc996ab74b258e995dcd3be7630bd5a7929bdb1d672d753"
+}

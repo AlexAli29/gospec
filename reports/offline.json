@@ -1,12 +1,7 @@
 {
   "database": "2026-12-16T21:59:06Z",
-  "sha256": "2a891a181d0cb0ea969c1c53e0f463eff366aafff51e0fad5972f3f2abab6b53",
-  "tree": "b486fe88c979fce62e6c7971fb79c3ddd874099ab57e69df5c0cd65ddfd90acc",
+  "sha256": "3ac7856bbd8a9f47057d7e128100d6cf816c4e789e1aed8bbf0e78366898783b",
   "modules": {
-    ".": {
-      "govulncheck": "PASS",
-      "additional_findings": []
-    },
     "examples/group-tool": {
       "govulncheck": "PASS",
       "additional_findings": []
@@ -224,6 +219,11 @@
     "testdata/validators": {
       "govulncheck": "PASS",
       "additional_findings": []
+    },
+    ".": {
+      "govulncheck": "PASS",
+      "additional_findings": []
     }
-  }
+  },
+  "tree": "9f086ca95cd26ff43dc996ab74b258e995dcd3be7630bd5a7929bdb1d672d753"
 }

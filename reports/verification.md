@@ -1,18 +1,18 @@
-# GoSpec local verification
+# GoSpec release verification
 
-**Linux release-check PASS. Release BLOCKED.** This report covers the local Linux baseline. The [subsequent native CI results](../STATUS.md#native-ci-follow-up) cover a later revision with a workspace cache fix.
+**PASS for the registered HTTP matrix and release checks.** Verified [commit a2ceeab](https://github.com/AlexAli29/gospec/commit/a2ceeabe02aac01a14308e61e7f7e64e8d03aedf) on 2026-12-20. [GitHub Actions](https://github.com/AlexAli29/gospec/actions/runs/50619677618) passed all eight push jobs. The full release suite ran locally on Linux. No release was published.
 
-On 2026-12-20 the command `make release-check RESUME=1 MATRIX_JOBS=4 FUZZ_JOBS=10` exited 0 in the verified clean copy. See the [release manifest](release.json), [selected log lines](release-check.log), [Go toolchain logs](native-go.log) and [reproduction commands](../docs/testing.md). The log includes a 22-cell Gin subset. Its 946 unselected cells belong to that focused rerun. The separate full matrix below has no unselected cases.
+[Manifest](release.json) · [JUnit](junit.xml) · [Matrix](matrix.json) · [Selected output](release-check.log) · [Native jobs](native-ci.json) · [Reproduction guide](../docs/testing.md)
 
-The host ran Linux amd64 on an Intel Core i7-10750H with 12 logical CPUs and 31 GiB RAM. The local verification predates the first commit and identifies its inputs by digest. Its results exclude remote CI jobs.
+## Reproducibility
+
+The command `make release-check MATRIX_JOBS=5 FUZZ_JOBS=4` exited 0 on source digest `9f086ca95cd26ff43dc996ab74b258e995dcd3be7630bd5a7929bdb1d672d753`. The source directory contained 432 files verified against Git, an empty reports directory and no generated clients. The runner installed locked dependencies and regenerated clients from scratch. Go build caches were available. No earlier SDK or compatibility checkpoints were reused.
+
+The machine ran Linux amd64 with 12 logical CPUs, an Intel Core i7-10750H and 31 GiB of RAM. Tools included Go 1.27.5, Node.js 26.15.1 and npm 11.21.3. The [server inventory](server-versions.json) distinguishes Go 1.27.4 at registry selection from the Go 1.27.5 standard library used in this run. The module files and generator build metadata confirmed the other pins. Check the saved reports with `(cd reports && sha256sum --check --quiet evidence.sha256)`. The [checksum list](evidence.sha256) includes the individual evidence files.
 
 ## Common HTTP matrix
 
-[JSON](matrix.json) · [JUnit](junit.xml) · [cell logs](logs/) · [contract hashes](common-spec-sha256.txt)
-
-The matrix used source digest `b486fe88c979fce62e6c7971fb79c3ddd874099ab57e69df5c0cd65ddfd90acc`, Go 1.27.4, Node 26.15.1 and npm 11.21.3 on Linux amd64. The initial copy was clean, with a populated Go cache. After SIGTERM, interrupted jobs resumed only after checking the same source, toolchain and evidence. A checkpoint at 862 passed cells advanced to 916, then the remaining 52 passed with `make release-matrix RESUME=1 MATRIX_JOBS=5`. Earlier interruptions are excluded from the pass count. The final invocation verified the completed matrix checkpoint and 66 evolution log hashes. The runner repeated the Gin subset and the other gates, including fresh ten-minute fuzzing for each target.
-
-Every cell built a server, extracted a specification, generated a fresh SDK or validator, compiled strict TypeScript and used loopback HTTP. All 968 IDs, evidence paths, success markers and JUnit cases were checked. Results are limited to the common HTTP contract. Typed consumers and application code are in [integration/sdk](../integration/sdk/).
+Every combination built a server, extracted an OpenAPI document, ran the selected generator, compiled a strict TypeScript consumer or validator and exercised loopback HTTP. The independent review matched the Cartesian product of 44 servers and 22 variants against 968 unique JSON records, [logs](logs/) and JUnit cases. The separate 22-cell Gin subset ran again under `make verify`. Its unselected cells add nothing to the totals.
 
 |Profile|Variants on each server|PASS|FAIL|NOT_RUN|
 |---|---|---:|---:|---:|
@@ -30,60 +30,58 @@ Every cell built a server, extracted a specification, generated a fresh SDK or v
 |F12|NSwag Fetch|44|0|0|
 |Total|44 servers × 22 variants|968|0|0|
 
-The initial 17-server attempt had 102 compiler failures. The minimized reproducer retains both the rejected and compatible configurations. The clean profile uses the Hey API 0.87.0 external fetch client for SDKs, 0.99.0 for Zod, Vue Query 5.90.7, and pre-generation template selection for swagger-typescript-api, OpenAPI Generator and NSwag. No generated SDK files or installed dependency sources are edited. TypeScript 5.9.3 is the main compiler. Angular uses its own pinned TypeScript 6.0.3. The upstream package @hey-api/client-fetch is deprecated. Its use here tracks the tested strict declaration boundary.
+All 44 [source document hashes](common-spec-sha256.txt) matched the reference run. The 880 OpenAPI 3.1.2 cells and 88 OpenAPI 3.0.4 cells passed. RTK Query and NSwag use the 3.0.4 projection after verifying that restoring nullability preserves the original contract.
 
-All 44 documents passed 3.1.2 validation. F10 and F12 additionally generated 3.0.4 directly from Go and asserted equivalence of the common contract after reversing the nullable representation. Their 88 results apply to 3.0.4. The other 880 use 3.1.2. The current matrix includes the X-Route header correction on oapi-gin. The [historical retest](followup/matrix.md) is retained separately and contributes no additional cells. Each server produced a consistent 3.1.2 input digest across its profiles. Eight distinct byte sequences were found among the 44 servers.
+The [HTTP checks](wire.json) covered 308 base requests and 264 additional requests across all 44 servers. Each server handled 13 cases, including missing and empty PATCH values, Unicode names and encoded query values. The harness checked route, HTTP status, response data and request and response schemas. The extended run also repeated the seven original cases. The two generated Go clients passed against Gin.
 
-## Extended checks
+## Dialects and diagnostics
 
-The [boundary suite](advanced/results.json) passed 22/22 on the same source digest. All clients used a real loopback Go application, a compiled strict consumer, two event alternatives and three states of an optional nullable property. The two dialects were regenerated from Go and checked for equivalent content. The advanced check of hook profiles used their generated transport. The common product includes framework applications. The [F08 example](../docs/axios.md) separately verified two-file multipart requests, authorization, repeated query values, preflight, ranged downloads and server-observed cancellation on Chromium, Firefox and WebKit.
+[Format comparisons](formats.json) verified 132 pairs of independently generated JSON and YAML documents across OpenAPI 3.0.4, 3.1.2 and 3.2.1. GoSpec validated both files. The standard Python JSON parser and PyYAML 6.0.4 produced equal documents for each pair. The 3.1.2 JSON hashes also matched the SDK inputs.
 
-A first boundary run passed 20/22. The other two validators rejected timestamps with an explicit offset. After enabling the published timezone options for Hey API and Kubb, a full rerun passed. The independent [small contracts](../integration/sdk/advanced-repro.mjs) also reproduce lost recursion in default Orval Zod output, a blank Unicode property name in OpenAPI Generator Fetch and incomplete oneOf typing in NSwag. Pre-generation settings and templates retain these properties.
+All 44 common fixtures require nullable types that GoSpec cannot represent exactly in Swagger 2.0. They returned explicit errors in both formats. These cases are UNSUPPORTED. A separate compatible fixture passed Swagger 2.0 checks. The dialect suite ran Redocly, Swagger Parser for supported versions, dated OAI schemas for 3.1 and 3.2, Ajv checks and a route-removal control with GoSpec and oasdiff.
 
-The legacy consumer once rejected a 404 before attaching its handler. The corrected consumer attaches both handlers immediately. Both orders passed with a delayed response, followed by a successful standalone extra suite. See the [timing regression](../docs/testing.md#negative-response-ordering).
+An additional comparison on 24ff7b7 found that conflicting conversions could report different first errors. The converter now traverses object keys in lexical order. Both pinned Go versions passed 30 focused repetitions. All 24 separate CLI runs for the same invalid conversion agreed. The full matrix was run again after the fix. See [the regression test](../document_test.go) and [repeatable comparisons](../docs/testing.md#additional-release-checks).
 
-The [evolution runs](evolution.json) covered all 22 baseline clients, 22 unchanged consumers after a Go package move and 22 negative controls. The controls deliberately changed a required wire key and each rejected the change. These results have their own input fingerprint. The local documentation was exercised at 320, 768, 1024 and 1440 pixels across three browser engines. The Linux CLI quick start, external tool and five cross-build checksums passed. Only Linux amd64 was executed natively.
+## Extended clients and browsers
 
-## Independent checks
+- The [boundary application](advanced/results.json) passed all 22 profiles for nested values, nullable field presence, two event variants and negative cases. Hook profiles use their underlying transports in this test. The common matrix also runs framework applications.
+- The [evolution suite](evolution.json) verified 66 log digests across 22 baseline builds, 22 unchanged consumers after the DTO package move and 22 intentional breaks. Every negative control detected the removal of Item.id. This suite fingerprints its own input subset.
+- Additional client checks covered Orval Angular, Svelte Query, Solid Query, SWR, openapi-react-query, Zodios and the legacy client. Both orders of the delayed error responses passed. The strict TypeScript workarounds and pinned template settings are recorded in [testing](../docs/testing.md#strict-generator-regressions).
+- The Hey API SDK fixture pins the deprecated standalone client-fetch 0.13.1 for strict compatibility. The client tools also reported a deprecated TypeScript helper and a browser chunk-size warning. Keep these test dependencies isolated from application dependencies.
+- Chromium 159.0.8154.112, Firefox 162.0.1 and WebKit 27.2 ran the recursive groups application, browser transfers, the [Axios example](../docs/axios.md) and local documentation at 320, 768, 1024 and 1440 pixels. The transfer tests exercised CORS, credentials, file upload, partial download and cancellation. Swagger UI, Redoc and Scalar rendered the API in Chromium. The offline browser test declined Redoc's decorative logo request.
 
-- The native registry test compared five operations for every HTTP target. The independent wire harness checked 308 interactions with status, headers, response data and Ajv. Four analysis modes were exercised for five custom integrations. Generated servers use the Go dispatch and encoder code. Their source contracts live outside the analyzed directories. The gateway connects to a TCP gRPC service on loopback.
-- The two extra Go clients exercised Gin. Orval Angular, Svelte Query, Solid Query, SWR, openapi-react-query, legacy openapi-typescript-codegen and Zodios passed separately. Swagger UI, Redoc and Scalar rendered the API locally. The browser harness declined Redoc's decorative CDN logo request offline. A generated React application and a separate transfers application passed on Chromium 159.0.8154.112, Firefox 162.0.1 and WebKit 27.2. The latter checked repeated parameters, URL encoding, bearer credentials, preflight, multiple files, whole and partial downloads, and abort propagation. Node 24.24.0 passed the Gin Fetch, React Query and Vue Query smoke tests.
-- [Codec combinations](codec-pairs.json) cover 275 pairs across 1,470 checks on Linux. Each selected Go version ran the live cases once. Reusing the resulting documents for Node validator runs is recorded. The sample suite checked JSON, XML, YAML, MsgPack, protobuf, protojson, actual binders and validators. This does not cover arbitrary custom formatters or arbitrary validation dependencies.
-- The four dialect samples passed Redocly, plus Swagger Parser for 2.0, 3.0.4 and 3.1.2. The [dated OAI schemas](https://spec.openapis.org/oas/) for 3.1 and 3.2 were checked with jsonschema/v6, alongside Ajv validation of DTO schemas. Removing info.version failed validation. Both GoSpec and oasdiff detected operation removal. The official envelope schema uses dynamic anchors. Standalone Ajv failed on that envelope, so it is restricted here to the DTO and wire checks.
-- [Corpus](corpus.md) covers four pinned third-party trees in a read-only, network-isolated namespace. Fifteen manually selected operations matched across go-httpbin and Memos. The other two applications produced expected diagnostics, which do not count as supported operations.
-- [Fuzzing](fuzz.json) covers 13,184,605 executions during the combined release gate. Each of the ten targets ran for at least 600 seconds. The runner recorded 600.94 to 602.45 seconds per job including setup. An [independent pass](fuzz-standalone.json) completed 14,586,930 executions on the same tree. The first serialization experiments found JSON tag discrepancies involving a control character and malformed UTF-8. Reduced inputs are in testdata/fuzz. Interrupted attempts receive no credit.
-- [Function coverage](coverage.txt) and [package totals](coverage.json) show 91.8% library coverage, 97.1% for observe and 51.4% for the CLI in the current race run. The [critical branch review](critical-coverage.md) gives the grouping, denominators and missed decisions. CLI lifecycle and browser tests run the compiled program outside this profile.
-- The [offline module run](offline.json) passed all 55 modules with go mod verify, go vet, shuffled race tests, Staticcheck and govulncheck. The official database archive was last modified on 2026-12-16. A prior live fetch reset at Echo 5. All 5,002 uncompressed database members matched a fresh official archive on 2026-12-20. The module scan used the verified local file URI. The historical compatibility fixture uses chi v5.4.0 and reports [GO-2026-6824](https://pkg.go.dev/vuln/GO-2026-6824) at module level. The scanner reported no affected call paths. The main chi fixture uses v5.5.0. Both profiles remain in the acceptance set.
-- [Cross-build evidence](cross-build.json) records 24 compiled test binaries for six root packages, two Go versions and two non-Linux targets. Each has execution status NOT_RUN. Linux amd64 is the only host used for execution.
-- [License inventory](licenses.json) covers 261 Go dependencies and 901 npm packages across the selected build and test imports and SDK lockfiles. It uses file signatures and package declarations. Redistribution requires separate review of applicable license and notice terms.
-- [Five scale runs](bench-samples.json) use GOMAXPROCS=4 and populated Go caches. They report medians, median absolute deviations, allocations, high-water process RSS and actual samples. See [predefined limits](../docs/budgets.md). The warm case is a one-entry cache hit. An edited dependency invalidates the whole result. RSS does not include child processes.
+## Platform, quality and build results
 
-## Scale
+|Check|Result|Evidence|
+|---|---|---|
+|Native Go tests|PASS|[Ubuntu 24.04, macOS 15 and Windows 2025](https://github.com/AlexAli29/gospec/actions/runs/50619677618), Go 1.26.12 and 1.27.5 on each|
+|Linux client jobs|PASS|[Node.js 24.24.0 and 26.15.1](native-ci.json), dialects, short fuzz runs|
+|Remote full acceptance|NOT_RUN|The push trigger skips this job. The local Linux run covered it.|
+|Separate native Linux runs|PASS|[Shuffled tests](native-go.log) with both Go versions|
+|Cross-compilation|PASS|[24 test binaries](cross-build.json) built on Linux. Native checks ran independently.|
+|CLI and regeneration|PASS|Seven commands, six concurrent processes, watch recovery, local serving and shutdown. The README quick start and library example passed. Generated server files, Wire and sqlc matched after regeneration using protoc 36.1.|
+|Codec checks|PASS|[275 of 275 pairs across 1,470 checks](codec-pairs.json) on the Linux codec fixture|
+|Fuzzing|PASS|[8,004,066 executions](fuzz.json) and [7,900,035 independent executions](fuzz-standalone.json). Each of ten targets ran for at least 600 seconds in each series.|
+|Coverage|PASS|[3,149 of 3,428 core statements](coverage.json), 91.86%. [Four critical groups](critical-coverage.md) ranged from 96.55% to 99.13%. [Function coverage](coverage.txt) includes lower-coverage code paths.|
+|Module checks|PASS|All 55 modules passed verification, vet, shuffled race tests, Staticcheck and govulncheck. [Main](dependencies.json) and [offline](offline.json) results matched.|
+|Dependency inventory|PASS|[261 Go dependencies and 901 npm packages](licenses.json). Identification is based on file signatures and package metadata. Review applicable notices before redistribution.|
 
-Each time is the median of five runs in milliseconds with the catalog fixture. Peak RSS is the largest observed high-water mark of the parent process across those samples. The warm run had a cache hit and no interpreter visits. A dependency edit performed a fresh analysis. Raw profiles are local. See [CPU](scale-cpu.txt) and [allocation](scale-alloc.txt) summaries from a separate instrumented benchmark.
+The Go database was refreshed for this run. [GO-2026-6824](https://pkg.go.dev/vuln/GO-2026-6824) appeared at module level in the historical chi 5.4.0 fixture. The scanner found no affected call path there. The current fixture uses 5.5.0 and the CLI has no chi dependency.
+
+## Scale and packages
+
+Medians below are milliseconds from [five isolated samples](bench-samples.json) with GOMAXPROCS=4. Peak RSS is the highest parent process measurement. Cache hits matched the cold, warm and mutation expectations. See [budgets](../docs/budgets.md), [CPU cost](scale-cpu.txt) and [allocation cost](scale-alloc.txt).
 
 |Operations|First analysis|Warm|After edit|Peak RSS, KiB|Cold visits|Cold output bytes|
 |---:|---:|---:|---:|---:|---:|---:|
-|100|209|58|205|16,656|1,913|41,445|
-|1,000|278|63|260|26,468|19,013|399,645|
-|10,000|861|68|830|126,968|190,013|3,999,645|
+|100|228|63|229|17,152|1,913|41,445|
+|1,000|280|63|268|27,396|19,013|399,645|
+|10,000|878|73|861|125,476|190,013|3,999,645|
 
-## Platform and release status
+All five [CLI checksums](SHA256SUMS) matched between the clean copy and the workspace. The Linux amd64 binary generated the same Gin contract as the quick start. Run `(cd dist && sha256sum --check ../reports/SHA256SUMS)` on the release machine.
 
-|Check|Status|Scope|
-|---|---|---|
-|Linux amd64|PASS|Go 1.26.12 and 1.27.5 shuffled tests, Go 1.27.4 race tests and release matrix|
-|macOS arm64|NOT_RUN|Six packages compiled on both toolchains. No native execution.|
-|Windows amd64|NOT_RUN|Six packages compiled on both toolchains. No native execution.|
-|Remote CI|NOT_RUN|Outside the scope of this local baseline.|
-|External corpus|UNSUPPORTED in two applications|15 selected operations matched in the other two applications.|
-|Release|BLOCKED|Review native jobs and project-specific advanced contracts before release.|
+## Production scope
 
-The five locally built CLI checksums matched between the clean copy and the workspace. The README example ran in a fresh directory and produced the same document as the Linux amd64 release executable. Generated server sources, Wire and sqlc also passed regeneration checks with protoc 36.1.
+The 968 cells cover the common HTTP contract. The additional server probes and the separate boundary application have different scopes. They cannot establish behavior for custom middleware, dynamic registration, authorization, arbitrary codecs or streaming in an unseen service.
 
-## Remaining scope
-
-The common product covers all registered server and client variants. The advanced suite exercises a separate boundary application. Project-specific combinations beyond those examples remain unverified. Broader conformance includes user-defined validators, branch joins through arbitrary calls, runtime-only registrations, streaming semantics, richer security policies, package migrations and client-specific schema features. See [STATUS.md](../STATUS.md) for current commands and evidence.
-
-
-For an application using unresolved registrations, supply a reviewed symbol adapter and compare with a trusted test inventory. Keep the reviewed API contract in use until generated routes, security and serialization match live samples. Reproduce the unsupported public slices with `APP=whoami bash scripts/corpus.sh` or `APP=blackbox_exporter bash scripts/corpus.sh` and inspect the corresponding .work/corpus/out log. The unfiltered corpus command also checks the sampled route manifest.
+In the [read-only external corpus](corpus.md), all 15 selected operations matched in go-httpbin and Memos. The two method-independent registration samples in whoami and blackbox_exporter remained UNSUPPORTED. The analyzer emitted explicit diagnostics. For those cases, preserve the reviewed API contract, configure explicit HTTP method adapters where applicable and compare routes and responses against the actual service. Reproduce one sample with `APP=whoami bash scripts/corpus.sh` or `APP=blackbox_exporter bash scripts/corpus.sh`.

@@ -1,17 +1,22 @@
 {
-  "tree": "b486fe88c979fce62e6c7971fb79c3ddd874099ab57e69df5c0cd65ddfd90acc",
+  "commit": "a2ceeabe02aac01a14308e61e7f7e64e8d03aedf",
+  "tree": "9f086ca95cd26ff43dc996ab74b258e995dcd3be7630bd5a7929bdb1d672d753",
   "os": "linux/amd64",
-  "go": "go1.27.4-X:nodwarf5",
+  "go": "go1.27.5",
   "node": "v26.15.1",
   "npm": "11.21.3",
-  "release": "BLOCKED",
+  "release": "PASS",
+  "scope": "Common HTTP contract on the 44 registered servers, plus the separately verified cases in verification.md.",
+  "published": false,
   "linuxGate": {
-    "command": "make release-check RESUME=1 MATRIX_JOBS=4 FUZZ_JOBS=10",
+    "command": "make release-check MATRIX_JOBS=5 FUZZ_JOBS=4",
     "status": "PASS",
     "exit": 0,
     "logExcerpt": "release-check.log",
-    "resumed": true,
-    "description": "The full common matrix and SDK evolution suite were completed on the same tree before this invocation. The runner revalidated their checkpoints. The Gin codegen subset executed all 22 profiles again.",
+    "resumed": false,
+    "started": "Sun Dec 20 11:32:03 AM UTC 2026",
+    "finished": "Sun Dec 20 12:30:21 PM UTC 2026",
+    "description": "Fresh source snapshot, empty report directory and installed dependencies from lockfiles. Go build caches were available. No reused cells or evolution results.",
     "additionalRuns": {
       "goVersions": [
         "1.26.12",
@@ -20,26 +25,47 @@
       "log": "native-go.log",
       "regeneration": "PASS",
       "quickStart": "PASS",
-      "sha256Checks": 5
+      "sha256Checks": 5,
+      "legacyErrorOrders": 2
     }
   },
-  "remoteCI": "NOT_RUN",
+  "remoteCI": "PASS",
+  "workflow": "https://github.com/AlexAli29/gospec/actions/runs/50619677618",
+  "ciEvidence": "native-ci.json",
+  "remoteAcceptance": "NOT_RUN",
   "nativeCore": {
-    "linux/amd64": "PASS",
-    "darwin/arm64": "NOT_RUN",
-    "windows/amd64": "NOT_RUN"
+    "ubuntu-24.04": "PASS",
+    "macos-15": "PASS",
+    "windows-2025": "PASS"
   },
   "common": {
     "report": "matrix.json",
     "junit": "junit.xml",
+    "versions": "server-versions.json",
     "variants": 22,
     "servers": 44,
-    "passed": 968
+    "passed": 968,
+    "dialects": {
+      "3.1.2": 880,
+      "3.0.4": 88
+    }
+  },
+  "wire": {
+    "report": "wire.json",
+    "baseRequests": 308,
+    "additionalRequests": 264,
+    "passed": 572
+  },
+  "formats": {
+    "report": "formats.json",
+    "matchingPairs": 132,
+    "unsupportedSwagger2": 44,
+    "consistentRejectionChecks": 24
   },
   "advanced": {
     "report": "advanced/results.json",
     "passed": 22,
-    "scope": "One boundary application, with live HTTP, schema and consumer assertions."
+    "scope": "Separate boundary application with schema, runtime and consumer checks."
   },
   "evolution": {
     "report": "evolution.json",
@@ -53,29 +79,41 @@
   },
   "crossBuild": "cross-build.json",
   "database": {
-    "archiveSHA256": "2a891a181d0cb0ea969c1c53e0f463eff366aafff51e0fad5972f3f2abab6b53",
+    "archiveSHA256": "3ac7856bbd8a9f47057d7e128100d6cf816c4e789e1aed8bbf0e78366898783b",
     "modified": "2026-12-16T21:59:06Z"
   },
+  "limitations": [
+    "No exact Swagger 2.0 conversion for the nullable models in the common contract.",
+    "Method-independent registrations in two external applications were unsupported.",
+    "Project-specific combinations of advanced features require their own wire checks."
+  ],
   "artifactSHA256": {
-    "bench-samples.json": "0bfaf3209bba3bcb8cde24d714723f4d7b58651dd5aa6eb574be284fd22eaa53",
-    "bench.json": "ef789a00ec8bb957e0d09f43a33730c113416e1a7f35c31a732e361e1cc8a42e",
-    "codec-pairs.json": "54293577718505dbdd2105db68cc4267c8b4bba5f5725d2aa53e8d7c1b21ec25",
+    "SHA256SUMS": "e12cb882f033b8105c9d81efae5709c6e71b92c4050907a3af4b523984000847",
+    "bench-samples.json": "144a6c65d5eb61c86de2d298ae10480df6bffbacffd680dc6b4a92c4a069a12d",
+    "bench.json": "8c2a26e28de533c22d1bbb1fe170a4d033f06731ef69671682afa744b18a9414",
+    "codec-pairs.json": "32ce4eab8b715d1a937c0f8c82845809593f15b414e3f38836bc74ce0468196d",
     "common-spec-sha256.txt": "9ce387af8c293b5490d6bc5f0c8aacc0e8f431d3ddec6518864439fa4bdaf85a",
-    "coverage.json": "b0ab2f72aede030335c90a9d77f55de19c4bc31efec48b346e32db0cfb874d47",
-    "coverage.txt": "459176220cc34a8f5a3c022e38c60c7e4a6b75e971d3d25debc763791e70defd",
-    "cross-build.json": "24c92ed67108caa691c5a73c7a0667ac3b33b411f8ff5f784ed99b08122bd756",
+    "coverage.json": "71493eb81f541a494ef438e24d5fe9ecd4efeb89aac7aa50f38cadd131ebba93",
+    "coverage.txt": "c905a5328853ffe9796d8922d1133f6e6564d47c2703c802d9ceb5e5d64149c9",
+    "critical-coverage.json": "2ab32551acb5cf114c08512f2c91c6a7d973edd4125cc3d8b8acb4c52e271d26",
+    "cross-build.json": "126ca79d5c10da43c9c2bb770072119cef5332bb655d963fd2a214485b9ecb53",
     "dependencies.json": "93cb119949030920c94ef9e9526876f3213022697085579473f9d967b6296768",
-    "evolution.json": "b892cbe9428ef117b072844f06f19e092563e92b3afcfd889cf941a0b6d71ca4",
-    "fuzz-standalone.json": "03aa2173fa24bf71aefaae07b3166940ce059300372cc9a55657774da9bda845",
-    "fuzz.json": "8154e1557bb07908d3b6a62702f3b492417caa41f90707778975553487d08f63",
-    "junit.xml": "c61950d138c1177b3f2f53ef4738b805f068f352347ea04d95c61b561353cf41",
+    "evidence.sha256": "87d0d3bb0a6258aabdc56a0f5389e0a7c81b77a127d5623f1252f944301bae95",
+    "evolution.json": "5dc834720ec0854d31a6104a4651e8104311147dfb6a67df2ee5555319c34412",
+    "formats.json": "d7261ad82faf228e35424345b2722d030e591635132aa4b1414addeaf4883714",
+    "fuzz-standalone.json": "beb0522d164e8b763af5b6bb731a1ac07c0ee3c12c0f0baef7ceed11932688b7",
+    "fuzz.json": "40e910e6c55db94b864a21d3bdb75f20ee2a288d7f0b9606606a5c3fbeabf65b",
+    "junit.xml": "69764c073e1bb5ce77f024529d6228c5c93b35fb5a762133212d69d01bbed890",
     "licenses.json": "9ee216e788d6a5c97af5704997a14dd559be9cfe850ccbabaf0d5d234c8a5f0c",
-    "matrix.json": "3089d6d5acbf3c91d491dfe42d023a2f1d689286c3490ef849d3682baee4e7fa",
-    "offline.json": "dcd7820c505c47c586d592185cc8d416b0cab41ff3a2ff7a64442f65ce870391",
-    "release-check.log": "8db9e885f28f62f14c80e44d94c097f718bf65c7ed9eb47db122ce8a18553c73",
-    "scale-alloc.txt": "86136773c2194b97a08c74c2a45fed5d1913bd9de224d5b6c53009e00156fc0d",
-    "scale-cpu.txt": "5300fdd32ab1898c93f57cd84e6bc7709c5646405bdb62faad50ede267386e3b",
-    "native-go.log": "641c26bff0760240d6f165d10cd9235d783189c9f63beae10226edfcb158d2e3"
+    "matrix.json": "0c7790bdf878eadefd57dbde8491be0aaf19e46eb54ab084e33d8dd5a9e094e9",
+    "native-ci.json": "f2f66992eb42b560e56858a72ba3e39463cd1ac593489182b5cf436057d5bf69",
+    "native-go.log": "e6b977a2e9a3c75dec4f74701b68604e7433aac0f6d5694458c5d19a342ed54b",
+    "offline.json": "4607e0f33be4c5b25900e4b64691ce4d8e05d5386b2dcf3d91b412fff7450bc7",
+    "release-check.log": "4fe9670363422bd8505bfffcf4ffda7577b636289d1bd8fe63ff9c2af4ed4bf3",
+    "scale-alloc.txt": "6d44c928a1c15110049c786993cad4272883bf408f571f4aea0975fc48cce0af",
+    "scale-cpu.txt": "ce714c26817e3372bd14d7a09ec4d64eb691712a9ec6ce281312cdaf497d1873",
+    "server-versions.json": "28e801fa5f09e8a03026d109b701f5661fd486c873b5fca280cf2e373bc18efa",
+    "wire.json": "5213065217b28c6d3ac40eb88f4579cf319e8777ea7a68fe5f4d961800f5dbdb"
   },
-  "binaryManifestSHA256": "01ac632a994dfc7b5de57132af3c18f63fed6832b85bf970dbd6f0c2afae4706"
+  "binaryManifestSHA256": "e12cb882f033b8105c9d81efae5709c6e71b92c4050907a3af4b523984000847"
 }

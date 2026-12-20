@@ -1,6 +1,6 @@
 # Critical branch review
 
-Linux amd64 with Go 1.27.4, race instrumentation and shuffled tests. Source digest `b486fe88c979fce62e6c7971fb79c3ddd874099ab57e69df5c0cd65ddfd90acc`. See [all packages](coverage.json) and [all functions](coverage.txt). Package totals include every profiled statement. Rows below group the critical decisions by function. Each basic block contributes the number of statements in the Go coverage profile once, regardless of execution count.
+Linux amd64 with Go 1.27.5, race instrumentation and shuffled tests. Source digest `9f086ca95cd26ff43dc996ab74b258e995dcd3be7630bd5a7929bdb1d672d753`. See [group counts](critical-coverage.json), [all packages](coverage.json) and [all functions](coverage.txt). Package totals include every profiled statement. Rows below group the critical decisions by function. Each basic block contributes the number of statements in the Go coverage profile once, regardless of execution count.
 
 |Group|Functions|Statements hit|Coverage|
 |---|---|---:|---:|
@@ -8,7 +8,7 @@ Linux amd64 with Go 1.27.4, race instrumentation and shuffled tests. Source dige
 |Component names and identities|identityRules, typeKey, sanitize, suffix, short, prepare|114/115|99.13%|
 |Presence and nullability|structure, fieldNull, canNull, nullable, checkLiteral, apply|110/111|99.10%|
 |Local references|pointer, localRef|28/29|96.55%|
-|All library functions|root package|3142/3421|91.84%|
+|All library functions|root package|3149/3428|91.86%|
 
 ## Missed branches
 

@@ -1,7 +1,7 @@
 {
   "github.com/AlexAli29/gospec": {
-    "total": 3421,
-    "covered": 3142
+    "total": 3428,
+    "covered": 3149
   },
   "github.com/AlexAli29/gospec/cmd/check": {
     "total": 195,

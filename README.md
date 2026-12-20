@@ -1,10 +1,20 @@
 # GoSpec
 
-GoSpec reads Go packages and generates an OpenAPI document without starting the application. The [local Linux release check](reports/verification.md) passed. Check [GitHub Actions](https://github.com/AlexAli29/gospec/actions/workflows/check.yml) for native Linux, macOS and Windows results. Review the compatibility limits below before release. See [the test plan](PLAN.md), [live progress](STATUS.md) and [the client matrix](reports/matrix.md).
+[Documentation and video](https://alexali29.github.io/gospec/) · [Download the CLI](https://github.com/AlexAli29/gospec/releases/latest) · [Go API](docs/api.md)
+
+GoSpec reads Go packages and generates an OpenAPI document without starting the application. The [Linux release check](reports/verification.md) passed all 968 combinations of 44 HTTP server configurations and 22 client variants. The [native Go tests](https://github.com/AlexAli29/gospec/actions/runs/50619677618) passed on Linux, macOS and Windows. See the [test plan](PLAN.md), [current status](STATUS.md) and [client matrix](reports/matrix.md) for the scope and limitations.
 
 ## Quick start
 
-Use Go 1.26 or newer. Install from this checkout, then point the binary at a Go module with dependencies already available.
+Use Go 1.26 or newer. From a trusted Go module with its dependencies available, run
+
+```sh
+go install github.com/AlexAli29/gospec/cmd/gospec@v0.1.0
+gospec generate -strict -o openapi.json
+gospec validate openapi.json
+```
+
+To try the included Gin example from a checkout of this repository, run
 
 ```sh
 go build -o .work/gospec ./cmd/gospec

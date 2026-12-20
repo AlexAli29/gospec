@@ -1,0 +1,106 @@
+{
+  "sha": "a2ceeabe02aac01a14308e61e7f7e64e8d03aedf",
+  "url": "https://github.com/AlexAli29/gospec/actions/runs/50619677618",
+  "event": "push",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "name": "Go 1.26.12 / macos-15",
+      "html_url": "https://github.com/AlexAli29/gospec/actions/runs/50619677618/job/156194231687",
+      "started_at": "2026-12-20T11:33:19Z",
+      "completed_at": "2026-12-20T11:34:43Z",
+      "conclusion": "success",
+      "checks": {
+        "Run go run ./cmd/check download": "success",
+        "Run Go tests": "success"
+      }
+    },
+    {
+      "name": "Go 1.26.12 / ubuntu-24.04",
+      "html_url": "https://github.com/AlexAli29/gospec/actions/runs/50619677618/job/156194231525",
+      "started_at": "2026-12-20T11:33:19Z",
+      "completed_at": "2026-12-20T11:34:05Z",
+      "conclusion": "success",
+      "checks": {
+        "Run go run ./cmd/check download": "success",
+        "Run Go tests": "success"
+      }
+    },
+    {
+      "name": "Go 1.26.12 / windows-2025",
+      "html_url": "https://github.com/AlexAli29/gospec/actions/runs/50619677618/job/156194231658",
+      "started_at": "2026-12-20T11:33:19Z",
+      "completed_at": "2026-12-20T11:36:55Z",
+      "conclusion": "success",
+      "checks": {
+        "Run go run ./cmd/check download": "success",
+        "Run Go tests": "success"
+      }
+    },
+    {
+      "name": "Go 1.27.5 / macos-15",
+      "html_url": "https://github.com/AlexAli29/gospec/actions/runs/50619677618/job/156194231509",
+      "started_at": "2026-12-20T11:33:20Z",
+      "completed_at": "2026-12-20T11:34:34Z",
+      "conclusion": "success",
+      "checks": {
+        "Run go run ./cmd/check download": "success",
+        "Run Go tests": "success"
+      }
+    },
+    {
+      "name": "Go 1.27.5 / ubuntu-24.04",
+      "html_url": "https://github.com/AlexAli29/gospec/actions/runs/50619677618/job/156194231570",
+      "started_at": "2026-12-20T11:33:19Z",
+      "completed_at": "2026-12-20T11:33:58Z",
+      "conclusion": "success",
+      "checks": {
+        "Run go run ./cmd/check download": "success",
+        "Run Go tests": "success"
+      }
+    },
+    {
+      "name": "Go 1.27.5 / windows-2025",
+      "html_url": "https://github.com/AlexAli29/gospec/actions/runs/50619677618/job/156194231424",
+      "started_at": "2026-12-20T11:33:19Z",
+      "completed_at": "2026-12-20T11:35:55Z",
+      "conclusion": "success",
+      "checks": {
+        "Run go run ./cmd/check download": "success",
+        "Run Go tests": "success"
+      }
+    },
+    {
+      "name": "acceptance",
+      "html_url": "https://github.com/AlexAli29/gospec/actions/runs/50619677618/job/156195881767",
+      "started_at": "2026-12-20T11:38:42Z",
+      "completed_at": "2026-12-20T11:38:42Z",
+      "conclusion": "skipped",
+      "checks": {}
+    },
+    {
+      "name": "clients (24.24.0)",
+      "html_url": "https://github.com/AlexAli29/gospec/actions/runs/50619677618/job/156194231615",
+      "started_at": "2026-12-20T11:33:19Z",
+      "completed_at": "2026-12-20T11:38:42Z",
+      "conclusion": "success",
+      "checks": {
+        "Install client dependencies": "success",
+        "Run make test test-dialects": "success",
+        "Run make test-fuzz": "success"
+      }
+    },
+    {
+      "name": "clients (26.15.1)",
+      "html_url": "https://github.com/AlexAli29/gospec/actions/runs/50619677618/job/156194231310",
+      "started_at": "2026-12-20T11:33:19Z",
+      "completed_at": "2026-12-20T11:38:28Z",
+      "conclusion": "success",
+      "checks": {
+        "Install client dependencies": "success",
+        "Run make test test-dialects": "success",
+        "Run make test-fuzz": "success"
+      }
+    }
+  ]
+}

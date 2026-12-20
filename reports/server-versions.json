@@ -1,0 +1,271 @@
+{
+  "commit": "a2ceeabe02aac01a14308e61e7f7e64e8d03aedf",
+  "note": "Registry std entries record the Go version at fixture selection. The executed standard library matches the Go toolchain in matrix.json.",
+  "servers": {
+    "bare": {
+      "module": "std",
+      "observed": "1.27.5",
+      "registry": "1.27.4",
+      "source": "go env GOVERSION"
+    },
+    "beego": {
+      "module": "github.com/beego/beego/v2",
+      "observed": "v2.3.10",
+      "registry": "v2.3.10",
+      "source": "integration/beego/go.mod"
+    },
+    "buffalo": {
+      "module": "github.com/gobuffalo/buffalo",
+      "observed": "v1.1.4",
+      "registry": "v1.1.4",
+      "source": "integration/buffalo/go.mod"
+    },
+    "bunrouter": {
+      "module": "github.com/uptrace/bunrouter",
+      "observed": "v1.0.23",
+      "registry": "v1.0.23",
+      "source": "integration/bunrouter/go.mod"
+    },
+    "chi": {
+      "module": "github.com/go-chi/chi/v5",
+      "observed": "v5.5.0",
+      "registry": "v5.5.0",
+      "source": "integration/chi/go.mod"
+    },
+    "chi-old": {
+      "module": "github.com/go-chi/chi/v5",
+      "observed": "v5.4.0",
+      "registry": "v5.4.0",
+      "source": "integration/chi-old/go.mod"
+    },
+    "custom-fast": {
+      "module": "github.com/valyala/fasthttp",
+      "observed": "v1.83.0",
+      "registry": "v1.83.0",
+      "source": "integration/custom-fast/go.mod"
+    },
+    "custom-http": {
+      "module": "std",
+      "observed": "1.27.5",
+      "registry": "1.27.4",
+      "source": "go env GOVERSION"
+    },
+    "dual": {
+      "module": "std",
+      "observed": "1.27.5",
+      "registry": "1.27.4",
+      "source": "go env GOVERSION"
+    },
+    "echo4": {
+      "module": "github.com/labstack/echo/v4",
+      "observed": "v4.16.6",
+      "registry": "v4.16.6",
+      "source": "integration/echo4/go.mod"
+    },
+    "echo5": {
+      "module": "github.com/labstack/echo/v5",
+      "observed": "v5.5.0",
+      "registry": "v5.5.0",
+      "source": "integration/echo5/go.mod"
+    },
+    "external": {
+      "module": "std",
+      "observed": "1.27.5",
+      "registry": "1.27.4",
+      "source": "go env GOVERSION"
+    },
+    "fast-router": {
+      "module": "github.com/fasthttp/router",
+      "observed": "v1.5.4",
+      "registry": "v1.5.4",
+      "source": "integration/fast-router/go.mod"
+    },
+    "fasthttp": {
+      "module": "github.com/valyala/fasthttp",
+      "observed": "v1.83.0",
+      "registry": "v1.83.0",
+      "source": "integration/fasthttp/go.mod"
+    },
+    "fiber2": {
+      "module": "github.com/gofiber/fiber/v2",
+      "observed": "v2.52.16",
+      "registry": "v2.52.16",
+      "source": "integration/fiber2/go.mod"
+    },
+    "fiber3": {
+      "module": "github.com/gofiber/fiber/v3",
+      "observed": "v3.8.0",
+      "registry": "v3.8.0",
+      "source": "integration/fiber3/go.mod"
+    },
+    "gateway": {
+      "module": "github.com/grpc-ecosystem/grpc-gateway/v2",
+      "observed": "v2.35.0",
+      "registry": "v2.35.0",
+      "source": "integration/gateway/go.mod"
+    },
+    "gin": {
+      "module": "github.com/gin-gonic/gin",
+      "observed": "v1.12.0",
+      "registry": "v1.12.0",
+      "source": "integration/gin/go.mod"
+    },
+    "gin-old": {
+      "module": "github.com/gin-gonic/gin",
+      "observed": "v1.11.0",
+      "registry": "v1.11.0",
+      "source": "integration/gin-old/go.mod"
+    },
+    "goa": {
+      "module": "goa.design/goa/v3",
+      "observed": "v3.38.0",
+      "registry": "v3.38.0",
+      "source": "integration/goa/go.mod"
+    },
+    "goji": {
+      "module": "goji.io",
+      "observed": "v2.0.2+incompatible",
+      "registry": "v2.0.2+incompatible",
+      "source": "integration/goji/go.mod"
+    },
+    "gorilla": {
+      "module": "github.com/gorilla/mux",
+      "observed": "v1.8.1",
+      "registry": "v1.8.1",
+      "source": "integration/gorilla/go.mod"
+    },
+    "handler": {
+      "module": "std",
+      "observed": "1.27.5",
+      "registry": "1.27.4",
+      "source": "go env GOVERSION"
+    },
+    "handlerfunc": {
+      "module": "std",
+      "observed": "1.27.5",
+      "registry": "1.27.4",
+      "source": "go env GOVERSION"
+    },
+    "handlers": {
+      "module": "github.com/gorilla/handlers",
+      "observed": "v1.5.2",
+      "registry": "v1.5.2",
+      "source": "integration/handlers/go.mod"
+    },
+    "httprate": {
+      "module": "github.com/go-chi/httprate",
+      "observed": "v0.16.1",
+      "registry": "v0.16.1",
+      "source": "integration/httprate/go.mod"
+    },
+    "httprouter": {
+      "module": "github.com/julienschmidt/httprouter",
+      "observed": "v1.3.0",
+      "registry": "v1.3.0",
+      "source": "integration/httprouter/go.mod"
+    },
+    "huma-chi": {
+      "module": "github.com/danielgtaylor/huma/v2",
+      "observed": "v2.41.0",
+      "registry": "v2.41.0",
+      "source": "integration/huma-chi/go.mod"
+    },
+    "huma-gin": {
+      "module": "github.com/danielgtaylor/huma/v2",
+      "observed": "v2.41.0",
+      "registry": "v2.41.0",
+      "source": "integration/huma-gin/go.mod"
+    },
+    "iris": {
+      "module": "github.com/kataras/iris/v12",
+      "observed": "v12.2.12",
+      "registry": "v12.2.12",
+      "source": "integration/iris/go.mod"
+    },
+    "kit": {
+      "module": "github.com/go-kit/kit",
+      "observed": "v0.13.0",
+      "registry": "v0.13.0",
+      "source": "integration/kit/go.mod"
+    },
+    "kratos": {
+      "module": "github.com/go-kratos/kratos/v3",
+      "observed": "v3.0.0",
+      "registry": "v3.0.0",
+      "source": "integration/kratos/go.mod"
+    },
+    "mux-classic": {
+      "module": "std",
+      "observed": "1.27.5",
+      "registry": "1.27.4",
+      "source": "go env GOVERSION"
+    },
+    "mux-modern": {
+      "module": "std",
+      "observed": "1.27.5",
+      "registry": "1.27.4",
+      "source": "go env GOVERSION"
+    },
+    "nested": {
+      "module": "std",
+      "observed": "1.27.5",
+      "registry": "1.27.4",
+      "source": "go env GOVERSION"
+    },
+    "oapi-chi": {
+      "module": "github.com/oapi-codegen/oapi-codegen/v2",
+      "observed": "v2.9.0",
+      "registry": "v2.9.0",
+      "source": "go version -m .work/bin/oapi-codegen"
+    },
+    "oapi-gin": {
+      "module": "github.com/oapi-codegen/oapi-codegen/v2",
+      "observed": "v2.9.0",
+      "registry": "v2.9.0",
+      "source": "go version -m .work/bin/oapi-codegen"
+    },
+    "ogen": {
+      "module": "github.com/ogen-go/ogen",
+      "observed": "v1.27.0",
+      "registry": "v1.27.0",
+      "source": "integration/ogen/go.mod"
+    },
+    "ozzo": {
+      "module": "github.com/go-ozzo/ozzo-routing/v2",
+      "observed": "v2.6.1",
+      "registry": "v2.6.1",
+      "source": "integration/ozzo/go.mod"
+    },
+    "registry": {
+      "module": "std",
+      "observed": "1.27.5",
+      "registry": "1.27.4",
+      "source": "go env GOVERSION"
+    },
+    "restful": {
+      "module": "github.com/emicklei/go-restful/v3",
+      "observed": "v3.14.0",
+      "registry": "v3.14.0",
+      "source": "integration/restful/go.mod"
+    },
+    "servehttp": {
+      "module": "std",
+      "observed": "1.27.5",
+      "registry": "1.27.4",
+      "source": "go env GOVERSION"
+    },
+    "swagger": {
+      "module": "github.com/go-swagger/go-swagger",
+      "observed": "v0.37.0",
+      "registry": "v0.37.0",
+      "source": "go version -m .work/bin/swagger"
+    },
+    "zero": {
+      "module": "github.com/zeromicro/go-zero",
+      "observed": "v1.11.0",
+      "registry": "v1.11.0",
+      "source": "integration/zero/go.mod"
+    }
+  },
+  "tree": "9f086ca95cd26ff43dc996ab74b258e995dcd3be7630bd5a7929bdb1d672d753"
+}

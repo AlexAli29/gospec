@@ -1,41 +1,35 @@
 # GoSpec handoff
 
-**Native CI PASS. Linux baseline release-check PASS. Release BLOCKED.** Verified on 2026-12-20. Examples use ProductGroup, Product, Store, PriceChange, CatalogItem and InvoiceSummary.
+**Release checks PASS for the registered HTTP profile.** Verified [a2ceeab](https://github.com/AlexAli29/gospec/commit/a2ceeabe02aac01a14308e61e7f7e64e8d03aedf) on 2026-12-20. The manifest describes that pre-publication run. See [v0.1.0](https://github.com/AlexAli29/gospec/releases/tag/v0.1.0) for the tagged distribution and [GitHub Pages](https://alexali29.github.io/gospec/) for the guide.
 
-The [baseline](https://github.com/AlexAli29/gospec/commit/ac7d62b375b59477b4794ed49df4aa57302174e0) matrix input digest is `b486fe88c979fce62e6c7971fb79c3ddd874099ab57e69df5c0cd65ddfd90acc`. The [acceptance plan](PLAN.md), [release manifest](reports/release.json), [verification summary](reports/verification.md) and [test guide](docs/testing.md) index the work.
+[Verification report](reports/verification.md) · [Release manifest](reports/release.json) · [Acceptance plan](PLAN.md) · [Reproduction guide](docs/testing.md)
 
-## Native CI follow-up
+## Verified inputs
 
-Both macOS jobs failed during Go tests in the [first run](https://github.com/AlexAli29/gospec/actions/runs/50613355817). A symlinked temporary directory reproduced a workspace cache miss locally. The cache now preserves the logical working directory when invoking `go list`. The regression test and shuffled suite passed locally on both Go versions with a symlinked temporary directory.
+- Source fingerprint `9f086ca95cd26ff43dc996ab74b258e995dcd3be7630bd5a7929bdb1d672d753`. Use `go run ./cmd/matrix -fingerprint` to compare a checkout.
+- Linux amd64, Go 1.27.5 and Node.js 26.15.1. The clean `make release-check MATRIX_JOBS=5 FUZZ_JOBS=4` run exited 0 between 11:32 and 12:30 UTC. It started with an empty report directory, verified source files and populated Go caches. No resume or SDK result reuse.
+- [Native CI](https://github.com/AlexAli29/gospec/actions/runs/50619677618) passed all eight push jobs. Go 1.26.12 and 1.27.5 ran on Ubuntu 24.04, macOS 15 and Windows 2025. Node.js 24.24.0 and 26.15.1 ran on Ubuntu. The remote acceptance job was skipped by the push trigger. See the [job links](reports/native-ci.json).
 
-The [retest of f6f8f9c](https://github.com/AlexAli29/gospec/actions/runs/50614238141) passed all eight push jobs. The separate acceptance job was skipped by the push trigger.
+## Results
 
-|Native runner|Go 1.26.12|Go 1.27.5|
-|---|---|---|
-|Ubuntu 24.04|[PASS](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267772)|[PASS](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267782)|
-|macOS 15|[PASS](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267870)|[PASS](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267768)|
-|Windows 2025|[PASS](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267627)|[PASS](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267788)|
+|Work|Evidence|
+|---|---|
+|R00–R01|44 HTTP configurations and 22 client variants. [Server versions](reports/server-versions.json) include both registry targets and actual tools.|
+|R02–R03|Five custom integrations in four modes, symlinked workspace cache, middleware and observation tests. [572 HTTP checks](reports/wire.json) across the 44 servers.|
+|R04–R05|[132 JSON/YAML comparisons](reports/formats.json) across three OpenAPI versions. Seven CLI commands, concurrent output, watch recovery and shutdown. Swagger UI, Redoc and Scalar rendered the spec.|
+|R06|Generated server sources matched fresh output. Two generated Go clients passed. [Codec runs](reports/codec-pairs.json) covered all 275 planned pairs across 1,470 cases.|
+|R07|[968/968 SDK cells](reports/matrix.json), [968 JUnit cases](reports/junit.xml), [22 advanced profiles](reports/advanced/results.json) and [66 compatibility checks](reports/evolution.json). Chromium, Firefox and WebKit passed the selected browser scenarios.|
+|R08|55 modules passed vet, race, Staticcheck, module verification and govulncheck. The [offline audit](reports/offline.json) matched. Two ten-target fuzz series completed 8,004,066 and 7,900,035 executions. [Core coverage](reports/critical-coverage.md) reached 91.86%.|
+|R09|Five matching binary checksums, the README example and the external library tool passed. [Five scale runs](reports/bench-samples.json) met the budgets. At 10,000 operations the medians were 878 ms cold, 73 ms warm and 861 ms after an edit.|
 
-The Linux client, dialect and short fuzz checks passed on [Node 24.24.0](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267859) and [Node 26.15.1](https://github.com/AlexAli29/gospec/actions/runs/50614238141/job/156177267961).
+## Regression and production boundaries
 
-On the [documentation follow-up](https://github.com/AlexAli29/gospec/actions/runs/50614916931/job/156179416883), Node 24 stopped at `make bootstrap` before testing. The public check reported exit 2 without the underlying error. CI now annotates installation errors and retries once for recognized transient download failures. Check the [latest workflow](https://github.com/AlexAli29/gospec/actions/workflows/check.yml) for the outcome. On the same source fingerprint, local checks passed for 55 Go modules, two generated Go clients and 308 requests to 44 servers.
+The first full matrix also passed on 24ff7b7. A separate check found that conversion failures could name different schemas in different runs. The fix makes error selection deterministic. Both Go versions passed 30 focused repetitions each. The Linux CLI returned the same error on 24 consecutive attempts. The results above belong to a2ceeab alone.
 
-The fixed tree has fingerprint `ccddabd1fcd692292f81158fe5e3340380ca0ade9e9f5b4456d6b0639607479c`. In a clean Linux checkout of f6f8f9c, Go 1.27.5 passed race tests and all 44 regenerated contracts matched the [baseline hashes](reports/common-spec-sha256.txt). The five CLI builds matched the workspace builds. Run `make release-check` without RESUME for a fresh release matrix on this tree.
+- Use OpenAPI 3.1.2 for the common contract. Its nullable models prevent exact Swagger 2.0 conversion. All 44 such requests were rejected explicitly. A separate compatible Swagger 2.0 sample passed.
+- The [external corpus](reports/corpus.md) matched 15 selected operations. Method-independent registrations in whoami and blackbox_exporter remain UNSUPPORTED. Use reviewed adapters and compare the generated contract with the real service before replacing an existing API description.
+- The extended client checks use a separate boundary application. Verify custom validation, authorization, dynamic routes and streaming for the target service. The historical chi 5.4.0 fixture is isolated from the CLI. The main fixture uses 5.5.0.
 
-## Completed locally
+## Local evidence
 
-- R00–01 — 44 HTTP targets and 22 mandatory SDK profiles. Gin, the extracted OpenAPI document, Orval, strict TypeScript and real HTTP passed.
-- R02–03 — Typed workspace loading, bounded evaluation, native and generated dispatch, middleware, observation and transport checks passed. Five custom router fixtures passed four modes. The external corpus has 15 matching sampled operations and two unsupported applications.
-- R04–05 — Schema resolution, wire overrides, serialization, callbacks, identity, four dialect samples and the lifecycle of all seven commands passed. The local viewer passed twelve width/browser cases. Swagger UI, Redoc and Scalar rendered the spec independently.
-- R06 — 44 independent contracts, 308 live checks and two generated Go consumers passed. Generated server sources, Wire and sqlc passed regeneration with pinned tools and protoc 36.1.
-- R07 — 968/968 common cells on the baseline digest with 968 logs and JUnit cases. 880 use 3.1.2 and 88 use 3.0.4. All 22 advanced clients passed. All 66 evolution logs were verified, including 22 breaking controls. The corrected legacy consumer passed both delayed error orders. The codec suite covered 275 pairs in 1,470 checks on Linux.
-- R08 — The two initial fuzz regressions have minimized seeds. Ten campaigns of at least 600 seconds each passed with 13,184,605 executions during release-check. A separate pass completed 14,586,930. All 55 modules passed vet, race, Staticcheck and govulncheck. The historical chi 5.4.0 dependency is flagged outside detected call paths. Core coverage 3,142/3,421 statements, four critical groups 96.55–99.13%. Go 1.26.12 and 1.27.5 passed shuffled Linux tests.
-- R09 — Five CLI builds and SHA-256 checks passed. Quick start and separate library tool ran in a fresh directory. The Linux executable generated identical bytes. Five benchmark samples passed the budgets. For 10,000 operations median times were 861 ms cold, 68 ms warm and 830 ms after a DTO edit.
-
-## Reproduction and remaining work
-
-The Linux run resumed from verified checkpoints after interruptions. The final `make release-check RESUME=1 MATRIX_JOBS=4 FUZZ_JOBS=10` exited 0 and revalidated the common matrix and SDK evolution logs. See the [selected lines](reports/release-check.log). For a new checkout, follow [the test guide](docs/testing.md) starting without RESUME. Never merge different input digests.
-
-1. Compare `go run ./cmd/matrix -fingerprint` with the intended release inputs and check the [workflow for the target commit](https://github.com/AlexAli29/gospec/actions/workflows/check.yml).
-2. Verify application-specific validation, dynamic registration and streaming against a reviewed contract. The advanced suite uses a separate catalog application. See [the external corpus](reports/corpus.md) for the limits of route recovery.
-3. Refresh the Go advisory database before release and review the outstanding coverage boundaries. This checkout does not publish a release.
+Verify the logs and binaries with `(cd reports && sha256sum --check --quiet evidence.sha256)` and `(cd dist && sha256sum --check ../reports/SHA256SUMS)`. The clean run, its complete logs, SDK evolution logs and independent review remain under `.work/release-9f086ca/`. The previous checkout is separate. Start a fresh run after input changes.

@@ -1,248 +1,1228 @@
+go version go1.27.5 linux/amd64
+make release-check MATRIX_JOBS=5 FUZZ_JOBS=4
 go run ./cmd/check bootstrap
-go version go1.27.4-X:nodwarf5 linux/amd64
+go version go1.27.5 linux/amd64
 Temurin JRE 21.0.13.1+2, OpenAPI Generator 7.28.0, ASP.NET Core 10.0.16, NSwag 14.8.0
 bash scripts/server-tools.sh
 go run ./cmd/check fuzz
-go run ./cmd/matrix -run -full -j 4 -resume
 node integration/sdk/wire.mjs
-968 expected, 968 PASS, 0 FAIL, 0 NOT_RUN.
+go run ./cmd/matrix -run -full -j 5
 PASS bare
+Starting FuzzDocument for 10m
+Starting FuzzNames for 10m
+Starting FuzzFields for 10m
+Starting FuzzPointer for 10m
 PASS beego
 PASS buffalo
 PASS bunrouter
 PASS chi
 PASS chi-old
 PASS custom-fast
+PASS mux-classic/F02-axios
 PASS custom-http
+PASS mux-classic/F01-fetch
+PASS mux-classic/F01-tags
+PASS mux-classic/F02-react-query
 PASS dual
 PASS echo4
 PASS echo5
 PASS external
 PASS fast-router
+PASS mux-classic/F03-vue-query
 PASS fasthttp
 PASS fiber2
+PASS mux-classic/F05-sdk
 PASS fiber3
 PASS gateway
+PASS mux-classic/F04-openapi-fetch
+PASS mux-classic/F03-zod
 PASS gin
+PASS mux-classic/F05-tanstack
 PASS gin-old
 PASS goa
 PASS goji
+PASS mux-classic/F05-zod
 PASS gorilla
+PASS mux-classic/F06-client
 PASS handler
 PASS handlerfunc
 PASS handlers
 PASS httprate
 PASS httprouter
+PASS mux-classic/F07-fetch
 PASS huma-chi
+PASS mux-classic/F06-react-query
+PASS mux-classic/F06-zod
 PASS huma-gin
 PASS iris
 PASS kit
 PASS kratos
+PASS mux-classic/F08-axios
 PASS mux-classic
 PASS mux-modern
 PASS nested
+PASS mux-classic/F11-axios
+PASS mux-classic/F10-rtk
+PASS mux-classic/F11-fetch
 PASS oapi-chi
 PASS oapi-gin
+PASS mux-classic/F11-modular-fetch
 PASS ogen
 PASS ozzo
 PASS registry
 PASS restful
 PASS servehttp
+PASS mux-classic/F12-fetch
+PASS mux-modern/F01-fetch
+PASS mux-classic/F09-angular
+PASS mux-classic/F11-modular-axios
 PASS swagger
+PASS mux-modern/F01-tags
 PASS zero
 go run ./cmd/check test
-ok  	github.com/AlexAli29/gospec	66.693s
-ok  	github.com/AlexAli29/gospec/cmd/check	(cached)
-ok  	github.com/AlexAli29/gospec/cmd/gospec	(cached)
-ok  	github.com/AlexAli29/gospec/cmd/matrix	(cached)
-ok  	github.com/AlexAli29/gospec/internal/registry	(cached)
-ok  	github.com/AlexAli29/gospec/observe	(cached)
+PASS mux-modern/F02-axios
+PASS mux-modern/F04-openapi-fetch
+PASS mux-modern/F03-vue-query
+PASS mux-modern/F02-react-query
+PASS mux-modern/F03-zod
+PASS mux-modern/F05-sdk
+PASS mux-modern/F06-client
+PASS mux-modern/F05-tanstack
+PASS mux-modern/F05-zod
+PASS mux-modern/F06-react-query
+PASS mux-modern/F06-zod
+PASS mux-modern/F07-fetch
+PASS mux-modern/F11-fetch
+PASS mux-modern/F08-axios
+PASS mux-modern/F10-rtk
+PASS mux-modern/F11-axios
+PASS mux-modern/F11-modular-axios
+PASS mux-modern/F11-modular-fetch
+PASS mux-modern/F12-fetch
+PASS handler/F01-fetch
+PASS mux-modern/F09-angular
+PASS handler/F01-tags
+PASS handler/F02-axios
+ok  	github.com/AlexAli29/gospec	177.362s
+ok  	github.com/AlexAli29/gospec/cmd/check	0.005s
+ok  	github.com/AlexAli29/gospec/cmd/gospec	1.551s
+ok  	github.com/AlexAli29/gospec/cmd/matrix	0.012s
+ok  	github.com/AlexAli29/gospec/internal/registry	0.009s
+ok  	github.com/AlexAli29/gospec/observe	0.026s
+PASS handler/F02-react-query
+PASS handler/F03-vue-query
+PASS handler/F05-sdk
+PASS handler/F03-zod
+PASS handler/F04-openapi-fetch
+PASS handler/F05-tanstack
+PASS handler/F06-client
+PASS handler/F05-zod
+PASS handler/F06-react-query
+PASS handler/F06-zod
 bash scripts/test-go-clients.sh
-ok  	example.org/clients	0.017s
-ok  	github.com/AlexAli29/gospec	3.444s
+ok  	example.org/clients	0.023s
+PASS handler/F07-fetch
+PASS handler/F08-axios
+PASS handler/F10-rtk
+PASS handler/F11-fetch
+ok  	github.com/AlexAli29/gospec	8.753s
 node integration/sdk/dialects.mjs
 PASS OAI schema and Ajv metaschema https://spec.openapis.org/oas/3.1/schema/2026-11-05
 PASS version 3.1.2
 PASS version 3.0.4
 PASS operation removal /v2/accounts GoSpec and oasdiff
+PASS handler/F11-axios
 PASS version 2.0
+PASS handler/F11-modular-fetch
+PASS handler/F11-modular-axios
 PASS OAI schema and Ajv metaschema https://spec.openapis.org/oas/3.2/schema/2026-11-12
 PASS version 3.2.1
 go run ./cmd/matrix -run -id gin -out .work/codegen
-PASS gin/F01-fetch
-PASS gin/F02-axios
+PASS handler/F12-fetch
+PASS handler/F09-angular
+PASS handlerfunc/F01-fetch
+PASS handlerfunc/F02-axios
+PASS handlerfunc/F01-tags
 PASS gin/F01-tags
+PASS gin/F02-axios
+PASS gin/F01-fetch
+PASS handlerfunc/F02-react-query
+PASS handlerfunc/F03-vue-query
+PASS handlerfunc/F05-sdk
+PASS handlerfunc/F04-openapi-fetch
+PASS handlerfunc/F03-zod
 PASS gin/F02-react-query
+PASS handlerfunc/F05-tanstack
+PASS handlerfunc/F05-zod
 PASS gin/F03-zod
+PASS handlerfunc/F06-client
 PASS gin/F03-vue-query
+PASS handlerfunc/F06-react-query
 PASS gin/F04-openapi-fetch
+PASS handlerfunc/F07-fetch
+PASS handlerfunc/F06-zod
 PASS gin/F05-sdk
+PASS handlerfunc/F08-axios
+PASS handlerfunc/F10-rtk
 PASS gin/F05-tanstack
-PASS gin/F06-client
+PASS handlerfunc/F11-axios
 PASS gin/F05-zod
+PASS handlerfunc/F11-fetch
+PASS handlerfunc/F11-modular-fetch
+PASS gin/F06-client
+PASS handlerfunc/F11-modular-axios
 PASS gin/F06-react-query
+PASS handlerfunc/F12-fetch
+PASS handlerfunc/F09-angular
+PASS servehttp/F01-fetch
+PASS servehttp/F01-tags
+PASS servehttp/F02-axios
 PASS gin/F06-zod
 PASS gin/F07-fetch
+PASS FuzzDocument 266215
+Starting FuzzRoute for 10m
+PASS FuzzPointer 845679
+Starting FuzzCache for 10m
+PASS FuzzNames 801035
+Starting FuzzParameters for 10m
+PASS FuzzFields 701117
+Starting FuzzGraph for 10m
+PASS servehttp/F02-react-query
+PASS servehttp/F03-zod
+PASS servehttp/F05-sdk
 PASS gin/F08-axios
+PASS servehttp/F04-openapi-fetch
+PASS servehttp/F03-vue-query
+PASS servehttp/F06-client
 PASS gin/F10-rtk
+PASS servehttp/F05-tanstack
 PASS gin/F11-fetch
-PASS gin/F09-angular
+PASS servehttp/F05-zod
+PASS servehttp/F06-react-query
+PASS servehttp/F06-zod
+PASS servehttp/F07-fetch
 PASS gin/F11-axios
+PASS gin/F09-angular
 PASS gin/F11-modular-fetch
+PASS servehttp/F11-fetch
+PASS servehttp/F08-axios
+PASS servehttp/F10-rtk
+PASS servehttp/F11-axios
 PASS gin/F11-modular-axios
 PASS gin/F12-fetch
 968 expected, 22 PASS, 0 FAIL, 946 NOT_RUN.
 node integration/sdk/groups.mjs
+PASS servehttp/F11-modular-axios
+PASS servehttp/F11-modular-fetch
+PASS nested/F01-fetch
+PASS servehttp/F12-fetch
+PASS servehttp/F09-angular
+PASS nested/F01-tags
+PASS nested/F02-axios
+PASS nested/F02-react-query
 PASS groups React chromium 159.0.8154.112
+PASS nested/F05-sdk
+PASS nested/F04-openapi-fetch
+PASS nested/F03-vue-query
 PASS groups React firefox 162.0.1
+PASS nested/F03-zod
 PASS groups React webkit 27.2
 node integration/sdk/test.mjs gin extra-angular
+PASS nested/F05-tanstack
+PASS nested/F06-client
+PASS nested/F05-zod
+PASS nested/F06-zod
+PASS nested/F06-react-query
+PASS nested/F07-fetch
+PASS nested/F11-fetch
 PASS gin/extra-angular
 node integration/sdk/extended/profiles.mjs
+PASS nested/F08-axios
+PASS nested/F10-rtk
+PASS nested/F11-axios
+PASS nested/F11-modular-fetch
+PASS nested/F11-modular-axios
 PASS legacy
+PASS nested/F12-fetch
+PASS nested/F09-angular
+PASS bare/F01-fetch
+PASS bare/F01-tags
 PASS zodios
+PASS bare/F02-axios
+PASS bare/F02-react-query
 PASS swr
+PASS bare/F04-openapi-fetch
+PASS bare/F05-sdk
+PASS bare/F03-zod
+PASS bare/F03-vue-query
+PASS bare/F05-tanstack
 PASS query
+PASS bare/F06-client
+PASS bare/F05-zod
+PASS bare/F06-react-query
 PASS solid
+PASS bare/F06-zod
+PASS bare/F07-fetch
+PASS bare/F08-axios
+PASS bare/F11-fetch
+PASS bare/F10-rtk
+PASS bare/F11-axios
 PASS svelte
 node integration/sdk/extended/render.mjs
+PASS bare/F11-modular-fetch
 PASS Swagger UI 159.0.8154.112 [ '/api/v1/items', '/api/v1/items/{id}' ]
 PASS Redoc 159.0.8154.112 [ '/api/v1/items', '/api/v1/items/{id}' ]
 PASS Scalar 159.0.8154.112 [ '/api/v1/items', '/api/v1/items/{id}' ]
 node integration/sdk/extended/transfers.mjs
+PASS bare/F11-modular-axios
+PASS bare/F09-angular
+PASS chi/F01-fetch
+PASS bare/F12-fetch
+PASS chi/F01-tags
 PASS query, CORS, bearer, files, partial download, cancellation chromium 159.0.8154.112
+PASS chi/F02-axios
 PASS query, CORS, bearer, files, partial download, cancellation firefox 162.0.1
 PASS query, CORS, bearer, files, partial download, cancellation webkit 27.2
+PASS chi/F02-react-query
 node integration/sdk/boundaries.mjs
 PASS presence, pointer depth, nested aliases, special keys, JS bounds and wire negatives
 node integration/sdk/documentation.mjs
+PASS chi/F04-openapi-fetch
+PASS chi/F05-sdk
+PASS chi/F03-zod
+PASS chi/F03-vue-query
 PASS local documentation chromium 1440
 PASS local documentation chromium 1024
 PASS local documentation chromium 768
 PASS local documentation chromium 320
+PASS chi/F05-tanstack
 PASS local documentation firefox 1440
 PASS local documentation firefox 1024
 PASS local documentation firefox 768
 PASS local documentation firefox 320
+PASS chi/F06-client
 PASS local documentation webkit 1440
 PASS local documentation webkit 1024
 PASS local documentation webkit 768
 PASS local documentation webkit 320
+PASS chi/F05-zod
+PASS chi/F06-zod
+PASS chi/F06-react-query
+PASS chi/F07-fetch
+PASS chi/F08-axios
+PASS chi/F11-fetch
+PASS chi/F10-rtk
+PASS chi/F11-axios
 PASS 275 pairs across 1470 checks
 node integration/sdk/advanced-run.mjs
-PASS F01-fetch 5.744
-PASS F01-tags 4.111
-PASS F02-axios 4.251
-PASS F02-react-query 5.391
-PASS F03-vue-query 7.864
-PASS F03-zod 6.605
-PASS F04-openapi-fetch 5.862
-PASS F05-sdk 5.032
-PASS F05-tanstack 5.188
-PASS F05-zod 10.154
-PASS F06-client 7.021
-PASS F06-react-query 5.902
-PASS F06-zod 6.943
-PASS F07-fetch 5.88
-PASS F08-axios 5.712
-PASS F09-angular 14.227
-PASS F10-rtk 5.655
-PASS F11-fetch 5.899
-PASS F11-axios 5.606
-PASS F11-modular-fetch 5.316
-PASS F11-modular-axios 5.861
-PASS F12-fetch 4.766
+PASS chi/F11-modular-axios
+PASS chi/F11-modular-fetch
+PASS chi-old/F01-fetch
+PASS chi/F12-fetch
+PASS chi/F09-angular
+PASS F01-fetch 14.066
+PASS chi-old/F02-axios
+PASS chi-old/F01-tags
+PASS F01-tags 12.285
+PASS chi-old/F02-react-query
+PASS F02-axios 14.09
+PASS chi-old/F03-vue-query
+PASS chi-old/F03-zod
+PASS chi-old/F04-openapi-fetch
+PASS chi-old/F05-sdk
+PASS F02-react-query 18.412
+PASS chi-old/F06-client
+PASS chi-old/F05-tanstack
+PASS chi-old/F05-zod
+PASS F03-vue-query 21.683
+PASS chi-old/F06-react-query
+PASS chi-old/F06-zod
+PASS F03-zod 23.891
+PASS chi-old/F11-fetch
+PASS chi-old/F07-fetch
+PASS chi-old/F08-axios
+PASS chi-old/F10-rtk
+PASS FuzzRoute 1110838
+Starting FuzzMerge for 10m
+PASS F04-openapi-fetch 27.301
+PASS FuzzCache 1077982
+Starting FuzzSerialization for 10m
+PASS FuzzGraph 426221
+PASS FuzzParameters 1223161
+PASS F05-sdk 12.698
+PASS chi-old/F11-axios
+PASS chi-old/F11-modular-fetch
+PASS chi-old/F11-modular-axios
+PASS F05-tanstack 13.854
+PASS chi-old/F09-angular
+PASS chi-old/F12-fetch
+PASS gorilla/F01-fetch
+PASS gorilla/F01-tags
+PASS gorilla/F02-axios
+PASS F05-zod 22.669
+PASS gorilla/F02-react-query
+PASS F06-client 18.983
+PASS gorilla/F03-vue-query
+PASS gorilla/F05-sdk
+PASS gorilla/F04-openapi-fetch
+PASS gorilla/F03-zod
+PASS F06-react-query 16.417
+PASS gorilla/F05-tanstack
+PASS gorilla/F06-client
+PASS gorilla/F05-zod
+PASS gorilla/F06-react-query
+PASS F06-zod 24.532
+PASS gorilla/F06-zod
+PASS gorilla/F07-fetch
+PASS gorilla/F08-axios
+PASS F07-fetch 25.904
+PASS gorilla/F10-rtk
+PASS gorilla/F11-fetch
+PASS gorilla/F11-axios
+PASS gorilla/F11-modular-fetch
+PASS F08-axios 20.129
+PASS gorilla/F09-angular
+PASS gorilla/F11-modular-axios
+PASS httprouter/F01-fetch
+PASS httprouter/F01-tags
+PASS gorilla/F12-fetch
+PASS httprouter/F02-axios
+PASS F09-angular 37.851
+PASS httprouter/F02-react-query
+PASS httprouter/F03-zod
+PASS httprouter/F05-sdk
+PASS httprouter/F04-openapi-fetch
+PASS httprouter/F03-vue-query
+PASS F10-rtk 12.828
+PASS httprouter/F06-client
+PASS F11-fetch 11.374
+PASS httprouter/F05-tanstack
+PASS httprouter/F06-react-query
+PASS httprouter/F05-zod
+PASS httprouter/F06-zod
+PASS F11-axios 10.485
+PASS httprouter/F07-fetch
+PASS httprouter/F08-axios
+PASS F11-modular-fetch 12.36
+PASS httprouter/F10-rtk
+PASS httprouter/F11-fetch
+PASS F11-modular-axios 10.52
+PASS httprouter/F11-axios
+PASS httprouter/F11-modular-fetch
+PASS F12-fetch 10.88
 python3 scripts/lifecycle.py
+PASS httprouter/F12-fetch
+PASS httprouter/F11-modular-axios
+PASS httprouter/F09-angular
 PASS 7 CLI commands, exit codes, six concurrent processes, watch recovery, local serving and shutdown
 go run ./cmd/check verify
+PASS httprate/F01-fetch
+PASS httprate/F01-tags
+PASS httprate/F02-axios
+PASS httprate/F02-react-query
+PASS httprate/F03-vue-query
+PASS httprate/F04-openapi-fetch
+PASS httprate/F03-zod
+PASS httprate/F05-sdk
+PASS httprate/F05-tanstack
 . go test -race -shuffle=on -timeout=20m -coverprofile=.work/core.cov ./...
-PASS FuzzMerge 1183169
-PASS FuzzNames 1567059
-PASS FuzzCache 1444350
-PASS FuzzPointer 1948338
-PASS FuzzGraph 786815
-PASS FuzzParameters 1894408
-PASS FuzzFields 1680421
-PASS FuzzSerialization 672177
-PASS FuzzRoute 1514331
-PASS FuzzDocument 493537
-ok  	github.com/AlexAli29/gospec	46.498s	coverage: 91.8% of statements
-ok  	github.com/AlexAli29/gospec/cmd/check	1.018s	coverage: 11.8% of statements
-ok  	github.com/AlexAli29/gospec/cmd/gospec	1.969s	coverage: 51.4% of statements
-ok  	github.com/AlexAli29/gospec/cmd/matrix	1.024s	coverage: 22.9% of statements
-ok  	github.com/AlexAli29/gospec/internal/registry	1.022s	coverage: 100.0% of statements
-ok  	github.com/AlexAli29/gospec/observe	1.011s	coverage: 97.1% of statements
+PASS httprate/F06-client
+PASS httprate/F05-zod
+PASS httprate/F06-zod
+PASS httprate/F06-react-query
+PASS httprate/F07-fetch
+PASS httprate/F08-axios
+PASS httprate/F11-fetch
+PASS httprate/F10-rtk
+PASS httprate/F11-axios
+PASS httprate/F11-modular-fetch
+PASS httprate/F11-modular-axios
+PASS httprate/F12-fetch
+PASS httprate/F09-angular
+PASS handlers/F01-fetch
+PASS handlers/F01-tags
+PASS handlers/F02-axios
+PASS handlers/F02-react-query
+PASS handlers/F03-zod
+PASS handlers/F04-openapi-fetch
+PASS handlers/F05-sdk
+PASS handlers/F03-vue-query
+PASS handlers/F05-tanstack
+PASS handlers/F06-client
+PASS handlers/F05-zod
+PASS handlers/F06-zod
+PASS handlers/F06-react-query
+PASS handlers/F07-fetch
+PASS handlers/F08-axios
+PASS handlers/F11-fetch
+PASS handlers/F10-rtk
+PASS handlers/F11-axios
+PASS handlers/F11-modular-fetch
+PASS handlers/F11-modular-axios
+PASS handlers/F09-angular
+PASS handlers/F12-fetch
+PASS fast-router/F01-fetch
+PASS fast-router/F01-tags
+PASS fast-router/F02-axios
+PASS fast-router/F02-react-query
+PASS fast-router/F03-vue-query
+PASS fast-router/F03-zod
+PASS fast-router/F05-sdk
+PASS fast-router/F04-openapi-fetch
+PASS fast-router/F05-tanstack
+PASS fast-router/F06-client
+PASS fast-router/F05-zod
+PASS fast-router/F06-react-query
+PASS fast-router/F06-zod
+PASS fast-router/F07-fetch
+PASS fast-router/F08-axios
+PASS fast-router/F11-fetch
+PASS fast-router/F10-rtk
+PASS fast-router/F11-axios
+PASS fast-router/F11-modular-fetch
+PASS fast-router/F11-modular-axios
+PASS fast-router/F09-angular
+PASS fast-router/F12-fetch
+PASS ozzo/F01-fetch
+PASS ozzo/F01-tags
+ok  	github.com/AlexAli29/gospec	147.652s	coverage: 91.9% of statements
+ok  	github.com/AlexAli29/gospec/cmd/check	1.042s	coverage: 11.8% of statements
+ok  	github.com/AlexAli29/gospec/cmd/gospec	2.949s	coverage: 51.4% of statements
+ok  	github.com/AlexAli29/gospec/cmd/matrix	1.039s	coverage: 22.9% of statements
+ok  	github.com/AlexAli29/gospec/internal/registry	1.066s	coverage: 100.0% of statements
+ok  	github.com/AlexAli29/gospec/observe	1.028s	coverage: 97.1% of statements
+PASS ozzo/F02-axios
+PASS ozzo/F02-react-query
+PASS ozzo/F03-zod
+PASS ozzo/F04-openapi-fetch
+PASS ozzo/F05-sdk
+PASS ozzo/F03-vue-query
+PASS ozzo/F05-tanstack
+PASS ozzo/F06-client
+PASS ozzo/F05-zod
+PASS ozzo/F06-react-query
+PASS ozzo/F06-zod
+PASS ozzo/F07-fetch
+PASS ozzo/F08-axios
+PASS ozzo/F11-fetch
+PASS ozzo/F10-rtk
 integration/chi-old Additional module or package findings [GO-2026-6824]
+PASS ozzo/F11-axios
+PASS ozzo/F11-modular-fetch
+PASS ozzo/F11-modular-axios
+PASS ozzo/F09-angular
+PASS ozzo/F12-fetch
+PASS goji/F01-fetch
+PASS goji/F01-tags
+PASS goji/F02-axios
+PASS goji/F02-react-query
+PASS goji/F03-vue-query
+PASS goji/F03-zod
+PASS goji/F05-sdk
+PASS goji/F04-openapi-fetch
+PASS goji/F05-tanstack
+PASS goji/F06-client
+PASS goji/F05-zod
+PASS goji/F06-react-query
+PASS goji/F06-zod
+PASS goji/F07-fetch
+PASS goji/F08-axios
+PASS goji/F11-fetch
+PASS goji/F10-rtk
+PASS goji/F11-axios
+PASS goji/F11-modular-fetch
+PASS goji/F11-modular-axios
+PASS goji/F12-fetch
+PASS goji/F09-angular
+PASS gin/F01-fetch
+PASS gin/F01-tags
+PASS gin/F02-axios
+PASS gin/F02-react-query
+PASS FuzzMerge 1190460
+PASS gin/F03-vue-query
+PASS gin/F03-zod
+PASS gin/F04-openapi-fetch
+PASS FuzzSerialization 361358
+PASS gin/F05-sdk
+PASS gin/F05-tanstack
+PASS gin/F05-zod
+PASS gin/F06-client
+PASS gin/F06-zod
+PASS gin/F06-react-query
+PASS gin/F07-fetch
+PASS gin/F08-axios
+PASS gin/F11-fetch
+PASS gin/F10-rtk
+PASS gin/F11-axios
+PASS gin/F11-modular-fetch
+PASS gin/F11-modular-axios
+PASS gin/F09-angular
+PASS gin/F12-fetch
+PASS gin-old/F01-fetch
+PASS gin-old/F01-tags
+PASS gin-old/F02-axios
+PASS gin-old/F02-react-query
+PASS gin-old/F05-sdk
+PASS gin-old/F04-openapi-fetch
+PASS gin-old/F03-zod
+PASS gin-old/F03-vue-query
+PASS gin-old/F05-tanstack
+PASS gin-old/F06-client
+PASS gin-old/F05-zod
+PASS gin-old/F06-react-query
+PASS gin-old/F06-zod
+PASS gin-old/F07-fetch
+PASS gin-old/F11-fetch
+PASS gin-old/F08-axios
+PASS gin-old/F10-rtk
+PASS gin-old/F11-axios
+PASS gin-old/F11-modular-fetch
+PASS gin-old/F12-fetch
+PASS gin-old/F11-modular-axios
+PASS gin-old/F09-angular
+PASS echo4/F01-fetch
+PASS echo4/F01-tags
+PASS echo4/F02-axios
+PASS echo4/F02-react-query
+PASS echo4/F03-zod
+PASS echo4/F05-sdk
+PASS echo4/F04-openapi-fetch
+PASS echo4/F03-vue-query
+PASS echo4/F05-tanstack
+PASS echo4/F06-client
+PASS echo4/F05-zod
+PASS echo4/F06-react-query
+PASS echo4/F06-zod
+PASS echo4/F07-fetch
+PASS echo4/F08-axios
+PASS echo4/F11-fetch
+PASS echo4/F10-rtk
+PASS echo4/F11-axios
+PASS echo4/F11-modular-fetch
+PASS echo4/F09-angular
+PASS echo4/F11-modular-axios
+PASS echo4/F12-fetch
+PASS echo5/F01-fetch
+PASS echo5/F01-tags
+PASS echo5/F02-axios
+PASS echo5/F02-react-query
+PASS echo5/F04-openapi-fetch
+PASS echo5/F03-zod
+PASS echo5/F03-vue-query
+PASS echo5/F05-sdk
+PASS echo5/F05-tanstack
+PASS echo5/F05-zod
+PASS echo5/F06-client
+PASS echo5/F06-react-query
+PASS echo5/F06-zod
+PASS echo5/F07-fetch
+PASS echo5/F08-axios
+PASS echo5/F11-fetch
+PASS echo5/F11-axios
+PASS echo5/F10-rtk
+PASS echo5/F11-modular-fetch
+PASS echo5/F09-angular
+PASS echo5/F11-modular-axios
+PASS echo5/F12-fetch
+PASS fiber2/F01-fetch
+PASS fiber2/F01-tags
+PASS fiber2/F02-axios
+PASS fiber2/F02-react-query
+PASS fiber2/F03-zod
+PASS fiber2/F03-vue-query
+PASS fiber2/F04-openapi-fetch
+PASS fiber2/F05-sdk
+PASS fiber2/F05-tanstack
+PASS fiber2/F05-zod
+PASS fiber2/F06-client
 python3 scripts/licenses.py
+PASS fiber2/F06-react-query
+PASS fiber2/F06-zod
 Go modules 55 Go dependencies 261 npm dependencies 901 unclassified 0
-python3 scripts/evolution.py --resume
+python3 scripts/evolution.py
+PASS fiber2/F07-fetch
 baseline 540e3732a9e505761ebee4af740d25e33857b03521feb41d1b2815eda0913645
-F01-fetch baseline REUSE
-F02-axios baseline REUSE
-F01-tags baseline REUSE
-F03-vue-query baseline REUSE
-F03-zod baseline REUSE
-F04-openapi-fetch baseline REUSE
-F05-sdk baseline REUSE
-F02-react-query baseline REUSE
-F05-zod baseline REUSE
-F06-client baseline REUSE
-F05-tanstack baseline REUSE
-F06-react-query baseline REUSE
-F06-zod baseline REUSE
-F07-fetch baseline REUSE
-F08-axios baseline REUSE
-F10-rtk baseline REUSE
-F11-fetch baseline REUSE
-F11-axios baseline REUSE
-F09-angular baseline REUSE
-F11-modular-fetch baseline REUSE
-F12-fetch baseline REUSE
-F11-modular-axios baseline REUSE
+PASS fiber2/F08-axios
+PASS fiber2/F11-fetch
+PASS fiber2/F10-rtk
+PASS fiber2/F11-axios
+F01-fetch baseline PASS
+F01-tags baseline PASS
+PASS fiber2/F11-modular-axios
+PASS fiber2/F11-modular-fetch
+PASS fiber2/F09-angular
+PASS fiber2/F12-fetch
+PASS fiber3/F01-fetch
+PASS fiber3/F01-tags
+F02-axios baseline PASS
+PASS fiber3/F02-axios
+F02-react-query baseline PASS
+PASS fiber3/F02-react-query
+PASS fiber3/F03-zod
+PASS fiber3/F03-vue-query
+PASS fiber3/F04-openapi-fetch
+PASS fiber3/F05-sdk
+PASS fiber3/F05-tanstack
+F03-zod baseline PASS
+F03-vue-query baseline PASS
+PASS fiber3/F06-client
+PASS fiber3/F05-zod
+PASS fiber3/F06-zod
+PASS fiber3/F06-react-query
+F05-sdk baseline PASS
+PASS fiber3/F07-fetch
+F04-openapi-fetch baseline PASS
+PASS fiber3/F08-axios
+PASS fiber3/F11-fetch
+PASS fiber3/F10-rtk
+F05-tanstack baseline PASS
+PASS fiber3/F11-axios
+PASS fiber3/F11-modular-fetch
+PASS fiber3/F11-modular-axios
+PASS fiber3/F09-angular
+F05-zod baseline PASS
+PASS fiber3/F12-fetch
+F06-client baseline PASS
+PASS beego/F01-fetch
+PASS beego/F01-tags
+PASS beego/F02-axios
+PASS beego/F02-react-query
+PASS beego/F05-sdk
+F06-react-query baseline PASS
+PASS beego/F03-vue-query
+PASS beego/F04-openapi-fetch
+PASS beego/F03-zod
+F06-zod baseline PASS
+PASS beego/F05-tanstack
+PASS beego/F05-zod
+PASS beego/F06-client
+F08-axios baseline PASS
+F07-fetch baseline PASS
+PASS beego/F06-react-query
+PASS beego/F06-zod
+PASS beego/F07-fetch
+PASS beego/F08-axios
+PASS beego/F11-fetch
+PASS beego/F11-axios
+F10-rtk baseline PASS
+PASS beego/F10-rtk
+PASS beego/F11-modular-fetch
+PASS beego/F11-modular-axios
+PASS beego/F12-fetch
+F11-fetch baseline PASS
+PASS beego/F09-angular
+PASS iris/F01-fetch
+F09-angular baseline PASS
+PASS iris/F01-tags
+PASS iris/F02-axios
+F11-axios baseline PASS
+PASS iris/F02-react-query
+F11-modular-fetch baseline PASS
+PASS iris/F03-zod
+PASS iris/F03-vue-query
+PASS iris/F04-openapi-fetch
+PASS iris/F05-sdk
+F11-modular-axios baseline PASS
+PASS iris/F05-tanstack
+F12-fetch baseline PASS
 moved 540e3732a9e505761ebee4af740d25e33857b03521feb41d1b2815eda0913645
-F01-fetch moved REUSE
-F01-tags moved REUSE
-F02-axios moved REUSE
-F03-vue-query moved REUSE
-F03-zod moved REUSE
-F04-openapi-fetch moved REUSE
-F05-sdk moved REUSE
-F02-react-query moved REUSE
-F05-zod moved REUSE
-F06-client moved REUSE
-F05-tanstack moved REUSE
-F06-zod moved REUSE
-F06-react-query moved REUSE
-F08-axios moved REUSE
-F07-fetch moved REUSE
-F10-rtk moved REUSE
-F11-fetch moved REUSE
-F11-axios moved REUSE
-F11-modular-fetch moved REUSE
-F09-angular moved REUSE
-F11-modular-axios moved REUSE
-F12-fetch moved REUSE
+PASS iris/F06-client
+PASS iris/F05-zod
+PASS iris/F06-react-query
+PASS iris/F06-zod
+F01-tags moved PASS
+F01-fetch moved PASS
+PASS iris/F07-fetch
+PASS iris/F08-axios
+PASS iris/F11-fetch
+PASS iris/F10-rtk
+F02-axios moved PASS
+PASS iris/F11-axios
+F02-react-query moved PASS
+PASS iris/F11-modular-fetch
+PASS iris/F09-angular
+PASS iris/F11-modular-axios
+PASS iris/F12-fetch
+PASS buffalo/F01-fetch
+PASS buffalo/F02-axios
+PASS buffalo/F01-tags
+F03-vue-query moved PASS
+F03-zod moved PASS
+PASS buffalo/F02-react-query
+PASS buffalo/F05-sdk
+PASS buffalo/F03-zod
+PASS buffalo/F03-vue-query
+PASS buffalo/F04-openapi-fetch
+F05-sdk moved PASS
+F04-openapi-fetch moved PASS
+PASS buffalo/F05-tanstack
+PASS buffalo/F06-client
+PASS buffalo/F05-zod
+PASS buffalo/F06-react-query
+PASS buffalo/F06-zod
+F05-tanstack moved PASS
+F05-zod moved PASS
+PASS buffalo/F07-fetch
+PASS buffalo/F08-axios
+PASS buffalo/F11-fetch
+PASS buffalo/F10-rtk
+F06-client moved PASS
+PASS buffalo/F11-axios
+F06-react-query moved PASS
+PASS buffalo/F11-modular-fetch
+PASS buffalo/F11-modular-axios
+PASS buffalo/F12-fetch
+PASS buffalo/F09-angular
+PASS fasthttp/F01-fetch
+F06-zod moved PASS
+PASS fasthttp/F01-tags
+F07-fetch moved PASS
+PASS fasthttp/F02-axios
+PASS fasthttp/F02-react-query
+PASS fasthttp/F03-zod
+F08-axios moved PASS
+PASS fasthttp/F03-vue-query
+PASS fasthttp/F04-openapi-fetch
+PASS fasthttp/F05-sdk
+PASS fasthttp/F05-tanstack
+PASS fasthttp/F06-client
+PASS fasthttp/F05-zod
+PASS fasthttp/F06-react-query
+PASS fasthttp/F06-zod
+F10-rtk moved PASS
+F09-angular moved PASS
+PASS fasthttp/F07-fetch
+PASS fasthttp/F08-axios
+PASS fasthttp/F11-fetch
+F11-fetch moved PASS
+PASS fasthttp/F10-rtk
+F11-axios moved PASS
+PASS fasthttp/F11-axios
+PASS fasthttp/F11-modular-fetch
+PASS fasthttp/F11-modular-axios
+PASS fasthttp/F09-angular
+PASS fasthttp/F12-fetch
+F11-modular-fetch moved PASS
+PASS restful/F01-fetch
+F11-modular-axios moved PASS
+PASS restful/F01-tags
+PASS restful/F02-axios
+PASS restful/F02-react-query
+F12-fetch moved PASS
 broken 53731732ffd2c629fee10d298f249308806bad4c812611bcb42bfb36772bd51d
-F01-fetch broken REUSE
-F01-tags broken REUSE
-F02-axios broken REUSE
-F02-react-query broken REUSE
-F03-vue-query broken REUSE
-F03-zod broken REUSE
-F05-sdk broken REUSE
-F04-openapi-fetch broken REUSE
-F05-tanstack broken REUSE
-F05-zod broken REUSE
-F06-client broken REUSE
-F06-react-query broken REUSE
-F06-zod broken REUSE
-F08-axios broken REUSE
-F07-fetch broken REUSE
-F09-angular broken REUSE
-F11-fetch broken REUSE
-F10-rtk broken REUSE
-F11-axios broken REUSE
-F11-modular-axios broken REUSE
-F11-modular-fetch broken REUSE
-F12-fetch broken REUSE
+PASS restful/F03-vue-query
+PASS restful/F03-zod
+PASS restful/F05-sdk
+PASS restful/F04-openapi-fetch
+PASS restful/F05-tanstack
+F01-fetch broken PASS
+F01-tags broken PASS
+PASS restful/F06-client
+PASS restful/F05-zod
+PASS restful/F06-zod
+PASS restful/F06-react-query
+PASS restful/F07-fetch
+F02-axios broken PASS
+F02-react-query broken PASS
+PASS restful/F08-axios
+PASS restful/F11-fetch
+PASS restful/F10-rtk
+PASS restful/F11-axios
+F03-zod broken PASS
+F03-vue-query broken PASS
+PASS restful/F11-modular-fetch
+PASS restful/F11-modular-axios
+PASS restful/F12-fetch
+PASS restful/F09-angular
+F05-sdk broken PASS
+F04-openapi-fetch broken PASS
+PASS zero/F01-fetch
+F05-tanstack broken PASS
+PASS zero/F01-tags
+F05-zod broken PASS
+PASS zero/F02-axios
+PASS zero/F02-react-query
+F06-client broken PASS
+PASS zero/F03-vue-query
+F06-react-query broken PASS
+PASS zero/F03-zod
+PASS zero/F05-sdk
+PASS zero/F04-openapi-fetch
+F06-zod broken PASS
+F07-fetch broken PASS
+PASS zero/F05-tanstack
+PASS zero/F05-zod
+PASS zero/F06-client
+F08-axios broken PASS
+F09-angular broken PASS
+PASS zero/F06-react-query
+PASS zero/F06-zod
+F10-rtk broken PASS
+F11-fetch broken PASS
+PASS zero/F07-fetch
+PASS zero/F08-axios
+F11-axios broken PASS
+F11-modular-fetch broken PASS
+PASS zero/F11-fetch
+PASS zero/F10-rtk
+F11-modular-axios broken PASS
+PASS zero/F11-axios
+PASS zero/F09-angular
+F12-fetch broken PASS
+PASS zero/F11-modular-fetch
+PASS kratos/F01-tags
+PASS kratos/F01-fetch
+PASS zero/F11-modular-axios
+PASS kratos/F02-axios
+PASS zero/F12-fetch
+PASS kratos/F02-react-query
+PASS kratos/F05-sdk
+PASS kratos/F04-openapi-fetch
+PASS kratos/F03-zod
+PASS kratos/F03-vue-query
+PASS kratos/F05-tanstack
+PASS kratos/F06-client
+PASS kratos/F05-zod
+PASS kratos/F06-react-query
+PASS kratos/F06-zod
+PASS kratos/F07-fetch
+PASS kratos/F08-axios
+PASS kratos/F10-rtk
+PASS kratos/F11-fetch
+PASS kratos/F11-modular-fetch
+PASS kratos/F11-axios
+PASS kratos/F11-modular-axios
+PASS kratos/F09-angular
+PASS kratos/F12-fetch
+PASS kit/F01-fetch
+PASS kit/F01-tags
+PASS kit/F02-axios
+PASS kit/F02-react-query
+PASS kit/F03-vue-query
+PASS kit/F04-openapi-fetch
+PASS kit/F05-sdk
+PASS kit/F03-zod
+PASS kit/F05-tanstack
+PASS kit/F06-client
+PASS kit/F05-zod
+PASS kit/F06-react-query
+PASS kit/F06-zod
+PASS kit/F07-fetch
+PASS kit/F08-axios
+PASS kit/F11-fetch
+PASS kit/F10-rtk
+PASS kit/F11-axios
+PASS kit/F11-modular-fetch
+PASS kit/F11-modular-axios
+PASS kit/F12-fetch
+PASS kit/F09-angular
+PASS huma-gin/F01-fetch
+PASS huma-gin/F01-tags
+PASS huma-gin/F02-axios
+PASS huma-gin/F02-react-query
+PASS huma-gin/F03-zod
+PASS huma-gin/F03-vue-query
+PASS huma-gin/F05-sdk
+PASS huma-gin/F04-openapi-fetch
+PASS huma-gin/F05-tanstack
+PASS huma-gin/F06-client
+PASS huma-gin/F05-zod
+PASS huma-gin/F06-react-query
+PASS huma-gin/F06-zod
+PASS huma-gin/F07-fetch
+PASS huma-gin/F08-axios
+PASS huma-gin/F11-fetch
+PASS huma-gin/F11-axios
+PASS huma-gin/F10-rtk
+PASS huma-gin/F11-modular-fetch
+PASS huma-gin/F09-angular
+PASS huma-chi/F01-fetch
+PASS huma-chi/F01-tags
+PASS huma-gin/F11-modular-axios
+PASS huma-chi/F02-axios
+PASS huma-gin/F12-fetch
+PASS huma-chi/F05-sdk
+PASS huma-chi/F02-react-query
+PASS huma-chi/F04-openapi-fetch
+PASS huma-chi/F03-zod
+PASS huma-chi/F03-vue-query
+PASS huma-chi/F06-client
+PASS huma-chi/F05-tanstack
+PASS huma-chi/F05-zod
+PASS huma-chi/F06-react-query
+PASS huma-chi/F06-zod
+PASS huma-chi/F07-fetch
+PASS huma-chi/F08-axios
+PASS huma-chi/F11-fetch
+PASS huma-chi/F10-rtk
+PASS huma-chi/F11-axios
+PASS huma-chi/F11-modular-fetch
+PASS huma-chi/F11-modular-axios
+PASS huma-chi/F09-angular
+PASS huma-chi/F12-fetch
+PASS goa/F01-fetch
+PASS goa/F01-tags
+PASS goa/F02-axios
+PASS goa/F02-react-query
+PASS goa/F04-openapi-fetch
+PASS goa/F05-sdk
+PASS goa/F03-vue-query
+PASS goa/F03-zod
+PASS goa/F05-tanstack
+PASS goa/F06-client
+PASS goa/F05-zod
+PASS goa/F06-react-query
+PASS goa/F06-zod
+PASS goa/F07-fetch
+PASS goa/F08-axios
+PASS goa/F11-fetch
+PASS goa/F10-rtk
+PASS goa/F11-axios
+PASS goa/F11-modular-fetch
+PASS goa/F11-modular-axios
+PASS goa/F12-fetch
+PASS goa/F09-angular
+PASS oapi-chi/F01-fetch
+PASS oapi-chi/F01-tags
+PASS oapi-chi/F02-axios
+PASS oapi-chi/F02-react-query
+PASS oapi-chi/F03-zod
+PASS oapi-chi/F05-sdk
+PASS oapi-chi/F04-openapi-fetch
+PASS oapi-chi/F03-vue-query
+PASS oapi-chi/F05-tanstack
+PASS oapi-chi/F05-zod
+PASS oapi-chi/F06-client
+PASS oapi-chi/F06-zod
+PASS oapi-chi/F06-react-query
+PASS oapi-chi/F07-fetch
+PASS oapi-chi/F08-axios
+PASS oapi-chi/F11-fetch
+PASS oapi-chi/F10-rtk
+PASS oapi-chi/F11-axios
+PASS oapi-chi/F11-modular-fetch
+PASS oapi-chi/F09-angular
+PASS oapi-chi/F11-modular-axios
+PASS oapi-chi/F12-fetch
+PASS oapi-gin/F01-fetch
+PASS oapi-gin/F01-tags
+PASS oapi-gin/F02-axios
+PASS oapi-gin/F02-react-query
+PASS oapi-gin/F04-openapi-fetch
+PASS oapi-gin/F03-zod
+PASS oapi-gin/F03-vue-query
+PASS oapi-gin/F05-sdk
+PASS oapi-gin/F05-tanstack
+PASS oapi-gin/F06-client
+PASS oapi-gin/F05-zod
+PASS oapi-gin/F06-zod
+PASS oapi-gin/F06-react-query
+PASS oapi-gin/F07-fetch
+PASS oapi-gin/F08-axios
+PASS oapi-gin/F11-fetch
+PASS oapi-gin/F10-rtk
+PASS oapi-gin/F11-axios
+PASS oapi-gin/F11-modular-fetch
+PASS oapi-gin/F09-angular
+PASS oapi-gin/F11-modular-axios
+PASS ogen/F01-fetch
+PASS oapi-gin/F12-fetch
+PASS ogen/F01-tags
+PASS ogen/F02-axios
+PASS ogen/F02-react-query
+PASS ogen/F03-zod
+PASS ogen/F05-sdk
+PASS ogen/F04-openapi-fetch
+PASS ogen/F03-vue-query
+PASS ogen/F05-tanstack
+PASS ogen/F06-client
+PASS ogen/F05-zod
+PASS ogen/F06-react-query
+PASS ogen/F06-zod
+PASS ogen/F07-fetch
+PASS ogen/F08-axios
+PASS ogen/F11-fetch
+PASS ogen/F10-rtk
+PASS ogen/F11-axios
+PASS ogen/F11-modular-fetch
+PASS ogen/F11-modular-axios
+PASS ogen/F09-angular
+PASS ogen/F12-fetch
+PASS swagger/F01-fetch
+PASS swagger/F01-tags
+PASS swagger/F02-axios
+PASS swagger/F02-react-query
+PASS swagger/F03-zod
+PASS swagger/F03-vue-query
+PASS swagger/F05-sdk
+PASS swagger/F04-openapi-fetch
+PASS swagger/F05-tanstack
+PASS swagger/F06-client
+PASS swagger/F05-zod
+PASS swagger/F06-react-query
+PASS swagger/F06-zod
+PASS swagger/F07-fetch
+PASS swagger/F08-axios
+PASS swagger/F11-fetch
+PASS swagger/F10-rtk
+PASS swagger/F11-axios
+PASS swagger/F11-modular-fetch
+PASS swagger/F09-angular
+PASS swagger/F11-modular-axios
+PASS gateway/F01-fetch
+PASS swagger/F12-fetch
+PASS gateway/F01-tags
+PASS gateway/F02-axios
+PASS gateway/F02-react-query
+PASS gateway/F05-sdk
+PASS gateway/F03-zod
+PASS gateway/F04-openapi-fetch
+PASS gateway/F03-vue-query
+PASS gateway/F05-tanstack
+PASS gateway/F06-client
+PASS gateway/F05-zod
+PASS gateway/F06-react-query
+PASS gateway/F06-zod
+PASS gateway/F07-fetch
+PASS gateway/F08-axios
+PASS gateway/F11-fetch
+PASS gateway/F10-rtk
+PASS gateway/F11-axios
+PASS gateway/F11-modular-fetch
+PASS gateway/F11-modular-axios
+PASS gateway/F09-angular
+PASS gateway/F12-fetch
+PASS custom-http/F01-fetch
+PASS custom-http/F01-tags
+PASS custom-http/F02-axios
+PASS custom-http/F02-react-query
+PASS custom-http/F03-zod
+PASS custom-http/F03-vue-query
+PASS custom-http/F04-openapi-fetch
+PASS custom-http/F05-sdk
+PASS custom-http/F05-tanstack
+PASS custom-http/F06-client
+PASS custom-http/F05-zod
+PASS custom-http/F06-react-query
+PASS custom-http/F06-zod
+PASS custom-http/F07-fetch
+PASS custom-http/F08-axios
+PASS custom-http/F11-fetch
+PASS custom-http/F10-rtk
+PASS custom-http/F11-axios
+PASS custom-http/F11-modular-fetch
+PASS custom-http/F11-modular-axios
+PASS custom-http/F12-fetch
+PASS custom-http/F09-angular
+PASS custom-fast/F01-fetch
+PASS custom-fast/F01-tags
+PASS custom-fast/F02-axios
+PASS custom-fast/F02-react-query
+PASS custom-fast/F05-sdk
+PASS custom-fast/F03-zod
+PASS custom-fast/F03-vue-query
+PASS custom-fast/F04-openapi-fetch
+PASS custom-fast/F05-tanstack
+PASS custom-fast/F06-client
+PASS custom-fast/F05-zod
+PASS custom-fast/F06-react-query
+PASS custom-fast/F06-zod
+PASS custom-fast/F07-fetch
+PASS custom-fast/F08-axios
+PASS custom-fast/F11-fetch
+PASS custom-fast/F10-rtk
+PASS custom-fast/F11-axios
+PASS custom-fast/F11-modular-fetch
+PASS custom-fast/F11-modular-axios
+PASS custom-fast/F09-angular
+PASS custom-fast/F12-fetch
+PASS registry/F01-fetch
+PASS registry/F01-tags
+PASS registry/F02-axios
+PASS registry/F02-react-query
+PASS registry/F03-zod
+PASS registry/F03-vue-query
+PASS registry/F05-sdk
+PASS registry/F04-openapi-fetch
+PASS registry/F05-tanstack
+PASS registry/F06-client
+PASS registry/F05-zod
+PASS registry/F06-react-query
+PASS registry/F06-zod
+PASS registry/F07-fetch
+PASS registry/F08-axios
+PASS registry/F11-fetch
+PASS registry/F10-rtk
+PASS registry/F11-axios
+PASS registry/F11-modular-fetch
+PASS registry/F11-modular-axios
+PASS registry/F09-angular
+PASS registry/F12-fetch
+PASS dual/F01-fetch
+PASS dual/F01-tags
+PASS dual/F02-axios
+PASS dual/F02-react-query
+PASS dual/F05-sdk
+PASS dual/F03-zod
+PASS dual/F03-vue-query
+PASS dual/F04-openapi-fetch
+PASS dual/F05-tanstack
+PASS dual/F06-client
+PASS dual/F05-zod
+PASS dual/F06-react-query
+PASS dual/F06-zod
+PASS dual/F07-fetch
+PASS dual/F08-axios
+PASS dual/F11-fetch
+PASS dual/F11-axios
+PASS dual/F10-rtk
+PASS external/F01-fetch
+PASS dual/F11-modular-fetch
+PASS dual/F11-modular-axios
+PASS dual/F12-fetch
+PASS dual/F09-angular
+PASS external/F01-tags
+PASS external/F02-axios
+PASS external/F02-react-query
+PASS external/F03-zod
+PASS external/F03-vue-query
+PASS external/F05-sdk
+PASS external/F04-openapi-fetch
+PASS external/F05-tanstack
+PASS external/F05-zod
+PASS external/F06-client
+PASS external/F06-react-query
+PASS external/F06-zod
+PASS external/F07-fetch
+PASS external/F08-axios
+PASS external/F11-fetch
+PASS external/F10-rtk
+PASS external/F11-axios
+PASS external/F11-modular-fetch
+PASS external/F09-angular
+PASS external/F11-modular-axios
+PASS external/F12-fetch
+PASS bunrouter/F01-fetch
+PASS bunrouter/F01-tags
+PASS bunrouter/F02-axios
+PASS bunrouter/F02-react-query
+PASS bunrouter/F03-zod
+PASS bunrouter/F04-openapi-fetch
+PASS bunrouter/F05-sdk
+PASS bunrouter/F03-vue-query
+PASS bunrouter/F05-tanstack
+PASS bunrouter/F06-client
+PASS bunrouter/F05-zod
+PASS bunrouter/F06-react-query
+PASS bunrouter/F06-zod
+PASS bunrouter/F07-fetch
+PASS bunrouter/F08-axios
+PASS bunrouter/F11-fetch
+PASS bunrouter/F10-rtk
+PASS bunrouter/F11-axios
+PASS bunrouter/F11-modular-fetch
+PASS bunrouter/F09-angular
+PASS bunrouter/F11-modular-axios
+PASS bunrouter/F12-fetch
+968 expected, 968 PASS, 0 FAIL, 0 NOT_RUN.
 go run ./cmd/check build

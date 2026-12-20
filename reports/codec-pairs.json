@@ -12,7 +12,7 @@
   "missing": [],
   "reports": [
     {
-      "go": "go1.27.4-X:nodwarf5",
+      "go": "go1.27.5",
       "node": "v26.15.1",
       "wireCases": [
         "TestCodecs/basic/easyjson",
@@ -142,7 +142,7 @@
       ]
     },
     {
-      "go": "go1.27.4-X:nodwarf5",
+      "go": "go1.27.5",
       "node": "v24.24.0",
       "wireCases": [
         "TestCodecs/basic/easyjson",

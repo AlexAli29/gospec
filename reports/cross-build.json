@@ -1,157 +1,157 @@
 {
-  "tree": "b486fe88c979fce62e6c7971fb79c3ddd874099ab57e69df5c0cd65ddfd90acc",
-  "scope": "Compilation only. Native tests have not been executed on these systems.",
+  "tree": "9f086ca95cd26ff43dc996ab74b258e995dcd3be7630bd5a7929bdb1d672d753",
+  "scope": "Linux cross-compilation only. The native GitHub Actions run is recorded separately in release.json.",
   "targets": {
     "go1.26.12/windows/amd64": {
       "github.com/AlexAli29/gospec": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 81.021,
-        "sha256": "3fa62d0dbd5cc83fdc2e0502713a8f729d1e637ebf80ce3b4c8209c5659329a1"
+        "seconds": 5.839,
+        "sha256": "e4c72cbb52ce0ab6787c26ac8a3e9b0da9e290dcec3da081376362e0d3b73ec3"
       },
       "github.com/AlexAli29/gospec/cmd/check": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 0.788,
-        "sha256": "fe36170abd413f56d67283c0a274acc22056e06906cabc8cd3b41d020315450e"
+        "seconds": 1.31,
+        "sha256": "6b1a26e23f6493e02d38bafd68a4ae8499d77689850acec4ba0591c6c086ea39"
       },
       "github.com/AlexAli29/gospec/cmd/gospec": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 4.053,
-        "sha256": "f8157f4fb37c955f1553034f5a4f410c14e0287f14c4d8f44b816724697fb6ca"
+        "seconds": 4.959,
+        "sha256": "4118b4035783f8212d5425af75f0ea90cdc4bda00e1ffbd2dd4e62470459427a"
       },
       "github.com/AlexAli29/gospec/cmd/matrix": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 0.946,
-        "sha256": "903912ce6972dac3350767946540e49efd163b490d1ec1718760e0f12ad2a344"
+        "seconds": 1.496,
+        "sha256": "ecebcb4f25fed566bc07c27adcc1cf503b5b5207edf055f4e045dfbf94f7ece7"
       },
       "github.com/AlexAli29/gospec/internal/registry": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 0.704,
-        "sha256": "22be0d8a0b06dd1563316374c27d7d16440473ed73d71bcab3c3109137f631f5"
+        "seconds": 1.098,
+        "sha256": "460519f5498bf14fb91c6c1d7628aedb7fce2cc58692d1bcba22c3db5b8479d6"
       },
       "github.com/AlexAli29/gospec/observe": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 4.574,
-        "sha256": "4afceb71529825f76d47f4152fdbb183eebd6b78e44bc9d66535cf4f74104ef4"
+        "seconds": 1.766,
+        "sha256": "b9079eb4bee2d1bf91ced0e95eb97f1c16e5fcc762eaae22148686ad1f7b63a9"
       }
     },
     "go1.26.12/darwin/arm64": {
       "github.com/AlexAli29/gospec": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 86.93,
-        "sha256": "885b085ae87c8ba3d811ec64da537208ad0357944ba0922232a021291658c800"
+        "seconds": 10.498,
+        "sha256": "997843f1c8759c9832cd5026530734f5646c442915888995a9f02f083b4ca035"
       },
       "github.com/AlexAli29/gospec/cmd/check": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 1.069,
-        "sha256": "2eeaeca6967378ccfff6c2f4005772bfb54fb12ee8b81cc0e94109f46ead5184"
+        "seconds": 1.45,
+        "sha256": "9fae9f8c8904213bfbef93c5a33e2dd2d17c551c636e3f08060e43a91f50f20d"
       },
       "github.com/AlexAli29/gospec/cmd/gospec": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 4.514,
-        "sha256": "d9f76cba478c26870ea3cba9e1961a25ad66716521b49f79f8d07dd4d5d378c4"
+        "seconds": 7.874,
+        "sha256": "5301e4dc11ef174df032fd2de454b8d7a41e38f93befb7cf07cae49e2bfbd9c4"
       },
       "github.com/AlexAli29/gospec/cmd/matrix": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 1.179,
-        "sha256": "6483b13ff5606e4e71cadcc6048224b292f8da6dcb7e6d1ba66287822b0398d8"
+        "seconds": 2.098,
+        "sha256": "e35e2be60f4b93fb677d7ae23ce10fe7e0c7875762a7acc3c4e81e0e1fab03a0"
       },
       "github.com/AlexAli29/gospec/internal/registry": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 0.865,
-        "sha256": "5338b0bb2011ea415280702b11893b21d8d4cef3a36ef68883bbf7aa0420fac4"
+        "seconds": 1.375,
+        "sha256": "03f973f9fc59764ebfaa1b40f4bbf1e354464bb6de1a65d27345de86ac00b414"
       },
       "github.com/AlexAli29/gospec/observe": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 5.356,
-        "sha256": "8f60973abb28f4fc4e0e229f1d4b0c031b92fe4ee377ea2cda2d78b61c5a1e67"
+        "seconds": 1.855,
+        "sha256": "70880de6730e69db3ab009e4885658aed1e867fae3a9217b948f3b1273a445a9"
       }
     },
     "go1.27.5/windows/amd64": {
       "github.com/AlexAli29/gospec": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 95.874,
-        "sha256": "456d1ef9eaf923b879514babf92796ac220e4be126ff3fb90f517956ff8a05db"
+        "seconds": 8.061,
+        "sha256": "1fb2174cf2e134d3c2fae2736291dcbe371680fb1d30c616b1437e09cfe9fd39"
       },
       "github.com/AlexAli29/gospec/cmd/check": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 0.79,
-        "sha256": "a3dcb1c8de3d3b6e4cec44cd36758640dfa7c26f40e485df628c975bdb18b695"
+        "seconds": 1.305,
+        "sha256": "5455bd0b826189860a98757ead99acb5982a7dd6cae25e5c667c6b52108aaedd"
       },
       "github.com/AlexAli29/gospec/cmd/gospec": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 4.346,
-        "sha256": "1631c1e3d152985fdbf970bb316b88028206b731d81ef619502d288cb9d37496"
+        "seconds": 3.123,
+        "sha256": "a36a7b8e0090d40b7ddc214ccdca5353403c889f19c53996d961109585bdf9fc"
       },
       "github.com/AlexAli29/gospec/cmd/matrix": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 0.892,
-        "sha256": "418b22fbae2161d866379731a20adf9963d1c5d58e4e3e0ce9e8640945f78340"
+        "seconds": 1.282,
+        "sha256": "d816cd004a9ea03a6128dc0dbf3bb0a2202691bb17925a68105a22a18f5939cb"
       },
       "github.com/AlexAli29/gospec/internal/registry": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 0.822,
-        "sha256": "1622aeebbd524a0fc5b287d8a6287af6b27a2485bcacc42db3cefb95188c4969"
+        "seconds": 1.531,
+        "sha256": "bb7d3855bddaab480a8d4af9f968b530d98199bf68c8d98dc38cfb5bb22aff34"
       },
       "github.com/AlexAli29/gospec/observe": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 4.671,
-        "sha256": "e1ffc29ea504a3b05f02cd6be01914baf40170ce4de994e127b00fb2d97d7e57"
+        "seconds": 1.862,
+        "sha256": "3b74b7d06f6870a3d04418f1e141af5e56667007f17b665fe387aa923a791a8e"
       }
     },
     "go1.27.5/darwin/arm64": {
       "github.com/AlexAli29/gospec": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 1.124,
-        "sha256": "7608c001b796e7378b9648a259a07d4ebc47dc9e01c82f374bfbba329ebf3295"
+        "seconds": 9.609,
+        "sha256": "0114a40c41c6e353a3115329cd8dc471698c4b80bf33230eaab31dc6edb55b2e"
       },
       "github.com/AlexAli29/gospec/cmd/check": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 0.437,
-        "sha256": "ea782c8f78b66748386e04b898a7ecd627f86690305f596b26b3a80c6efb5687"
+        "seconds": 1.422,
+        "sha256": "7ce14ac6ad0e82ee01eb0e758b82313f680ec29860bea16a624a350b03c9174f"
       },
       "github.com/AlexAli29/gospec/cmd/gospec": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 2.403,
-        "sha256": "fe26955c50a4ecc86d69176b517ec85a2a80212a4c6a8e512bd59bddd6199cf8"
+        "seconds": 4.183,
+        "sha256": "5c0bf2f47a6b169f293745f8066e15a6c8a520d6de0267b9d6ac5c2adc7e6379"
       },
       "github.com/AlexAli29/gospec/cmd/matrix": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 0.503,
-        "sha256": "7e7daa74eda5029ba9c27fe2c6f077bdbb11aaa8c7b7f9abcd2fb04a8930c527"
+        "seconds": 1.824,
+        "sha256": "bfcf901116b09f815e642e0d946bbaa74504f370113c201959eeab86f9723554"
       },
       "github.com/AlexAli29/gospec/internal/registry": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 0.442,
-        "sha256": "694020a172529e6ca0f3075731c0df18c0ebde6f287f65b76cc2675a2c30c247"
+        "seconds": 1.466,
+        "sha256": "e223df52df720957e578d6b52ee86f2d22d92a86651a7a78af76fd5a9390dd11"
       },
       "github.com/AlexAli29/gospec/observe": {
         "build": "PASS",
         "execution": "NOT_RUN",
-        "seconds": 2.554,
-        "sha256": "60fda4921bd90b35cd530782deb01835b4299e166e876eff53ed23a6daaad645"
+        "seconds": 2.291,
+        "sha256": "399ab77739f4c4db84284da42e60afc1cf377db59a2ff2f31b380213880d38f2"
       }
     }
   }

@@ -1,52 +1,52 @@
 {
   "FuzzCache": {
-    "seconds": 600.976284724,
-    "executions": 1444350,
+    "seconds": 603.588989798,
+    "executions": 1077982,
     "status": "PASS"
   },
   "FuzzDocument": {
-    "seconds": 602.453004831,
-    "executions": 493537,
+    "seconds": 615.621887009,
+    "executions": 266215,
     "status": "PASS"
   },
   "FuzzFields": {
-    "seconds": 601.504412423,
-    "executions": 1680421,
+    "seconds": 622.420874057,
+    "executions": 701117,
     "status": "PASS"
   },
   "FuzzGraph": {
-    "seconds": 601.369196392,
-    "executions": 786815,
+    "seconds": 602.146274141,
+    "executions": 426221,
     "status": "PASS"
   },
   "FuzzMerge": {
-    "seconds": 600.944017657,
-    "executions": 1183169,
+    "seconds": 602.084018601,
+    "executions": 1190460,
     "status": "PASS"
   },
   "FuzzNames": {
-    "seconds": 600.963997019,
-    "executions": 1567059,
+    "seconds": 621.631791022,
+    "executions": 801035,
     "status": "PASS"
   },
   "FuzzParameters": {
-    "seconds": 601.436090242,
-    "executions": 1894408,
+    "seconds": 604.115035291,
+    "executions": 1223161,
     "status": "PASS"
   },
   "FuzzPointer": {
-    "seconds": 601.017809475,
-    "executions": 1948338,
+    "seconds": 618.963797332,
+    "executions": 845679,
     "status": "PASS"
   },
   "FuzzRoute": {
-    "seconds": 601.541070503,
-    "executions": 1514331,
+    "seconds": 603.618129257,
+    "executions": 1110838,
     "status": "PASS"
   },
   "FuzzSerialization": {
-    "seconds": 601.506319433,
-    "executions": 672177,
+    "seconds": 602.527602896,
+    "executions": 361358,
     "status": "PASS"
   }
 }

@@ -1,23 +1,23 @@
 File: bench.test
-Build ID: 01b9335d8b518a00a23132bd8879b38f18bcd06e
+Build ID: aeb8b2f4511223f730eeeed225e1e9027cb92d05
 Type: alloc_space
-Time: 2026-12-20 04:46:34 EST
-Showing nodes accounting for 351.05MB, 73.86% of 475.26MB total
-Dropped 132 nodes (cum <= 2.38MB)
-Showing top 15 nodes out of 134
+Time: 2026-12-20 07:30:53 EST
+Showing nodes accounting for 346.07MB, 72.91% of 474.67MB total
+Dropped 161 nodes (cum <= 2.37MB)
+Showing top 15 nodes out of 127
       flat  flat%   sum%        cum   cum%
-   93.72MB 19.72% 19.72%   109.72MB 23.09%  github.com/AlexAli29/gospec.Decode.func1
-   68.52MB 14.42% 34.14%   124.03MB 26.10%  github.com/AlexAli29/gospec.(*frame).eval
-   28.09MB  5.91% 40.05%   404.68MB 85.15%  github.com/AlexAli29/gospec.(*Builder).Build
-      24MB  5.05% 45.10%    39.01MB  8.21%  go/types.(*typeWriter).typ
-   19.09MB  4.02% 49.11%    19.09MB  4.02%  bytes.Clone (inline)
-      17MB  3.58% 52.69%       17MB  3.58%  go/types.(*Checker).recordTypeAndValue
-      16MB  3.37% 56.06%    41.01MB  8.63%  github.com/AlexAli29/gospec.(*renderer).content
-      14MB  2.95% 59.01%       14MB  2.95%  github.com/AlexAli29/gospec.(*frame).bind (inline)
-   13.51MB  2.84% 61.85%    20.10MB  4.23%  encoding/json/jsontext.(*encoderState).reformatObject
-   13.49MB  2.84% 64.69%    13.49MB  2.84%  slices.Grow[go.shape.[]uint8,go.shape.uint8] (inline)
-    9.75MB  2.05% 66.74%     9.75MB  2.05%  go/types.(*Checker).recordUse
-    9.50MB  2.00% 68.74%       16MB  3.37%  encoding/json.(*Decoder).Token
-       9MB  1.89% 70.63%       23MB  4.84%  github.com/AlexAli29/gospec.(*renderer).schema
-    7.71MB  1.62% 72.26%    12.71MB  2.67%  github.com/AlexAli29/gospec.indexPaths
-    7.64MB  1.61% 73.86%    27.75MB  5.84%  encoding/json/jsontext.AppendFormat[go.shape.[]uint8]
+   94.66MB 19.94% 19.94%   107.16MB 22.58%  github.com/AlexAli29/gospec.Decode.func1
+   62.52MB 13.17% 33.11%   120.56MB 25.40%  github.com/AlexAli29/gospec.(*frame).eval
+   28.05MB  5.91% 39.02%      408MB 85.95%  github.com/AlexAli29/gospec.(*Builder).Build
+      25MB  5.27% 44.29%    42.01MB  8.85%  go/types.(*typeWriter).typ
+   22.08MB  4.65% 48.94%    22.08MB  4.65%  slices.Grow[go.shape.[]uint8,go.shape.uint8] (inline)
+   19.09MB  4.02% 52.96%    19.09MB  4.02%  bytes.Clone (inline)
+   16.47MB  3.47% 56.43%    16.47MB  3.47%  go/types.(*Checker).recordTypeAndValue
+   14.50MB  3.06% 59.49%    38.51MB  8.11%  github.com/AlexAli29/gospec.(*renderer).content
+   13.51MB  2.85% 62.34%    20.10MB  4.23%  encoding/json/jsontext.(*encoderState).reformatObject
+    9.50MB  2.00% 64.34%     9.50MB  2.00%  github.com/AlexAli29/gospec.(*frame).bind (inline)
+    9.50MB  2.00% 66.34%     9.50MB  2.00%  bytes.(*Buffer).String (inline)
+       8MB  1.69% 68.02%       22MB  4.64%  github.com/AlexAli29/gospec.(*renderer).schema
+       8MB  1.69% 69.71%    61.51MB 12.96%  go/types.TypeString
+    7.64MB  1.61% 71.32%    27.75MB  5.85%  encoding/json/jsontext.AppendFormat[go.shape.[]uint8]
+    7.53MB  1.59% 72.91%     7.53MB  1.59%  encoding/json/jsontext.stateMachine.MayAppendDelim (inline)

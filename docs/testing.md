@@ -35,6 +35,65 @@ The common consumer checks successful reads, list pagination, creation, updates 
 
 The [verification workflow](https://github.com/AlexAli29/gospec/actions/workflows/check.yml) runs the core suite on Ubuntu, macOS and Windows with both pinned Go versions on pushes to `main` and `codex/**`, as well as on pull requests. It also runs the Linux client checks on both pinned Node versions. The full acceptance job runs on a schedule, on manual dispatch and for version tags.
 
+## Additional release checks
+
+Before running the release suite again, verify the saved evidence with `(cd reports && sha256sum --check --quiet evidence.sha256)`. This checks the recorded data files and individual logs. For the locally built binaries, use `(cd dist && sha256sum --check ../reports/SHA256SUMS)`. Binary checksums are specific to the verified toolchain and inputs.
+
+The [HTTP report](../reports/wire.json) includes six additional requests per server. They exercise Unicode names, encoded query values, a zero-like query string and the difference between missing and empty PATCH values. To replay all thirteen requests per server after bootstrap, run the following from the repository root. It verifies the original harness and supplies the extra cases in memory.
+
+```sh
+python3 - <<'PY'
+import hashlib, json, subprocess
+from pathlib import Path
+
+report = json.loads(Path("reports/wire.json").read_text())
+script = Path("integration/sdk/wire.mjs")
+data = script.read_bytes()
+assert hashlib.sha256(data).hexdigest() == report["harnessSHA256"]
+marker = "const checks = ["
+assert data.decode().count(marker) == 1
+cases = json.dumps(report["additionalCases"])
+source = data.decode().replace(marker, marker + "..." + cases + ",", 1)
+subprocess.run(["node", "--input-type=module"], input=source, text=True,
+               cwd=script.parent, check=True)
+PY
+```
+
+The [format comparison](../reports/formats.json) records independent JSON and YAML generation for every registered server. The following check uses PyYAML 6.0.4 and the standard Python JSON parser. The Swagger 2.0 control expects an explicit rejection of a nullable schema on these fixtures. The separate `make test-dialects` target exercises successful Swagger 2.0 output on a compatible fixture.
+
+```sh
+go build -o .work/gospec ./cmd/gospec
+python3 - <<'PY'
+import json, subprocess, tempfile, yaml
+from pathlib import Path
+
+servers = sorted(Path("integration").glob("*/main.go"))
+assert len(servers) == 44
+with tempfile.TemporaryDirectory() as work:
+    for main in servers:
+        for version in ("3.1.2", "3.0.4", "3.2.1", "2.0"):
+            outputs = []
+            for fmt in ("json", "yaml"):
+                path = Path(work) / f"{main.parent.name}-{version}.{fmt}"
+                run = subprocess.run([".work/gospec", "generate", "-strict", "-dir",
+                    main.parent, "-spec", version, "-format", fmt, "-o", path],
+                    capture_output=True, text=True, timeout=90)
+                if version == "2.0":
+                    assert run.returncode == 1 and not path.exists()
+                    assert "nullable reference or union" in run.stderr
+                    outputs.append(run.stderr)
+                else:
+                    run.check_returncode()
+                    subprocess.run([".work/gospec", "validate", path], check=True)
+                    parse = json.loads if fmt == "json" else yaml.safe_load
+                    doc = parse(path.read_text())
+                    assert doc["openapi"] == version
+                    outputs.append(json.dumps(doc, sort_keys=True))
+            assert outputs[0] == outputs[1], (main, version)
+        print(main.parent.name, "checked")
+PY
+```
+
 ## Reproducing third-party behavior
 
 The Vue Query 5.108.9 declarations fail on isMutating even without any SDK. Run the following separately. The release consumer uses 5.90.7.
@@ -142,8 +201,8 @@ The [cross-build report](../reports/cross-build.json) was produced on Linux with
 
 ```sh
 mkdir -p .work/ports
-GOTOOLCHAIN=go1.27.5 GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go test -mod=readonly -c -o .work/ports/gospec.test.exe .
-GOTOOLCHAIN=go1.26.12 GOOS=darwin GOARCH=arm64 CGO_ENABLED=0 go test -mod=readonly -c -o .work/ports/gospec.test .
+GOTOOLCHAIN=go1.27.5 GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go test -mod=readonly -trimpath -c -o .work/ports/gospec.test.exe .
+GOTOOLCHAIN=go1.26.12 GOOS=darwin GOARCH=arm64 CGO_ENABLED=0 go test -mod=readonly -trimpath -c -o .work/ports/gospec.test .
 ```
 
-Repeat the commands with the other toolchain and the remaining packages in the report. File replacement, signal handling and process cleanup still need native host checks.
+Repeat the commands with the other toolchain and the remaining packages in the report. See the [native job results](../reports/native-ci.json) for tests executed on each operating system. The seven-command CLI lifecycle check runs on Linux.
