@@ -2,13 +2,17 @@
 
 ## v0.2.0 · Embedded Swagger UI
 
+**[GoSpec v0.2.0](https://github.com/AlexAli29/gospec/releases/tag/v0.2.0) was published on 2026-12-20 at 15:32 UTC.** All ten [tag jobs](https://github.com/AlexAli29/gospec/actions/runs/50636233355) passed, including the independent release suite on Ubuntu. The five public downloads and the published checksum list matched the reviewed manifest. The downloaded Linux amd64 binary served Swagger UI with the generated JSON and original YAML.
+
 The [one-process example](examples/swaggerui/) and [integration guide](docs/swaggerui.md) cover the new `swaggerui.Mount`, `swaggerui.Wrap` and `swaggerui.ReadOnly` APIs. The application owns the server. The CLI exposes read-only Swagger UI at `/docs/` and retains the reader and raw specification.
 
-- Source fingerprint `0c278d6c414d173400b2ecba0bd08b5c4bbada5868c0f50a3348ed3c91864661`. The five [versioned checksums](reports/v0.2.0/SHA256SUMS) reproduced from a clean copy with Go 1.27.5. The tag job compares the same manifest with the output of full acceptance.
-- Local Go 1.26.12 tests and Go 1.27.5 race tests, vet, Staticcheck, CLI lifecycle, dialect checks and the Gin client passed. Core coverage reached 91.8% and the new package reached 94.1%. A separate Gin module served the same API and contract through the wrapper. Regeneration preserved the JSON exactly.
+- [Tag v0.2.0](https://github.com/AlexAli29/gospec/tree/v0.2.0) points to 9bdc285. The final source fingerprint is `6139d2e4f0fc0b735506f48edb0637a2c397d94a5b8c4f2a89d419f4e2891bca`. The tagged copy of this file recorded the fingerprint before the final line-ending rule in .gitattributes. The five [versioned checksums](reports/v0.2.0/SHA256SUMS) reproduced from the clean tag with Go 1.27.5.
+- On 2026-12-20 the local Linux amd64 run of `make release-check MATRIX_JOBS=5 FUZZ_JOBS=4` exited 0 at 14:56 UTC. It started at 14:21 UTC from a fresh archive with an empty reports directory. All 968 matrix entries had passing logs and JUnit cases. The 22 additional client profiles, 66 evolution checks, 275 codec pairs, 55 module checks and ten fuzz targets passed. Fuzzing completed 14,165,648 executions.
+- The [branch workflow](https://github.com/AlexAli29/gospec/actions/runs/50636233182) passed all eight platform checks. Installing the versioned module in a separate Gin application exposed its five operations on the same port. The tagged CLI and the embedded example produced the same contract.
+- Local Go 1.26.12 tests and Go 1.27.5 race tests, vet, Staticcheck, CLI lifecycle, dialect checks and the Gin client passed. Core coverage reached 91.8% and the new package reached 94.1%. Regeneration preserved the Gin JSON exactly.
 - Chromium, Firefox and WebKit used the embedded distribution on desktop and mobile. Each executed `GET /hello/Ada` from Swagger UI against the example binary running without Go on PATH. The read-only CLI passed separately. The regression suite checks the embedded assets against the pinned npm distribution.
 
-Track the [release workflow](https://github.com/AlexAli29/gospec/actions/workflows/check.yml) and the [published release](https://github.com/AlexAli29/gospec/releases/tag/v0.2.0) separately. The detailed historical reports below belong to the previous release.
+[GitHub Pages](https://github.com/AlexAli29/gospec/actions/runs/50644429315) deployed cd9ba32. All 89 public files matched the site checkout over HTTPS. The 28 chapters include the [embedded guide](https://alexali29.github.io/gospec/docs/swaggerui/). The [video overview](https://alexali29.github.io/gospec/watch/) shows a live request to Gin at 0:33. The [full matrix](https://alexali29.github.io/gospec/compatibility/matrix.json) contains the new tag's local results. The detailed historical reports below belong to the previous release.
 
 ## v0.1.0 · Archived verification
 

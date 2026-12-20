@@ -2,7 +2,7 @@
 
 [Website](https://alexali29.github.io/gospec/) · [Documentation](https://alexali29.github.io/gospec/docs/) · [Video overview (1:35)](https://alexali29.github.io/gospec/watch/) · [Swagger UI](https://alexali29.github.io/gospec/swagger/) · [Compatibility](https://alexali29.github.io/gospec/compatibility/) · [Download the CLI](https://github.com/AlexAli29/gospec/releases/latest) · [Go API](docs/api.md)
 
-GoSpec reads Go packages and generates an OpenAPI document without starting the application. The [Linux release check](reports/verification.md) passed all 968 combinations of 44 HTTP server configurations and 22 client variants. The [native Go tests](https://github.com/AlexAli29/gospec/actions/runs/50619677618) passed on Linux, macOS and Windows. See the [test plan](PLAN.md), [current status](STATUS.md) and [client matrix](reports/matrix.md) for the scope and limitations.
+GoSpec reads Go packages and generates an OpenAPI document without starting the application. You can also [embed Swagger UI](https://alexali29.github.io/gospec/docs/swaggerui/) on your API's own port. The [v0.2.0 checks](STATUS.md) covered 968 combinations of 44 HTTP server configurations and 22 client variants. The [native Go tests](https://github.com/AlexAli29/gospec/actions/runs/50636233182) passed on Linux, macOS and Windows. See the [test plan](PLAN.md) and [client matrix](https://alexali29.github.io/gospec/compatibility/) for the scope and limitations.
 
 ## Quick start
 
